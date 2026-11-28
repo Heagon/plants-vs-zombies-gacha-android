@@ -1,0 +1,3986 @@
+{
+  "(月夜)黑石射手": {
+    "en": "(Moonlit) Obsidian Shooter",
+    "vi": "(Nguyệt Dạ) Hắc Thạch Xạ Thủ"
+  },
+  "KMJ射手": {
+    "en": "KMJ Shooter",
+    "vi": "Xạ Thủ KMJ"
+  },
+  "一次发射五个跟踪星星子弹。可以种植在任意地方": {
+    "en": "Fires 5 homing star projectiles at once. Can be planted anywhere.",
+    "vi": "Bắn 5 đạn sao truy đuổi cùng lúc. Có thể trồng ở mọi nơi."
+  },
+  "一次发射六个豌豆。每次攻击都有概率转化为强化攻击，发射超多豌豆。强化攻击后会自动升级：强化攻击会发射更多豌豆。等级上限为三级。": {
+    "en": "Fires 6 peas at once, with a chance to trigger an Empowered Burst firing tons of peas and auto-leveling up (max Lv.3).",
+    "vi": "Bắn 6 đậu cùng lúc, có tỷ lệ tung Đòn Cường Hóa bắn cực nhiều đậu và tự thăng cấp (tối đa Cấp 3)."
+  },
+  "一次发射四颗会回旋的全息豌豆，全息豌豆可穿透三只僵尸。不会被僵尸发现": {
+    "en": "Fires 4 returning Holo Peas that pierce up to 3 zombies. Invisible to zombies.",
+    "vi": "Bắn 4 Đậu Toàn Ảnh bay vòng quay lại, xuyên tối đa 3 zombie. Không bị zombie phát hiện."
+  },
+  "一次发射四颗豌豆": {
+    "en": "Fires 4 peas at a time.",
+    "vi": "Bắn 4 hạt đậu mỗi lần."
+  },
+  "一次发射巨量豌豆。初始攻速很慢，单击即可花费600阳光进行升级": {
+    "en": "Fires a massive volley of peas. Slow initial fire rate; tap to spend 600 Sun to upgrade.",
+    "vi": "Bắn lượng lớn đậu. Tốc đánh đầu chậm; chạm để tốn 600 Mặt trời nâng cấp."
+  },
+  "一次可以投掷四颗豌豆": {
+    "en": "Lobs 4 peas at a time.",
+    "vi": "Ném 4 hạt đậu mỗi lần."
+  },
+  "三头向日葵": {
+    "en": "Three-Headed Sunflower",
+    "vi": "Hướng Dương Ba Đầu"
+  },
+  "三头机枪": {
+    "en": "Tri-Gatling Pea",
+    "vi": "Súng Máy Ba Đầu"
+  },
+  "三头猫尾草": {
+    "en": "Tri-Cattail",
+    "vi": "Đuôi Mèo Ba Đầu"
+  },
+  "三线射手": {
+    "en": "Threepeater",
+    "vi": "Đậu Ba Hàng"
+  },
+  "三线机枪射手": {
+    "en": "Three-Lane Gatling Pea",
+    "vi": "Súng Máy Ba Hàng"
+  },
+  "不会被跳过的坚实壁垒": {
+    "en": "A sturdy barrier that cannot be vaulted over.",
+    "vi": "Bức tường vững chắc không thể bị nhảy qua."
+  },
+  "不安之树": {
+    "en": "Tree of Dread",
+    "vi": "Cây Bất An"
+  },
+  "不戴眼镜卷心菜": {
+    "en": "Specs-Off Cabbage-pult",
+    "vi": "Bắp Cải Không Đeo Kính"
+  },
+  "不知道到底能不能看清对面的僵尸": {
+    "en": "Not even sure if it can clearly see the zombies ahead.",
+    "vi": "Chẳng biết nó có nhìn rõ lũ zombie đối diện không nữa."
+  },
+  "世界之手": {
+    "en": "Hand of the World",
+    "vi": "Bàn Tay Thế Giới"
+  },
+  "中场矿工僵尸": {
+    "en": "Midfield Digger Zombie",
+    "vi": "Zombie Thợ Mỏ Giữa Sân"
+  },
+  "为什么这种东西也在牌库里面": {
+    "en": "Why is something like this even in the card pool?!",
+    "vi": "Sao thứ này cũng có trong bộ thẻ được vậy?!"
+  },
+  "为你提供大量的阳光。画师：mega阳光菇": {
+    "en": "Produces massive amounts of Sun. Artist: Mega Sun-shroom",
+    "vi": "Tạo ra lượng lớn Mặt trời. Họa sĩ: Mega Nấm Mặt Trời"
+  },
+  "他的彩虹门不仅能保护自己，还能让身后的僵尸无敌": {
+    "en": "Its rainbow shield protects itself and grants invincibility to zombies behind it.",
+    "vi": "Cổng cầu vồng vừa bảo vệ bản thân, vừa giúp zombie phía sau bất tử."
+  },
+  "他的铁栅门是有效的盾牌。": {
+    "en": "Its screen door serves as an effective shield.",
+    "vi": "Cánh cửa sắt là tấm khiên phòng thủ hiệu quả."
+  },
+  "会根据种植时范围内的僵尸数量来决定下一次的冷却时长": {
+    "en": "Next cooldown scales with the number of zombies in range when planted.",
+    "vi": "Hồi chiêu lần sau tùy thuộc vào số zombie trong tầm khi trồng."
+  },
+  "会跨越过遇到的第一棵植物，体育生跳的远": {
+    "en": "Vaults over the first plant it meets—athletes sure jump far!",
+    "vi": "Nhảy qua cây đầu tiên gặp phải, đúng là dân thể thao nhảy xa!"
+  },
+  "伽刚特尔": {
+    "en": "Gargantuar",
+    "vi": "Zombie Khổng Lồ"
+  },
+  "伽刚特尔是一种巨型僵尸": {
+    "en": "Gargantuar is a massive, towering zombie.",
+    "vi": "Zombie Khổng Lồ là một loại zombie to lớn."
+  },
+  "低坚果": {
+    "en": "Short Wall-nut",
+    "vi": "Óc Chó Lùn"
+  },
+  "你的第一道防线！向敌人射出豌豆": {
+    "en": "Your first line of defense! Shoots peas at zombies.",
+    "vi": "Tuyến phòng thủ đầu tiên! Bắn đậu vào kẻ địch."
+  },
+  "使小范围内的敌方子弹消失。不会被僵尸啃咬": {
+    "en": "Erases enemy projectiles in a small radius. Ignored by zombies.",
+    "vi": "Xóa đạn địch trong phạm vi nhỏ. Không bị zombie ăn."
+  },
+  "使自身和左右两边的植物防爆。自身受到爆炸伤害后，扣除自身一点血量并对周围产生一次低伤害的爆炸": {
+    "en": "Shields itself and adjacent left/right plants from blasts. On blast hit, loses 1 HP and triggers a small blast.",
+    "vi": "Giúp bản thân và cây trái/phải miễn nổ. Khi dính nổ, mất 1 máu và gây nổ sát thương thấp xung quanh."
+  },
+  "保护内部的植物。虽然血量低，但是冷却超快": {
+    "en": "Protects the plant inside. Low HP, but recharges super fast.",
+    "vi": "Bảo vệ cây bên trong. Tuy ít máu nhưng hồi chiêu cực nhanh."
+  },
+  "保护周围的植物，每保护一次就会生产一圈子弹。每隔一段时间会额外生产一圈子弹。可以防护攻击自身的子弹": {
+    "en": "Shields nearby plants, firing a ring of shots per block and periodically, plus blocks incoming shots.",
+    "vi": "Bảo vệ cây quanh nó, mỗi lần đỡ đòn hoặc định kỳ bắn 1 vòng đạn. Chặn được cả đạn bắn vào mình."
+  },
+  "保护植物的同时每隔一段时间生产一个阳光。月夜升级后：改为生产一个大阳光。种植后立刻给予左右两格的月夜植物升级": {
+    "en": "Protects plants and spawns Sun periodically (Big Sun after Moonlit upgrade). Instantly upgrades Moonlit plants 2 tiles left/right.",
+    "vi": "Bảo vệ cây và định kỳ tạo Mặt trời (nâng cấp Nguyệt Dạ: tạo Mặt trời lớn). Vừa trồng nâng cấp ngay cây Nguyệt Dạ 2 ô trái/phải."
+  },
+  "保护邻近的植物, 免受蹦极僵尸和投手僵尸的攻击": {
+    "en": "Protects nearby plants from Bungee and Catapult zombies.",
+    "vi": "Bảo vệ các cây lân cận khỏi Zombie Đu Dây và Xe Bắn Đá."
+  },
+  "保护邻近的植物, 免受蹦极僵尸和投手僵尸的攻击。只能保护三次": {
+    "en": "Protects nearby plants from Bungee and Catapults (max 3 blocks).",
+    "vi": "Bảo vệ cây lân cận khỏi Zombie Đu Dây và ném đá. Chỉ đỡ tối đa 3 lần."
+  },
+  "傻呆变身茄子": {
+    "en": "Derpy Imitater",
+    "vi": "Cà Tím Biến Hình Ngố"
+  },
+  "傻呆树": {
+    "en": "Derpy Tree",
+    "vi": "Cây Ngố"
+  },
+  "傻呆瓜": {
+    "en": "Derpy Squash",
+    "vi": "Bí Ngố"
+  },
+  "僵尸直呼 \"好吃到爆炸！\"": {
+    "en": "Zombies rave: \"It's explosively delicious!\"",
+    "vi": "Zombie phải thốt lên: \"Ngon nổ tung!\""
+  },
+  "僵尸离得越近射速越快。攻击时挥剑额外造成群体伤害，并使近距离的僵尸寒冷或冰冻": {
+    "en": "Attacks faster as zombies get closer. Sword slashes deal AoE damage and Chill or Freeze nearby zombies.",
+    "vi": "Zombie càng gần đánh càng nhanh. Vung kiếm gây sát thương lan, làm Lạnh Giá hoặc Đóng Băng zombie gần."
+  },
+  "僵尸精灵球": {
+    "en": "Zombie Pokéball",
+    "vi": "Cầu Tinh Linh Zombie"
+  },
+  "僵尸靠近时，向周围释放毒气": {
+    "en": "Releases toxic fumes around itself when zombies approach.",
+    "vi": "Phóng khí độc xung quanh khi zombie lại gần."
+  },
+  "先别管那么多了，种植后疯狂的点击这颗植物就完事了！！！": {
+    "en": "Don't overthink it—plant it and tap it like crazy!!!",
+    "vi": "Đừng nghĩ nhiều nữa, trồng xuống rồi bấm điên cuồng vào cây này là xong!!!"
+  },
+  "全息机枪射手": {
+    "en": "Holo Gatling Pea",
+    "vi": "Súng Máy Toàn Ảnh"
+  },
+  "全息樱桃炸弹": {
+    "en": "Holo Cherry Bomb",
+    "vi": "Bom Anh Đào Toàn Ảnh"
+  },
+  "全息牵牛花": {
+    "en": "Holo Morning Glory",
+    "vi": "Bìm Bìm Toàn Ảnh"
+  },
+  "全息豌豆射手": {
+    "en": "Holo Peashooter",
+    "vi": "Đậu Bắn Toàn Ảnh"
+  },
+  "具有超高韧性，并且可以轻微反伤僵尸。当本行有僵尸离橙梦露两格开外时，发射小范围的爆炸炮弹。可以令矿工僵尸强制出土": {
+    "en": "Ultra-tough with light thorn reflection. Fires small blast shells at zombies 2+ tiles away in its lane and forces Diggers to surface.",
+    "vi": "Máu cực trâu và phản nhẹ sát thương. Bắn đạn nổ nhỏ khi zombie trong hàng cách >2 ô; ép Thợ Mỏ trồi lên."
+  },
+  "冬日僵尸": {
+    "en": "Winter Zombie",
+    "vi": "Zombie Mùa Đông"
+  },
+  "冬日魔法僵尸": {
+    "en": "Winter Wizard Zombie",
+    "vi": "Zombie Pháp Sư Mùa Đông"
+  },
+  "冬青投手": {
+    "en": "Holly-pult",
+    "vi": "Nhựa Ruồi Ném"
+  },
+  "冰冻射手": {
+    "en": "Snow Pea",
+    "vi": "Đậu Băng"
+  },
+  "冰冻生菜": {
+    "en": "Iceberg Lettuce",
+    "vi": "Xà Lách Băng"
+  },
+  "冰火射手": {
+    "en": "Frostfire Peashooter",
+    "vi": "Đậu Băng Hỏa"
+  },
+  "冻住接近的僵尸": {
+    "en": "Freezes approaching zombies.",
+    "vi": "Đóng băng zombie tiến lại gần."
+  },
+  "冻结场上的僵尸": {
+    "en": "Freezes all zombies on the lawn.",
+    "vi": "Đóng băng toàn bộ zombie trên sân."
+  },
+  "出土时令周围的三只僵尸附着感电；出土时间短": {
+    "en": "Arms quickly; shocks 3 nearby zombies upon surfacing.",
+    "vi": "Thời gian mọc ngắn; khi trồi lên gây Nhiễm Điện 3 zombie quanh đó."
+  },
+  "击退整行的僵尸": {
+    "en": "Knocks back all zombies in its lane.",
+    "vi": "Đẩy lùi toàn bộ zombie trên cùng hàng."
+  },
+  "创飞！！全部创飞": {
+    "en": "Ram them!! Send 'em all flying!",
+    "vi": "Tông bay!! Húc văng hết đi!"
+  },
+  "初恋": {
+    "en": "First Love",
+    "vi": "Mối Tình Đầu"
+  },
+  "勇者菇": {
+    "en": "Hero-shroom",
+    "vi": "Nấm Dũng Sĩ"
+  },
+  "十分随机的一种僵尸": {
+    "en": "An extremely random kind of zombie.",
+    "vi": "Một loại zombie cực kỳ ngẫu nhiên."
+  },
+  "南瓜壳": {
+    "en": "Pumpkin",
+    "vi": "Vỏ Bí Ngô"
+  },
+  "卡槽冷却重置器": {
+    "en": "Seed Cooldown Resetter",
+    "vi": "Bộ Đặt Lại Hồi Chiêu"
+  },
+  "压扁接近的僵尸": {
+    "en": "Squashes approaching zombies.",
+    "vi": "Đè bẹp zombie tiến lại gần."
+  },
+  "压扁接近的僵尸...真的可以压扁吗？": {
+    "en": "Squashes approaching zombies... or does it really?",
+    "vi": "Đè bẹp zombie lại gần... thật sự đè được chứ?"
+  },
+  "压扁接近的僵尸并发射大量豌豆": {
+    "en": "Squashes approaching zombies and bursts out tons of peas.",
+    "vi": "Đè bẹp zombie lại gần và bắn ra hàng loạt đậu."
+  },
+  "原始机枪射手": {
+    "en": "Primal Gatling Pea",
+    "vi": "Súng Máy Nguyên Thủy"
+  },
+  "原始豌豆射手": {
+    "en": "Primal Peashooter",
+    "vi": "Đậu Nguyên Thủy"
+  },
+  "双向大喷菇": {
+    "en": "Split Fume-shroom",
+    "vi": "Nấm Phun Hai Chiều"
+  },
+  "双子向日葵": {
+    "en": "Twin Sunflower",
+    "vi": "Hướng Dương Đôi"
+  },
+  "双线射手": {
+    "en": "Split-Lane Peashooter",
+    "vi": "Đậu Hai Hàng"
+  },
+  "反向机枪射手": {
+    "en": "Reverse Gatling Pea",
+    "vi": "Súng Máy Bắn Ngược"
+  },
+  "发射一大堆星星，一段时间后消失": {
+    "en": "Unleashes a storm of stars, then disappears after a while.",
+    "vi": "Bắn ra hàng loạt ngôi sao rồi biến mất sau một lúc."
+  },
+  "发射三路的豌豆。当种植在边路时，不会浪费子弹": {
+    "en": "Shoots peas down 3 lanes without wasting shots on edge lanes.",
+    "vi": "Bắn đậu trên 3 hàng. Không lãng phí đạn khi trồng ở hàng rìa."
+  },
+  "发射令僵尸减速的鬼火豌豆": {
+    "en": "Fires Wisp Peas that chill and slow zombies.",
+    "vi": "Bắn Đậu Ma Trơi làm chậm zombie."
+  },
+  "发射会爆炸的子弹；死亡后爆炸": {
+    "en": "Fires explosive shots; explodes upon death.",
+    "vi": "Bắn đạn phát nổ; phát nổ khi chết."
+  },
+  "发射伤害较低的追踪僵尸的冰冻泡泡（种植在水上）": {
+    "en": "Fires low-damage homing frost bubbles at zombies (aquatic).",
+    "vi": "Bắn bong bóng băng truy đuổi sát thương thấp (trồng dưới nước)."
+  },
+  "发射可以冰冻僵尸的子弹。子弹命中僵尸时，若僵尸处于寒冷，伤害小幅提升；若僵尸处于冰冻，伤害大幅提升。": {
+    "en": "Fires freezing shots. Deals bonus damage to Chilled zombies and massive damage to Frozen ones.",
+    "vi": "Bắn đạn đóng băng. Tăng nhẹ sát thương lên zombie Lạnh Giá và tăng cực mạnh lên zombie Đóng Băng."
+  },
+  "发射回旋的全息豌豆，全息豌豆可穿透三只僵尸。不会被僵尸发现": {
+    "en": "Fires returning Holo Peas that pierce 3 zombies. Invisible to zombies.",
+    "vi": "Bắn Đậu Toàn Ảnh bay vòng xuyên 3 zombie. Không bị zombie phát hiện."
+  },
+  "发射大量子弹，攻击植物": {
+    "en": "Fires a barrage of bullets at plants.",
+    "vi": "Bắn hàng loạt đạn tấn công cây."
+  },
+  "发射大量随机的子弹后消失": {
+    "en": "Fires a flurry of random projectiles, then vanishes.",
+    "vi": "Bắn hàng loạt đạn ngẫu nhiên rồi biến mất."
+  },
+  "发射大量震撼僵尸的原始豌豆": {
+    "en": "Fires a volley of heavy Primal Peas that knock back and stun.",
+    "vi": "Bắn hàng loạt Đậu Nguyên Thủy gây choáng và đẩy lùi zombie."
+  },
+  "发射寒冷子弹，穿透一整行的植物": {
+    "en": "Fires chilling shots that pierce an entire row of plants.",
+    "vi": "Bắn đạn băng giá xuyên suốt cả một hàng cây."
+  },
+  "发射必定击退僵尸的子弹。月夜升级后：攻速降低，可以击退群体僵尸": {
+    "en": "Fires guaranteed knockback shots. Moonlit upgrade: slower fire rate, knocks back groups.",
+    "vi": "Bắn đạn chắc chắn đẩy lùi zombie. Nâng cấp Nguyệt Dạ: giảm tốc đánh, đẩy lùi cả nhóm."
+  },
+  "发射火焰豌豆": {
+    "en": "Fires flaming peas.",
+    "vi": "Bắn ra đậu lửa."
+  },
+  "发射爱心冰冻子弹，另小范围的僵尸冰冻；对寒冷的僵尸造成更高的伤害；对冰冻的僵尸解冻，并造成巨额伤害": {
+    "en": "Fires frost heart shots that freeze a small area, deal extra damage to Chilled, and shatter Frozen zombies for huge damage.",
+    "vi": "Bắn đạn tim băng đóng băng vùng nhỏ; tăng sát thương lên zombie Lạnh Giá; phá băng gây sát thương cực lớn."
+  },
+  "发射短距离穿透子弹，攻击时使自身以及前方两格的植物回血": {
+    "en": "Fires short-range piercing shots while healing itself and plants 2 tiles ahead.",
+    "vi": "Bắn đạn xuyên tầm ngắn, đồng thời hồi máu cho bản thân và 2 ô cây phía trước."
+  },
+  "发射赛博竹子，击中目标天上会掉落更多可以令僵尸感电的赛博竹子": {
+    "en": "Fires Cyber Bamboo; on hit, rains down extra Cyber Bamboo from above to Shock zombies.",
+    "vi": "Bắn Trúc Công Nghệ; khi trúng đích sẽ gọi thêm trúc rơi từ trời gây Nhiễm Điện."
+  },
+  "发射超多子弹，攻击任何线上的僵尸（种植在水上）": {
+    "en": "Fires a huge barrage of shots at zombies in any lane (aquatic).",
+    "vi": "Bắn cực nhiều đạn nhắm vào zombie ở mọi hàng (trồng dưới nước)."
+  },
+  "发射跟踪爆炸尖刺（种植在水上）": {
+    "en": "Fires homing explosive spikes (aquatic).",
+    "vi": "Bắn gai nổ truy đuổi (trồng dưới nước)."
+  },
+  "发射跟踪的尖刺或爆炸尖刺。月夜升级后：攻速略微降低，发射跟踪的毒尖刺或毒爆炸尖刺（种植在水上）": {
+    "en": "Fires homing spikes or blast spikes. Moonlit upgrade: slightly slower, fires homing Poison/Blast spikes (aquatic).",
+    "vi": "Bắn gai truy đuổi hoặc gai nổ. Nâng cấp Nguyệt Dạ: chậm hơn chút, bắn gai độc truy đuổi hoặc gai độc nổ (dưới nước)."
+  },
+  "发射随机的子弹": {
+    "en": "Fires random projectiles.",
+    "vi": "Bắn ra các loại đạn ngẫu nhiên."
+  },
+  "发射震慑僵尸的原始豌豆": {
+    "en": "Fires heavy Primal Peas that stun and knock back zombies.",
+    "vi": "Bắn Đậu Nguyên Thủy gây choáng và đẩy lùi zombie."
+  },
+  "发射魔法子弹，攻击植物并将植物向前拖拽": {
+    "en": "Fires magic bolts that damage plants and pull them forward.",
+    "vi": "Bắn đạn phép tấn công và kéo cây lên phía trước."
+  },
+  "受伤又如何，保护你的脑子才是最重要的事情": {
+    "en": "So what if it's hurt? Protecting your brains comes first.",
+    "vi": "Bị thương thì đã sao, bảo vệ bộ não của bạn mới là quan trọng nhất."
+  },
+  "受伤向日葵": {
+    "en": "Injured Sunflower",
+    "vi": "Hướng Dương Bị Thương"
+  },
+  "受伤的豌豆射手": {
+    "en": "Injured Peashooter",
+    "vi": "Đậu Bắn Bị Thương"
+  },
+  "只是朴质无华的投掷豌豆罢了": {
+    "en": "Just humbly and earnestly lobbing peas.",
+    "vi": "Chỉ là ném đậu một cách mộc mạc giản dị mà thôi."
+  },
+  "可以保护内部的植物": {
+    "en": "Protects the plant planted inside.",
+    "vi": "Bảo vệ cây trồng nằm bên trong."
+  },
+  "可以在不毛之地上栽种植物": {
+    "en": "Lets you plant on bare roofs or paved ground.",
+    "vi": "Cho phép trồng cây trên nền đất cứng."
+  },
+  "可以栽种植物的同时，定期生产小阳光": {
+    "en": "Holds plants while periodically producing Small Sun.",
+    "vi": "Vừa đỡ được cây trồng vừa định kỳ tạo Mặt trời nhỏ."
+  },
+  "可以点燃豌豆": {
+    "en": "Ignites passing peas into fireballs.",
+    "vi": "Châm lửa cho hạt đậu bay qua."
+  },
+  "可以种植在任意地方；为当前格子的所有植物回复大量血量，自己不会被僵尸发现。": {
+    "en": "Plantable anywhere; heals all plants on its tile heavily and stays invisible to zombies.",
+    "vi": "Trồng được mọi nơi; hồi nhiều máu cho mọi cây cùng ô, không bị zombie phát hiện."
+  },
+  "可以种植水生植物，不可种植睡莲": {
+    "en": "Holds aquatic plants (except Lily Pad).",
+    "vi": "Trồng được cây dưới nước, không trồng được Lá Sen."
+  },
+  "可以阻挡僵尸并让僵尸寒冷": {
+    "en": "Blocks zombies while chilling them.",
+    "vi": "Chặn zombie đồng thời gây Lạnh Giá."
+  },
+  "可爱向日葵": {
+    "en": "Cute Sunflower",
+    "vi": "Hướng Dương Đáng Yêu"
+  },
+  "可爱柠檬龙": {
+    "en": "Cute Lemon Dragon",
+    "vi": "Rồng Chanh Đáng Yêu"
+  },
+  "叶子保护伞": {
+    "en": "Umbrella Leaf",
+    "vi": "Lá Dù Bảo Vệ"
+  },
+  "同时发射寒冰豌豆和火焰豌豆": {
+    "en": "Fires both Ice Peas and Fire Peas at once.",
+    "vi": "Bắn đồng thời cả Đậu Băng và Đậu Lửa."
+  },
+  "向三路发射大量豌豆。豌豆不会被浪费": {
+    "en": "Fires a torrent of peas down 3 lanes without wasting shots.",
+    "vi": "Bắn lượng lớn đậu trên 3 hàng. Không lãng phí đạn."
+  },
+  "向三路发射腐蚀僵尸防具的强酸子弹，对有防具的僵尸造成巨量伤害": {
+    "en": "Fires armor-corroding acid down 3 lanes, dealing huge bonus damage to armored zombies.",
+    "vi": "Bắn đạn axit ăn mòn giáp trên 3 hàng, gây sát thương cực lớn lên zombie có giáp."
+  },
+  "向上下三路发射苹果，有概率发射令僵尸眩晕的金苹果。苹果不会被浪费": {
+    "en": "Fires apples down 3 lanes with a chance for stunning Golden Apples. No wasted shots.",
+    "vi": "Bắn táo trên 3 hàng, có tỷ lệ bắn Táo Vàng gây choáng. Không lãng phí đạn."
+  },
+  "向上下路发射豌豆。当种植在边路时，不会浪费子弹": {
+    "en": "Fires peas into the lanes above and below without wasting edge shots.",
+    "vi": "Bắn đậu lên hàng trên và dưới. Không lãng phí đạn ở hàng rìa."
+  },
+  "向上中下三行的敌人发射伤害较高的穿透孢子。月夜升级后：攻速降低，攻击范围改为一整行。": {
+    "en": "Fires high-damage piercing spores across 3 lanes. Moonlit upgrade: slower fire rate, hits the full row.",
+    "vi": "Bắn bào tử xuyên sát thương cao ra 3 hàng. Nâng cấp Nguyệt Dạ: đánh chậm hơn, bắn suốt cả hàng."
+  },
+  "向前方发射两个孢子。月夜升级后：攻速略微降低，额外发射两个寒冰孢子": {
+    "en": "Fires 2 spores ahead. Moonlit upgrade: slightly slower, fires 2 extra Ice Spores.",
+    "vi": "Bắn 2 bào tử phía trước. Nâng cấp Nguyệt Dạ: chậm hơn chút, bắn thêm 2 Bào Tử Băng."
+  },
+  "向敌人发射伤害较高的穿透孢子。月夜升级后：向敌人发射伤害较高的爆炸子弹。": {
+    "en": "Fires high-damage piercing spores. Moonlit upgrade: fires high-damage explosive shots.",
+    "vi": "Bắn bào tử xuyên sát thương cao. Nâng cấp Nguyệt Dạ: bắn đạn nổ sát thương cao."
+  },
+  "向敌人发射冻人的短程孢子": {
+    "en": "Fires short-range chilling spores at enemies.",
+    "vi": "Bắn bào tử băng tầm ngắn vào kẻ địch."
+  },
+  "向敌人发射冻人的短程孢子，孢子有概率变成电能子弹。当僵尸距离电能小喷菇过近时，必定发射电能子弹": {
+    "en": "Fires short-range chilling spores that may turn electric; guaranteed Shock bolts at point-blank range.",
+    "vi": "Bắn bào tử lạnh tầm ngắn, có tỷ lệ hóa đạn điện. Gần quá sẽ chắc chắn bắn đạn điện."
+  },
+  "向敌人发射短程孢子": {
+    "en": "Fires short-range spores at enemies.",
+    "vi": "Bắn bào tử tầm ngắn vào kẻ địch."
+  },
+  "向敌人发射穿透孢子": {
+    "en": "Fires piercing spores at enemies.",
+    "vi": "Bắn bào tử xuyên thấu vào kẻ địch."
+  },
+  "向敌人发射穿透孢子并造成寒冷": {
+    "en": "Fires piercing spores that Chill enemies.",
+    "vi": "Bắn bào tử xuyên thấu gây Lạnh Giá."
+  },
+  "向敌人发射穿透电能孢子，有概率使僵尸感电；对感电的僵尸造成更高的伤害": {
+    "en": "Fires piercing Shock spores with a chance to apply Shock; deals bonus damage to Shocked zombies.",
+    "vi": "Bắn bào tử điện xuyên thấu có tỷ lệ gây Nhiễm Điện; tăng sát thương lên zombie Nhiễm Điện."
+  },
+  "向日葵": {
+    "en": "Sunflower",
+    "vi": "Hướng Dương"
+  },
+  "向日葵女王": {
+    "en": "Sunflower Queen",
+    "vi": "Nữ Hoàng Hướng Dương"
+  },
+  "吞进肚子的僵尸被攻击会产生阳光": {
+    "en": "Attacks zombies inside its belly to produce Sun.",
+    "vi": "Tấn công zombie đã nuốt trong bụng sẽ sinh ra Mặt trời."
+  },
+  "吸血南瓜壳": {
+    "en": "Vampire Pumpkin",
+    "vi": "Bí Ngô Hút Máu"
+  },
+  "吸血向日葵": {
+    "en": "Vampire Sunflower",
+    "vi": "Hướng Dương Hút Máu"
+  },
+  "呆呆魅惑菇": {
+    "en": "Derpy Hypno-shroom",
+    "vi": "Nấm Mê Hoặc Ngố"
+  },
+  "啃咬僵尸后变化为随机的植物": {
+    "en": "Transforms into a random plant after biting a zombie.",
+    "vi": "Biến thành cây ngẫu nhiên sau khi cắn zombie."
+  },
+  "啃咬造成较高的伤害；会不定期投掷小鬼": {
+    "en": "Deals heavy bite damage; periodically throws Imps.",
+    "vi": "Cắn gây sát thương khá cao; thỉnh thoảng ném Zombie Nhí."
+  },
+  "啊呜一口吃掉僵尸": {
+    "en": "Gulp! Swallows a zombie whole.",
+    "vi": "Ngoàm một phát nuốt chửng zombie."
+  },
+  "啥都能秒": {
+    "en": "One-shots literally anything.",
+    "vi": "Cái gì cũng hạ gục tức thì."
+  },
+  "固定产生一个阳光。自身周围每有一个非月夜植物都会额外产生15阳光；给予自身周围的月夜植物升级。": {
+    "en": "Produces 1 Sun plus +15 Sun per nearby non-Moonlit plant; upgrades adjacent Moonlit plants.",
+    "vi": "Tạo 1 Mặt trời, mỗi cây không thuộc Nguyệt Dạ cạnh bên cộng thêm 15 Mặt trời; nâng cấp cây Nguyệt Dạ quanh đó."
+  },
+  "土豆地雷": {
+    "en": "Potato Mine",
+    "vi": "Mìn Khoai Tây"
+  },
+  "土豪橄榄球僵尸": {
+    "en": "Rich Football Zombie",
+    "vi": "Zombie Bóng Bầu Dục Đại Gia"
+  },
+  "土豪橄榄球僵尸视金钱如粪土。": {
+    "en": "Rich Football Zombie treats money like dirt.",
+    "vi": "Zombie Bóng Bầu Dục Đại Gia coi tiền như rác."
+  },
+  "在断手前持续发射子弹攻击植物；会跨越过遇到的第一棵植物，体育生跳的远": {
+    "en": "Fires shots at plants until its arm breaks; vaults the first plant it meets.",
+    "vi": "Bắn đạn liên tục tới khi gãy tay; nhảy qua cây đầu tiên gặp phải."
+  },
+  "地狱坚果": {
+    "en": "Hellnut",
+    "vi": "Óc Chó Địa Ngục"
+  },
+  "坑": {
+    "en": "Crater",
+    "vi": "Hố Bom"
+  },
+  "坚固粗壮的根可以令矿工僵尸强制出土": {
+    "en": "Thick, sturdy roots force Digger Zombies to surface.",
+    "vi": "Bộ rễ to khỏe ép Zombie Thợ Mỏ phải trồi lên."
+  },
+  "坚果": {
+    "en": "Wall-nut",
+    "vi": "Óc Chó"
+  },
+  "坚果旋转一小时": {
+    "en": "1-Hour Spinning Nut",
+    "vi": "Óc Chó Xoay Một Giờ"
+  },
+  "大丽菊": {
+    "en": "Dahlia",
+    "vi": "Hoa Thược Dược"
+  },
+  "大喷菇": {
+    "en": "Fume-shroom",
+    "vi": "Nấm Phun Độc"
+  },
+  "大嘴花": {
+    "en": "Chomper",
+    "vi": "Hoa Nuốt Chửng"
+  },
+  "天使猫猫星": {
+    "en": "Angel Cat-Star",
+    "vi": "Sao Mèo Thiên Sứ"
+  },
+  "子弹撑杆僵尸": {
+    "en": "Gunner Pole Vaulter",
+    "vi": "Zombie Nhảy Sào Bắn Súng"
+  },
+  "寒冰之花": {
+    "en": "Frost Blossom",
+    "vi": "Hoa Băng Giá"
+  },
+  "寒冰大喷菇": {
+    "en": "Ice Fume-shroom",
+    "vi": "Nấm Phun Băng"
+  },
+  "寒冰小喷菇": {
+    "en": "Ice Puff-shroom",
+    "vi": "Nấm Nhỏ Băng"
+  },
+  "寒冰樱桃炸弹": {
+    "en": "Ice Cherry Bomb",
+    "vi": "Bom Anh Đào Băng"
+  },
+  "寒冰菇": {
+    "en": "Ice-shroom",
+    "vi": "Nấm Băng"
+  },
+  "寒冰豌豆投手": {
+    "en": "Ice Pea-pult",
+    "vi": "Đậu Băng Ném"
+  },
+  "对前方的僵尸造成成超高的伤害。在场时，每秒耗费些许阳光。当阳光不足时，玫瑰刺客会退场": {
+    "en": "Deals massive damage ahead while draining Sun every second; leaves when Sun runs low.",
+    "vi": "Gây sát thương cực cao phía trước. Tiêu hao chút Mặt trời mỗi giây; thiếu Mặt trời sẽ rút lui."
+  },
+  "对附近小范围的僵尸造成伤害": {
+    "en": "Damages zombies in a small nearby radius.",
+    "vi": "Gây sát thương cho zombie trong vùng nhỏ lân cận."
+  },
+  "将你卡槽里的植物冷却随机重置": {
+    "en": "Randomly resets plant cooldowns in your seed slots.",
+    "vi": "Đặt lại ngẫu nhiên hồi chiêu các thẻ cây trên thanh chọn."
+  },
+  "小丑僵尸": {
+    "en": "Jack-in-the-Box Zombie",
+    "vi": "Zombie Hộp Nhạc Hề"
+  },
+  "小喷菇": {
+    "en": "Puff-shroom",
+    "vi": "Nấm Phun Nhỏ"
+  },
+  "小心...别让他吃掉你的脑子！": {
+    "en": "Careful... don't let it eat your brains!",
+    "vi": "Coi chừng... đừng để nó ăn mất não bạn!"
+  },
+  "小樱桃": {
+    "en": "Mini Cherry",
+    "vi": "Anh Đào Nhỏ"
+  },
+  "小鬼僵尸": {
+    "en": "Imp",
+    "vi": "Zombie Nhí"
+  },
+  "小鬼僵尸的移动速度极快，但是松弛的血量又弥补了这一优点": {
+    "en": "Imps move super fast, though their paper-thin HP balances that out.",
+    "vi": "Zombie Nhí chạy cực nhanh, nhưng lượng máu giấy đã bù lại ưu điểm đó."
+  },
+  "小鬼小丑僵尸": {
+    "en": "Imp Jack-in-the-Box",
+    "vi": "Zombie Nhí Hộp Hề"
+  },
+  "尖刺坚果": {
+    "en": "Spiky Wall-nut",
+    "vi": "Óc Chó Gai"
+  },
+  "尸僵掉吃口一呜啊": {
+    "en": "Nom! One-bite zombie snack!",
+    "vi": "Ngoàm! Làm gỏi zombie một miếng!"
+  },
+  "巨人读报僵尸": {
+    "en": "Gargantuar Newspaper",
+    "vi": "Khổng Lồ Đọc Báo"
+  },
+  "帮你存阳光呢！还不感谢阳光墓碑？": {
+    "en": "Saving up Sun for you! Better thank the Sun Gravestone.",
+    "vi": "Giữ hộ Mặt trời cho bạn đấy! Mau cảm ơn Bia Mộ Mặt Trời đi!"
+  },
+  "幻彩寒冰菇": {
+    "en": "Prismatic Ice-shroom",
+    "vi": "Nấm Băng Huyền Ảo"
+  },
+  "应该可以让一只僵尸为你作战....吧...": {
+    "en": "Should make one zombie fight for you... probably...",
+    "vi": "Chắc là sẽ khiến một zombie chiến đấu cho bạn... chắc vậy..."
+  },
+  "彩虹星星果": {
+    "en": "Rainbow Starfruit",
+    "vi": "Khế Cầu Vồng"
+  },
+  "彩虹门僵尸": {
+    "en": "Rainbow Shield Zombie",
+    "vi": "Zombie Cửa Cầu Vồng"
+  },
+  "很心疼自己的金桶，被打掉后加速": {
+    "en": "Loves its gold bucket—speeds up wildly once it's knocked off.",
+    "vi": "Rất xót cái xô vàng của mình, bị đánh rơi sẽ tăng tốc."
+  },
+  "很愤怒的僵尸，会快速的冲撞碰见的第一个植物，冲撞完成后消气": {
+    "en": "Furious zombie that charges rapidly into the first plant it meets, then calms down.",
+    "vi": "Zombie nổi giận lao cực nhanh húc cây đầu tiên gặp phải, húc xong mới nguôi."
+  },
+  "很普通的僵尸": {
+    "en": "Just a regular everyday zombie.",
+    "vi": "Một con zombie hết sức bình thường."
+  },
+  "很普通的墓碑": {
+    "en": "Just a regular everyday gravestone.",
+    "vi": "Một tấm bia mộ hết sức bình thường."
+  },
+  "很路障的僵尸": {
+    "en": "A very cone-headed zombie.",
+    "vi": "Zombie đội nón giao thông rất bình thường."
+  },
+  "很铁桶的僵尸": {
+    "en": "A very bucket-headed zombie.",
+    "vi": "Zombie đội xô sắt rất bình thường."
+  },
+  "快速的发射大量伤害较低的石榴子弹": {
+    "en": "Rapidly fires swarms of low-damage pomegranate seeds.",
+    "vi": "Bắn nhanh hàng loạt hạt lựu sát thương thấp."
+  },
+  "快速的发射大量伤害较低的石榴子弹。可以保护内部的植物": {
+    "en": "Rapidly fires pomegranate seeds while protecting the plant inside.",
+    "vi": "Bắn nhanh hàng loạt hạt lựu sát thương thấp. Bảo vệ cây bên trong."
+  },
+  "快速的发射超大量伤害较低的石榴子弹": {
+    "en": "Rapidly unleashes a massive storm of low-damage pomegranate seeds.",
+    "vi": "Bắn nhanh cực nhiều hạt lựu sát thương thấp."
+  },
+  "总有一天。。。": {
+    "en": "One day...",
+    "vi": "Rồi một ngày nào đó..."
+  },
+  "恶霸西瓜": {
+    "en": "Bully Melon-pult",
+    "vi": "Dưa Hấu Đầu Gấu"
+  },
+  "恶魔僵尸": {
+    "en": "Demon Zombie",
+    "vi": "Zombie Ác Quỷ"
+  },
+  "恶魔铁桶僵尸": {
+    "en": "Demon Buckethead",
+    "vi": "Zombie Xô Ác Quỷ"
+  },
+  "恶魔高坚果": {
+    "en": "Demon Tall-nut",
+    "vi": "Óc Chó Cao Ác Quỷ"
+  },
+  "愤怒僵尸": {
+    "en": "Rage Zombie",
+    "vi": "Zombie Phẫn Nộ"
+  },
+  "懒猫豆射手": {
+    "en": "Lazy Cat-Peashooter",
+    "vi": "Đậu Mèo Lười"
+  },
+  "懒猫豆射手一点都不懒好嘛？": {
+    "en": "Lazy Cat-Peashooter isn't lazy at all, okay?!",
+    "vi": "Đậu Mèo Lười chẳng lười chút nào đâu nhé?!"
+  },
+  "执旗桃金娘": {
+    "en": "Flag-Bearer Myrtle",
+    "vi": "Đào Kim Nương Cầm Cờ"
+  },
+  "投掷旋转的尖刺穿透僵尸；死亡后转换为珊瑚地刺，对经过的僵尸造成伤害。": {
+    "en": "Throws spinning piercing spikes; turns into a Coral Spikeweed on death to damage passersby.",
+    "vi": "Ném gai xoáy xuyên zombie; khi chết hóa thành Gai San Hô gây sát thương zombie đi qua."
+  },
+  "投掷毒西瓜，对范围内的僵尸施加毒素": {
+    "en": "Lobs toxic melons that Poison zombies in an area.",
+    "vi": "Ném dưa độc gây Trúng Độc cho zombie trong vùng."
+  },
+  "投掷西瓜对范围内的僵尸造成伤害": {
+    "en": "Lobs melons that deal splash damage to zombies.",
+    "vi": "Ném dưa hấu gây sát thương lan cho zombie."
+  },
+  "投掷西瓜对范围内的僵尸造成伤害。没别的，纯劲儿大": {
+    "en": "Lobs melons for splash damage. Nothing fancy—just pure brute strength.",
+    "vi": "Ném dưa hấu gây sát thương lan. Chẳng có gì ngoài lực tay cực khỏe."
+  },
+  "投掷让僵尸中毒的毒大蒜，优先瞄准未中毒的僵尸": {
+    "en": "Lobs Poison Garlic, prioritizing unpoisoned zombies.",
+    "vi": "Ném Tỏi Độc, ưu tiên nhắm zombie chưa Trúng Độc."
+  },
+  "投掷造成减速的豌豆": {
+    "en": "Lobs peas that slow zombies down.",
+    "vi": "Ném đậu làm chậm zombie."
+  },
+  "投掷钱袋子子弹，命中僵尸有概率获得银币，小概率获得金币。": {
+    "en": "Lobs moneybags with a chance to drop Silver Coins and a small chance for Gold Coins.",
+    "vi": "Ném túi tiền trúng zombie có tỷ lệ rơi Xu Bạc, tỷ lệ nhỏ rơi Xu Vàng."
+  },
+  "掉落报纸后暴怒": {
+    "en": "Enrages once its newspaper is destroyed.",
+    "vi": "Nổi điên sau khi bị rớt mất tờ báo."
+  },
+  "掉落报纸后暴怒；血量极高": {
+    "en": "Enrages when its newspaper drops; extremely high HP.",
+    "vi": "Nổi điên sau khi rớt báo; máu cực kỳ trâu."
+  },
+  "提供两次小阳光后退场。她都这样了，你还想让她上战场吗？？": {
+    "en": "Drops Small Sun twice and leaves. She's in this state—you really still send her out?!",
+    "vi": "Tạo 2 Mặt trời nhỏ rồi rút lui. Tàn tạ thế này mà bạn vẫn bắt ra trận à?!"
+  },
+  "提供你更多额外的阳光": {
+    "en": "Gives you even more bonus Sun.",
+    "vi": "Cung cấp thêm thật nhiều Mặt trời."
+  },
+  "提供你较多的额外阳光；可点燃经过的豌豆；每隔一段时间发射跟踪瓜子攻击僵尸；灼烧附近的僵尸": {
+    "en": "Generates bonus Sun, ignites peas, fires homing seeds, and scorches nearby zombies.",
+    "vi": "Tạo nhiều Mặt trời, châm lửa đậu, bắn hạt truy đuổi và thiêu đốt zombie gần."
+  },
+  "提供你额外的银币/金币/钻石。可以种植在任意地方": {
+    "en": "Generates bonus Silver, Gold, or Diamonds. Plantable anywhere.",
+    "vi": "Tạo thêm Xu Bạc/Xu Vàng/Kim Cương. Có thể trồng ở mọi nơi."
+  },
+  "提供你额外的阳光": {
+    "en": "Gives you extra Sun.",
+    "vi": "Cung cấp thêm Mặt trời cho bạn."
+  },
+  "提供你额外的阳光。可以种植在任意地方": {
+    "en": "Gives you extra Sun. Can be planted anywhere.",
+    "vi": "Cung cấp thêm Mặt trời. Có thể trồng ở mọi nơi."
+  },
+  "提供你额外的阳光，有概率多生产一个小阳光": {
+    "en": "Gives extra Sun, with a chance to spawn a bonus Small Sun.",
+    "vi": "Cung cấp thêm Mặt trời, có tỷ lệ tạo thêm một Mặt trời nhỏ."
+  },
+  "提供少量的阳光，长大后提供正常的阳光": {
+    "en": "Starts with Small Sun, then produces full Sun once grown.",
+    "vi": "Tạo ít Mặt trời lúc nhỏ, lớn lên tạo Mặt trời bình thường."
+  },
+  "携带时，游戏开始获得少量阳光。首次种植后种植所需阳光增加。发射大量豌豆和星星，发射一定次数后发射一个大星星，概率发射追踪星星": {
+    "en": "Grants starting Sun when equipped; cost rises after 1st plant. Fires peas, stars, big stars & homing stars.",
+    "vi": "Mang theo được tặng ít Mặt trời đầu trận; giá tăng sau lần trồng đầu. Bắn nhiều đậu, sao, sao lớn & sao truy đuổi."
+  },
+  "撑杆僵尸": {
+    "en": "Pole Vaulting Zombie",
+    "vi": "Zombie Nhảy Sào"
+  },
+  "攻击任何线上的僵尸（种植在水上）": {
+    "en": "Attacks zombies in any lane (aquatic).",
+    "vi": "Tấn công zombie ở bất kỳ hàng nào (trồng dưới nước)."
+  },
+  "攻击自身左边的所有僵尸": {
+    "en": "Attacks all zombies to its left.",
+    "vi": "Tấn công toàn bộ zombie phía bên trái mình."
+  },
+  "敌人接触后爆炸, 但需要时间安放": {
+    "en": "Explodes on contact, though it takes time to arm.",
+    "vi": "Nổ tung khi kẻ địch chạm vào, nhưng cần thời gian chuẩn bị."
+  },
+  "斯巴达克斯孢": {
+    "en": "Spartacus-shroom",
+    "vi": "Nấm Chiến Binh Sparta"
+  },
+  "普通僵尸": {
+    "en": "Basic Zombie",
+    "vi": "Zombie Thường"
+  },
+  "普通墓碑": {
+    "en": "Basic Gravestone",
+    "vi": "Bia Mộ Thường"
+  },
+  "暗影桃金娘": {
+    "en": "Shadow Myrtle",
+    "vi": "Đào Kim Nương Bóng Tối"
+  },
+  "月夜三头大喷菇": {
+    "en": "Moonlit Tri-Fume-shroom",
+    "vi": "Nấm Phun Ba Đầu Nguyệt Dạ"
+  },
+  "月夜大喷菇": {
+    "en": "Moonlit Fume-shroom",
+    "vi": "Nấm Phun Nguyệt Dạ"
+  },
+  "月夜猫尾草": {
+    "en": "Moonlit Cattail",
+    "vi": "Đuôi Mèo Nguyệt Dạ"
+  },
+  "月夜精灵球": {
+    "en": "Moonlit Pokéball",
+    "vi": "Cầu Tinh Linh Nguyệt Dạ"
+  },
+  "月夜菇": {
+    "en": "Moonlit-shroom",
+    "vi": "Nấm Nguyệt Dạ"
+  },
+  "月夜豌豆射手": {
+    "en": "Moonlit Peashooter",
+    "vi": "Đậu Bắn Nguyệt Dạ"
+  },
+  "月夜阳光保护伞": {
+    "en": "Moonlit Sun Umbrella",
+    "vi": "Dù Mặt Trời Nguyệt Dạ"
+  },
+  "有概率被僵尸无视": {
+    "en": "Has a chance to be ignored by zombies.",
+    "vi": "Có tỷ lệ bị zombie phớt lờ."
+  },
+  "机枪射手": {
+    "en": "Gatling Pea",
+    "vi": "Đậu Súng Máy"
+  },
+  "机枪投手": {
+    "en": "Gatling-pult",
+    "vi": "Đậu Súng Máy Ném"
+  },
+  "机枪机枪石榴": {
+    "en": "Double Gatling Pomegranate",
+    "vi": "Lựu Súng Máy Kép"
+  },
+  "机枪石榴": {
+    "en": "Gatling Pomegranate",
+    "vi": "Lựu Súng Máy"
+  },
+  "机枪石榴壳": {
+    "en": "Gatling Pomegranate Shell",
+    "vi": "Vỏ Lựu Súng Máy"
+  },
+  "机械僵尸麋鹿": {
+    "en": "Mecha Zombie Reindeer",
+    "vi": "Tuần Lộc Zombie Cơ Khí"
+  },
+  "杂草": {
+    "en": "Weed",
+    "vi": "Cỏ Dại"
+  },
+  "树坚果": {
+    "en": "Tree-nut",
+    "vi": "Óc Chó Cổ Thụ"
+  },
+  "棱镜果": {
+    "en": "Prism Fruit",
+    "vi": "Quả Lăng Kính"
+  },
+  "模仿小草": {
+    "en": "Mimic Sprout",
+    "vi": "Cỏ Non Bắt Chước"
+  },
+  "樱桃炸弹": {
+    "en": "Cherry Bomb",
+    "vi": "Bom Anh Đào"
+  },
+  "橄榄球僵尸": {
+    "en": "Football Zombie",
+    "vi": "Zombie Bóng Bầu Dục"
+  },
+  "橄榄球僵尸的表演秀。": {
+    "en": "Football Zombie's big showtime.",
+    "vi": "Màn trình diễn của Zombie Bóng Bầu Dục."
+  },
+  "橙梦露炮手": {
+    "en": "Orange Monroe Cannon",
+    "vi": "Pháo Thủ Cam Monroe"
+  },
+  "毁灭傻呆瓜": {
+    "en": "Doom Derpy Squash",
+    "vi": "Bí Ngố Hủy Diệt"
+  },
+  "毁灭菇": {
+    "en": "Doom-shroom",
+    "vi": "Nấm Hủy Diệt"
+  },
+  "每过一段时间，灼烧周围3*3范围的植物。火焰植物会免疫灼烧伤害": {
+    "en": "Periodically scorches plants in a 3x3 area. Fire plants are immune.",
+    "vi": "Định kỳ thiêu đốt cây trong vùng 3x3 xung quanh. Cây hệ Lửa miễn nhiễm."
+  },
+  "每过一段时间，给场上所有普通僵尸附加铁桶。一个普通僵尸只能附加一次。": {
+    "en": "Periodically places buckets onto all Basic Zombies (once per zombie).",
+    "vi": "Định kỳ đội xô sắt cho toàn bộ Zombie Thường (tối đa 1 lần mỗi con)."
+  },
+  "每过一段时间，给本行的普通僵尸类僵尸给予狂暴，加速。": {
+    "en": "Periodically enrages and speeds up Basic-type zombies in its lane.",
+    "vi": "Định kỳ ban cuồng nộ và tăng tốc cho zombie dạng thường cùng hàng."
+  },
+  "每隔一段时间产生大量阳光。场上此植物越多，费用越高": {
+    "en": "Periodically produces tons of Sun. Cost rises with each copy on the lawn.",
+    "vi": "Định kỳ tạo cực nhiều Mặt trời. Càng nhiều cây này trên sân, giá càng cao."
+  },
+  "每隔一段时间吸收自己所保护植物的血量，转化为自身的血量。": {
+    "en": "Periodically drains HP from the plant it protects to heal itself.",
+    "vi": "Định kỳ hút máu của cây được bảo vệ để chuyển hóa thành máu bản thân."
+  },
+  "每隔一段时间造成一次范围的小爆炸。会炸毁其他全息植物": {
+    "en": "Periodically triggers a small AoE blast, destroying nearby Holo plants.",
+    "vi": "Định kỳ tạo vụ nổ nhỏ xung quanh. Sẽ làm nổ các cây Toàn Ảnh khác."
+  },
+  "每隔一段时间，对一只僵尸感电并造成巨额伤害。": {
+    "en": "Periodically Shocks one zombie for massive damage.",
+    "vi": "Định kỳ gây Nhiễm Điện và sát thương cực lớn lên một zombie."
+  },
+  "每隔一段时间，生产一张寒冰樱桃卡片": {
+    "en": "Periodically spawns an Ice Cherry Bomb seed packet.",
+    "vi": "Định kỳ tạo ra một thẻ Bom Anh Đào Băng."
+  },
+  "每隔一段时间，秒杀场上六只僵尸": {
+    "en": "Periodically instant-kills 6 zombies on the lawn.",
+    "vi": "Định kỳ hạ gục tức thì 6 zombie trên sân."
+  },
+  "毒大蒜投手": {
+    "en": "Poison Garlic-pult",
+    "vi": "Tỏi Độc Ném"
+  },
+  "毒液西瓜": {
+    "en": "Venom Melon-pult",
+    "vi": "Dưa Hấu Độc"
+  },
+  "水盆": {
+    "en": "Water Pot",
+    "vi": "Chậu Nước"
+  },
+  "没别的，就是硬！": {
+    "en": "Nothing else to it—just rock hard!",
+    "vi": "Chẳng có gì khác, chỉ là cực kỳ cứng!"
+  },
+  "没被啃咬时，会急速回血": {
+    "en": "Rapidly regenerates HP when not being eaten.",
+    "vi": "Hồi máu cực nhanh khi không bị cắn."
+  },
+  "潘多拉之芽": {
+    "en": "Pandora's Sprout",
+    "vi": "Mầm Pandora"
+  },
+  "潘多拉保护伞": {
+    "en": "Pandora Umbrella",
+    "vi": "Lá Dù Pandora"
+  },
+  "火炬树桩": {
+    "en": "Torchwood",
+    "vi": "Gốc Cây Đuốc"
+  },
+  "火炬毁灭菇": {
+    "en": "Torch Doom-shroom",
+    "vi": "Nấm Đuốc Hủy Diệt"
+  },
+  "火焰豌豆射手": {
+    "en": "Fire Peashooter",
+    "vi": "Đậu Lửa"
+  },
+  "灼烧墓碑": {
+    "en": "Scorching Gravestone",
+    "vi": "Bia Mộ Thiêu Đốt"
+  },
+  "炸掉一定区域内的所有僵尸": {
+    "en": "Blows up all zombies in an area.",
+    "vi": "Cho nổ tung toàn bộ zombie trong vùng."
+  },
+  "炸掉一定区域内的所有僵尸。不需要阳光，没有冷却，但是需要在商店购买使用次数。卡槽上的数字为剩余使用次数": {
+    "en": "Blows up zombies in an area. 0 Sun, no cooldown, but requires Shop charges (counter shows uses left).",
+    "vi": "Thổi bay zombie trong vùng. Tốn 0 Mặt trời, không hồi chiêu, cần mua lượt dùng ở Cửa Hàng."
+  },
+  "点击可切换：快速的秒杀单个僵尸或者慢速的秒杀一群僵尸。群攻模式下攻速很慢。不被僵尸啃咬时，会缓慢的回血": {
+    "en": "Tap to switch: fast single-target insta-kill or slow AoE insta-kill. Slowly heals when not eaten.",
+    "vi": "Chạm để đổi: hạ nhanh 1 mục tiêu hoặc hạ chậm cả nhóm. Tự hồi máu chậm khi không bị cắn."
+  },
+  "点击消耗阳光发射小范围爆炸的光弹": {
+    "en": "Tap to spend Sun and fire a small explosive light orb.",
+    "vi": "Chạm để tốn Mặt trời bắn ra cầu ánh sáng nổ vùng nhỏ."
+  },
+  "爆炸伽刚特尔": {
+    "en": "Blast Gargantuar",
+    "vi": "Khổng Lồ Nổ Tung"
+  },
+  "爆炸伽刚特尔锤击时会发生爆炸，扔小鬼后会加速，持续到碰到植物或者被减速": {
+    "en": "Smashing triggers blasts; speeds up after throwing its Imp until hitting a plant or getting slowed.",
+    "vi": "Đập đất gây nổ; ném Zombie Nhí xong sẽ tăng tốc tới khi đụng cây hoặc bị làm chậm."
+  },
+  "爆炸后发射五个爆炸小星星": {
+    "en": "Bursts into 5 explosive mini-stars upon detonation.",
+    "vi": "Nổ tung rồi bắn ra 5 ngôi sao nhỏ phát nổ."
+  },
+  "爆炸坚果": {
+    "en": "Explode-o-nut",
+    "vi": "Óc Chó Nổ"
+  },
+  "爆炸时减速范围内的僵尸并造成少量伤害": {
+    "en": "Chills nearby zombies and deals light damage on detonation.",
+    "vi": "Khi nổ làm chậm zombie xung quanh và gây sát thương nhẹ."
+  },
+  "爆炸杨桃": {
+    "en": "Explosive Starfruit",
+    "vi": "Khế Nổ"
+  },
+  "爆炸猫尾草": {
+    "en": "Blast Cattail",
+    "vi": "Đuôi Mèo Nổ"
+  },
+  "猫尾草": {
+    "en": "Cattail",
+    "vi": "Đuôi Mèo"
+  },
+  "猫猫星机枪": {
+    "en": "Starcat Gatling",
+    "vi": "Súng Máy Mèo Sao"
+  },
+  "猫豆子射手": {
+    "en": "MiaoDouzi Shooter",
+    "vi": "Xạ Thủ Mèo Đậu"
+  },
+  "玫瑰剑客": {
+    "en": "Rose Swordsman",
+    "vi": "Kiếm Sĩ Hoa Hồng"
+  },
+  "珊瑚蝾螈": {
+    "en": "Coral Salamander",
+    "vi": "Kỳ Nhông San Hô"
+  },
+  "甜蜜法师槲寄生": {
+    "en": "Sweet Mage Mistletoe",
+    "vi": "Pháp Sư Tầm Gửi Ngọt Ngào"
+  },
+  "生成一只魅惑铁桶僵尸": {
+    "en": "Spawns a hypnotized Buckethead Zombie.",
+    "vi": "Triệu hồi một Zombie Xô Sắt bị thôi miên."
+  },
+  "电能土豆雷": {
+    "en": "Volt Potato Mine",
+    "vi": "Mìn Khoai Tây Điện"
+  },
+  "电能大喷菇": {
+    "en": "Volt Fume-shroom",
+    "vi": "Nấm Phun Điện"
+  },
+  "电能小喷菇": {
+    "en": "Volt Puff-shroom",
+    "vi": "Nấm Nhỏ Điện"
+  },
+  "矿工僵尸": {
+    "en": "Digger Zombie",
+    "vi": "Zombie Thợ Mỏ"
+  },
+  "破损南瓜壳": {
+    "en": "Cracked Pumpkin",
+    "vi": "Vỏ Bí Ngô Sứt Mẻ"
+  },
+  "破烂叶子保护伞": {
+    "en": "Tattered Umbrella Leaf",
+    "vi": "Lá Dù Tả Tơi"
+  },
+  "礼盒僵尸": {
+    "en": "Giftbox Zombie",
+    "vi": "Zombie Hộp Quà"
+  },
+  "礼盒大嘴花": {
+    "en": "Giftbox Chomper",
+    "vi": "Hoa Nuốt Chửng Hộp Quà"
+  },
+  "礼盒射手": {
+    "en": "Giftbox Peashooter",
+    "vi": "Đậu Hộp Quà"
+  },
+  "种下立刻冻结场上的僵尸，之后每次点击也可以冻结。点击三次后消失": {
+    "en": "Freezes all zombies when planted and on each tap; vanishes after 3 taps.",
+    "vi": "Vừa trồng liền đóng băng cả sân, bấm vào cũng đóng băng thêm. Biến mất sau 3 lần bấm."
+  },
+  "种植后立刻给予周围的月夜植物升级。自身需要通过月夜升级才可生长。（提示：此植物即使未生长的产能也和生长后的阳光菇一致）": {
+    "en": "Upgrades nearby Moonlit plants on planting; needs Moonlit upgrade to grow (matches grown Sun-shroom output even unupgraded).",
+    "vi": "Vừa trồng nâng cấp ngay cây Nguyệt Dạ quanh nó; tự nó cần nâng cấp Nguyệt Dạ để lớn (sản lượng sẵn bằng Nấm Mặt Trời trưởng thành)."
+  },
+  "种植后，模仿下一个种植的植物。模仿完成后才可以进入冷却时间": {
+    "en": "Copies the next plant you place. Cooldown begins only after mimicking.",
+    "vi": "Sao chép cây tiếp theo bạn trồng. Chỉ bắt đầu hồi chiêu sau khi biến hình xong."
+  },
+  "空心高坚果": {
+    "en": "Hollow Tall-nut",
+    "vi": "Óc Chó Cao Rỗng Ruột"
+  },
+  "窝瓜": {
+    "en": "Squash",
+    "vi": "Bí Đè"
+  },
+  "立刻生产一些阳光后消失": {
+    "en": "Produces a burst of Sun immediately and disappears.",
+    "vi": "Lập tức tạo ra một ít Mặt trời rồi biến mất."
+  },
+  "等待一段时间后落地造成大范围毁灭伤害": {
+    "en": "Hovers briefly, then slams down for massive AoE doom damage.",
+    "vi": "Chờ một lúc rồi rơi xuống gây sát thương hủy diệt diện rộng."
+  },
+  "红眼伽刚特尔": {
+    "en": "Giga-Gargantuar",
+    "vi": "Khổng Lồ Mắt Đỏ"
+  },
+  "红眼伽刚特尔也是一种巨型僵尸": {
+    "en": "Giga-Gargantuar is also a towering giant zombie.",
+    "vi": "Khổng Lồ Mắt Đỏ cũng là một loại zombie khổng lồ."
+  },
+  "胆小菇": {
+    "en": "Scaredy-shroom",
+    "vi": "Nấm Nhút Nhát"
+  },
+  "胡乱的发射豌豆": {
+    "en": "Fires peas wildly in chaotic directions.",
+    "vi": "Bắn đậu loạn xạ khắp mọi hướng."
+  },
+  "能砍能防！画师：无忆清为": {
+    "en": "Slashes and tanks! Artist: Wuyi Qingwei",
+    "vi": "Vừa chém vừa đỡ đòn! Họa sĩ: Wuyi Qingwei"
+  },
+  "花嘴大": {
+    "en": "Chomper-Reverse",
+    "vi": "Hoa Nuốt Ngược"
+  },
+  "花盆": {
+    "en": "Flower Pot",
+    "vi": "Chậu Hoa"
+  },
+  "苹果迫击炮": {
+    "en": "Apple Mortar",
+    "vi": "Súng Cối Táo"
+  },
+  "草本高坚果": {
+    "en": "Herbal Tall-nut",
+    "vi": "Óc Chó Cao Thảo Mộc"
+  },
+  "螺旋珊瑚": {
+    "en": "Spiral Coral",
+    "vi": "San Hô Xoắn Ốc"
+  },
+  "蟑螂茄子": {
+    "en": "Roach Eggplant",
+    "vi": "Cà Tím Gián"
+  },
+  "血量极高": {
+    "en": "Extremely high HP.",
+    "vi": "Lượng máu cực kỳ cao."
+  },
+  "血量极高。持续掉血产阳光（血越少产越多）；血量低于20%自动回血；死亡时秒杀全场。": {
+    "en": "Ultra-high HP. Bleeds to make Sun (more at low HP), heals below 20%, and wipes the lawn on death.",
+    "vi": "Máu cực cao. Tự mất máu tạo Mặt trời (càng ít máu tạo càng nhiều); dưới 20% tự hồi máu; chết sẽ xóa sổ cả sân."
+  },
+  "血量极高，自身每隔一段时间会掉血，被僵尸攻击时无敌并回血。每隔一段时间，生产一只魅惑恶魔僵尸": {
+    "en": "Ultra-high HP. Drains own HP over time, turns invincible & heals under attack, and spawns hypnotized Demon Zombies.",
+    "vi": "Máu cực cao. Tự rút máu theo thời gian, bất tử và hồi máu khi bị cắn; định kỳ tạo Zombie Ác Quỷ đồng minh."
+  },
+  "血量较高，血量越低，攻击速度越快。每次攻击会恢复血量": {
+    "en": "High HP; attacks faster at lower HP and heals with every hit.",
+    "vi": "Máu cao; càng ít máu đánh càng nhanh. Mỗi đòn đánh tự hồi máu."
+  },
+  "被任何僵尸无视，但是可以阻挡跳跃": {
+    "en": "Ignored by all zombies, yet blocks vaulting zombies.",
+    "vi": "Bị mọi zombie phớt lờ, nhưng vẫn chặn được zombie nhảy."
+  },
+  "被僵尸无视。僵尸靠近时，啃咬僵尸": {
+    "en": "Ignored by zombies. Bites any zombie that gets close.",
+    "vi": "Bị zombie phớt lờ. Khi zombie tới gần sẽ cắn trả."
+  },
+  "西瓜": {
+    "en": "Melon-pult",
+    "vi": "Dưa Hấu Ném"
+  },
+  "让一只僵尸为你作战": {
+    "en": "Makes a zombie fight on your side.",
+    "vi": "Khiến một zombie chiến đấu về phe bạn."
+  },
+  "请输入文本": {
+    "en": "Enter text...",
+    "vi": "Nhập văn bản..."
+  },
+  "读报僵尸": {
+    "en": "Newspaper Zombie",
+    "vi": "Zombie Đọc Báo"
+  },
+  "豌豆射手": {
+    "en": "Peashooter",
+    "vi": "Đậu Bắn"
+  },
+  "豌豆投手": {
+    "en": "Pea-pult",
+    "vi": "Đậu Ném"
+  },
+  "豌豆窝瓜": {
+    "en": "Pea-Squash",
+    "vi": "Đậu Bí Đè"
+  },
+  "豌豆迫击炮": {
+    "en": "Pea Mortar",
+    "vi": "Súng Cối Đậu"
+  },
+  "赛博竹子射手": {
+    "en": "Cyber Bamboo Shooter",
+    "vi": "Xạ Thủ Trúc Công Nghệ"
+  },
+  "起源樱桃炸弹": {
+    "en": "Origin Cherry Bomb",
+    "vi": "Bom Anh Đào Khởi Nguyên"
+  },
+  "超级机枪僵尸": {
+    "en": "Super Gatling Zombie",
+    "vi": "Zombie Súng Máy Siêu Cấp"
+  },
+  "超级机枪射手": {
+    "en": "Super Gatling Pea",
+    "vi": "Đậu Súng Máy Siêu Cấp"
+  },
+  "路障僵尸": {
+    "en": "Conehead Zombie",
+    "vi": "Zombie Nón Giao Thông"
+  },
+  "路障礼盒僵尸": {
+    "en": "Conehead Giftbox Zombie",
+    "vi": "Zombie Nón Hộp Quà"
+  },
+  "蹦极僵尸": {
+    "en": "Bungee Zombie",
+    "vi": "Zombie Đu Dây"
+  },
+  "蹦极僵尸从天上攻击，偷取你的植物": {
+    "en": "Drops from the sky to steal your plants.",
+    "vi": "Tấn công từ trên trời, chuyên đi trộm cây của bạn."
+  },
+  "近战攻击僵尸，每秒会扣血，击中僵尸可以生产阳光": {
+    "en": "Melee strikes zombies, loses HP per second, and generates Sun on hit.",
+    "vi": "Cận chiến tấn công zombie, tự mất máu mỗi giây, đánh trúng tạo Mặt trời."
+  },
+  "这种僵尸不知为何能从礼盒中掏出无穷无尽的小鬼僵尸。": {
+    "en": "Somehow pulls an endless stream of Imps out of its giftbox.",
+    "vi": "Không hiểu sao có thể lôi ra vô tận Zombie Nhí từ chiếc hộp quà."
+  },
+  "这种僵尸从天而降，死亡后会掉落礼盒。": {
+    "en": "Drops from the sky and leaves behind a Giftbox on death.",
+    "vi": "Rơi xuống từ trên trời, khi chết sẽ rớt lại hộp quà."
+  },
+  "这种僵尸带着个会爆炸的潘多拉盒子": {
+    "en": "Carries an explosive Pandora's Box.",
+    "vi": "Con zombie này mang theo một chiếc Hộp Pandora phát nổ."
+  },
+  "这种僵尸带着个会爆炸的潘多拉盒子......和一大堆小鬼僵尸？！早爆概率更高，爆炸后产生一大堆小鬼僵尸": {
+    "en": "Carries a Pandora's Box... packed with Imps?! Higher early-pop chance, bursting into a horde of Imps.",
+    "vi": "Mang theo Hộp Pandora phát nổ... cùng cả đống Zombie Nhí?! Dễ nổ sớm hơn, nổ xong bung ra cả bầy Nhí."
+  },
+  "这种僵尸通过挖隧道来到达你植物阵营的中心来进行偷袭。": {
+    "en": "Tunnels underground right into the middle of your defense for a sneak attack.",
+    "vi": "Đào hầm chui thẳng tới giữa đội hình cây để đánh úp."
+  },
+  "这种僵尸通过挖隧道来穿过你的防御。": {
+    "en": "Digs underground to bypass your frontline defenses.",
+    "vi": "Đào đường hầm xuyên qua tuyến phòng ngự của bạn."
+  },
+  "远程射手, 但敌人靠近时会变成其他植物，远离僵尸时恢复胆小菇。白天不会增加阳光": {
+    "en": "Ranged shooter that morphs into random plants when enemies near, reverting when safe. No extra Sun cost by day.",
+    "vi": "Bắn tầm xa, nhưng biến thành cây khác khi địch lại gần và trở lại khi an toàn. Ban ngày không tăng giá Mặt trời."
+  },
+  "远程射手, 但敌人靠近时会蜷缩不动": {
+    "en": "Long-range shooter that hides in its cap when enemies get close.",
+    "vi": "Xạ thủ tầm xa, nhưng sẽ rụt đầu trốn khi kẻ địch tới gần."
+  },
+  "造成大范围的毁灭伤害": {
+    "en": "Deals massive doom damage over a huge area.",
+    "vi": "Gây sát thương hủy diệt trên diện rộng."
+  },
+  "造成大范围的毁灭伤害,将大范围的豌豆点燃，并留下一个火炬树桩": {
+    "en": "Deals massive AoE doom damage, ignites peas widely, and leaves a Torchwood behind.",
+    "vi": "Gây sát thương hủy diệt diện rộng, châm lửa đậu xung quanh và để lại Gốc Cây Đuốc."
+  },
+  "金桶僵尸": {
+    "en": "Gold Bucket Zombie",
+    "vi": "Zombie Xô Vàng"
+  },
+  "金钱樱桃炸弹": {
+    "en": "Money Cherry Bomb",
+    "vi": "Bom Anh Đào Tiền Bạc"
+  },
+  "金鱼草种荚": {
+    "en": "Snapdragon Pod",
+    "vi": "Kén Rồng Mõm Sói"
+  },
+  "钢铁高坚果": {
+    "en": "Steel Tall-nut",
+    "vi": "Óc Chó Cao Thép"
+  },
+  "钱袋子投手": {
+    "en": "Moneybag-pult",
+    "vi": "Cây Ném Túi Tiền"
+  },
+  "铁桶僵尸": {
+    "en": "Buckethead Zombie",
+    "vi": "Zombie Xô Sắt"
+  },
+  "铁桶掉落后，从天上召唤一大堆僵尸": {
+    "en": "When its bucket falls off, summons a horde of zombies from the sky.",
+    "vi": "Sau khi rơi xô sắt, triệu hồi cả bầy zombie từ trên trời xuống."
+  },
+  "铁门僵尸": {
+    "en": "Screen Door Zombie",
+    "vi": "Zombie Cửa Sắt"
+  },
+  "长枪龙葵": {
+    "en": "Lance Nightshade",
+    "vi": "Thương Thủ Long Quỳ"
+  },
+  "阳光墓碑": {
+    "en": "Sun Gravestone",
+    "vi": "Bia Mộ Mặt Trời"
+  },
+  "阳光精灵球": {
+    "en": "Sun Pokéball",
+    "vi": "Cầu Tinh Linh Mặt Trời"
+  },
+  "阳光花盆": {
+    "en": "Sun Flower Pot",
+    "vi": "Chậu Hoa Mặt Trời"
+  },
+  "阳光菇": {
+    "en": "Sun-shroom",
+    "vi": "Nấm Mặt Trời"
+  },
+  "阳光豆": {
+    "en": "Sun Bean",
+    "vi": "Đậu Mặt Trời"
+  },
+  "阻挡僵尸的同时，对僵尸造成伤害": {
+    "en": "Blocks zombies while dealing damage to them.",
+    "vi": "Vừa chặn đứng vừa gây sát thương lên zombie."
+  },
+  "阻挡僵尸的同时，缓慢的将僵尸推向左边": {
+    "en": "Blocks zombies while slowly pushing them back to the left.",
+    "vi": "Vừa chặn vừa từ từ đẩy lùi zombie về bên trái."
+  },
+  "阻碍僵尸前进, 并保护你其他的植物": {
+    "en": "Slows zombies down and shields your other plants.",
+    "vi": "Cản bước zombie và bảo vệ các cây khác của bạn."
+  },
+  "随机变身为一张劣质植物。小概率变身其他品质的植物": {
+    "en": "Transforms into a random Junk plant, with a small chance for higher-tier plants.",
+    "vi": "Biến ngẫu nhiên thành một cây Thẻ Kém, tỷ lệ nhỏ hóa cây phẩm chất khác."
+  },
+  "随机吸取一个植物20%的血量，并产生大量阳光。无法吸取同类的血量": {
+    "en": "Drains 20% HP from a random plant to generate massive Sun. Cannot drain its own kind.",
+    "vi": "Hút 20% máu của một cây ngẫu nhiên để tạo cực nhiều Mặt trời. Không hút được đồng loại."
+  },
+  "随机胆小菇": {
+    "en": "Random Scaredy-shroom",
+    "vi": "Nấm Nhút Nhát Ngẫu Nhiên"
+  },
+  "雪人坚果": {
+    "en": "Snowman Wall-nut",
+    "vi": "Óc Chó Người Tuyết"
+  },
+  "霸气创创战车": {
+    "en": "Turbo Rammer Nut-Tank",
+    "vi": "Chiến Xa Tông Cực Bá"
+  },
+  "靶子铁桶僵尸": {
+    "en": "Target Buckethead",
+    "vi": "Zombie Xô Bia Tập Bắn"
+  },
+  "飓风甘蓝": {
+    "en": "Hurrikale",
+    "vi": "Cải Bão Tuyết"
+  },
+  "飞天向日葵": {
+    "en": "Sky Sunflower",
+    "vi": "Hướng Dương Bay"
+  },
+  "飞天金盏花": {
+    "en": "Sky Marigold",
+    "vi": "Cúc Vạn Thọ Bay"
+  },
+  "飞行苹果医生": {
+    "en": "Flying Doctor Apple",
+    "vi": "Bác Sĩ Táo Bay"
+  },
+  "高坚果": {
+    "en": "Tall-nut",
+    "vi": "Óc Chó Cao"
+  },
+  "鬼火豌豆射手": {
+    "en": "Wisp Peashooter",
+    "vi": "Đậu Ma Trơi"
+  },
+  "魅惑菇": {
+    "en": "Hypno-shroom",
+    "vi": "Nấm Mê Hoặc"
+  },
+  "魔法帽僵尸": {
+    "en": "Wizard Hat Zombie",
+    "vi": "Zombie Mũ Phép Thuật"
+  },
+  "魔法磁力菇": {
+    "en": "Magic Magnet-shroom",
+    "vi": "Nấm Nam Châm Phép"
+  },
+  "黑暗蹦极僵尸": {
+    "en": "Dark Bungee Zombie",
+    "vi": "Zombie Đu Dây Bóng Tối"
+  },
+  "黑暗蹦极僵尸从天上降落，保护僵尸。不会偷取植物": {
+    "en": "Drops from the sky to shield zombies instead of stealing plants.",
+    "vi": "Rơi từ trên trời xuống che chắn cho zombie. Không trộm cây."
+  },
+  "黑橄榄球僵尸": {
+    "en": "Giga-Football Zombie",
+    "vi": "Zombie Bầu Dục Đen"
+  },
+  "龙舌兰": {
+    "en": "Bonk-Agave",
+    "vi": "Cây Thùa Kiếm"
+  },
+  "一起摇滚吧！": {
+    "en": "Let's Rock & Roll!",
+    "vi": "Quẩy Hết Mình Nào!"
+  },
+  "冒险模式 第1关": {
+    "en": "Adventure Mode - Lv.1",
+    "vi": "Chế Độ Phiêu Lưu - Màn 1"
+  },
+  "当前模式还在测试阶段\n仅支持试玩，十分抱歉\n通过关卡无奖励和记录，后续会完善\n挑战建议录取视频记录": {
+    "en": "This mode is still in Beta testing.\nPlaytest only—sorry for the inconvenience!\nNo rewards or records saved yet; record video for challenges!",
+    "vi": "Chế độ này đang trong giai đoạn thử nghiệm.\nHiện chỉ hỗ trợ chơi thử, mong bạn thông cảm!\nQua màn chưa lưu kỷ lục/phần thưởng; hãy quay video nếu thử thách!"
+  },
+  "快捷键：Q": {
+    "en": "Hotkey: Q",
+    "vi": "Phím tắt: Q"
+  },
+  "快捷键：W": {
+    "en": "Hotkey: W",
+    "vi": "Phím tắt: W"
+  },
+  "新地图仍在测试阶段\n每隔一段时间出现魔法子弹\n攻击植物并拉到前方一格\n如果植物前方有植物或者植物血量高\n将不会拉取 而是扣取血量": {
+    "en": "New map still in testing.\nMagic bolts spawn periodically, damaging a plant and pulling it 1 tile forward.\nIf the front tile is occupied or HP is high, it takes extra damage instead.",
+    "vi": "Bản đồ mới vẫn đang thử nghiệm.\nĐịnh kỳ xuất hiện đạn phép tấn công và kéo cây lên 1 ô.\nNếu phía trước có cây hoặc máu cây cao sẽ không kéo mà trừ thẳng máu."
+  },
+  "温馨提示：其他模式也可以抽卡": {
+    "en": "Tip: Other modes drop Gacha cards too!",
+    "vi": "Mẹo: Các chế độ khác cũng rút được thẻ!"
+  },
+  "点击此处，取消种植": {
+    "en": "Tap here to cancel planting",
+    "vi": "Chạm vào đây để hủy trồng cây"
+  },
+  "难度较高警告》》》》》": {
+    "en": "HIGH DIFFICULTY WARNING >>>>>",
+    "vi": "CẢNH BÁO ĐỘ KHÓ CAO >>>>>"
+  },
+  "非常好听的名字": {
+    "en": "Awesome Profile Name",
+    "vi": "Tên Hồ Sơ Cực Hay"
+  },
+  "               限定抽卡模式说明：\n                                     该模式仅一关，通关后层数增加。": {
+    "en": "       Limited Gacha Mode Rules:\n                 Single-stage climb; clearing a wave advances the floor.",
+    "vi": "       Hướng Dẫn Rút Thẻ Giới Hạn:\n                 Chỉ có 1 màn duy nhất; qua màn sẽ tăng tầng."
+  },
+  "1920*1080，全屏": {
+    "en": "1920x1080, Fullscreen",
+    "vi": "1920x1080, Toàn màn hình"
+  },
+  "Debug ： 关": {
+    "en": "Debug : OFF",
+    "vi": "Debug : TẮT"
+  },
+  "tips：这是一条tips": {
+    "en": "Tips: This is a tip!",
+    "vi": "Mẹo: Đây là một mẹo vặt!"
+  },
+  "v0.60.0 作者:喵喵喵豆子": {
+    "en": "v0.60.0 By MiaoDouzi",
+    "vi": "v0.60.0 Tác giả: MiaoDouzi"
+  },
+  "|冒险模式 第1关": {
+    "en": "| Adventure Lv.1",
+    "vi": "| Phiêu Lưu Màn 1"
+  },
+  "↓点击切换难度（会重启关卡）": {
+    "en": "↓ Tap to switch difficulty (restarts level)",
+    "vi": "↓ Chạm để đổi độ khó (sẽ chơi lại màn)"
+  },
+  "不安之树特效：开": {
+    "en": "Dread Tree FX: ON",
+    "vi": "Hiệu ứng Cây Bất An: BẬT"
+  },
+  "主菜单": {
+    "en": "Main Menu",
+    "vi": "Menu Chính"
+  },
+  "伤害：20\n射速：1.49秒\n花费：100\n冷却：7.5秒\n": {
+    "en": "Damage: 20\nFire Rate: 1.49s\nCost: 100\nCooldown: 7.5s\n",
+    "vi": "Sát thương: 20\nTốc bắn: 1.49s\nGiá: 100\nHồi chiêu: 7.5s\n"
+  },
+  "作弊": {
+    "en": "Cheats",
+    "vi": "Gian lận"
+  },
+  "作者：\n喵喵喵豆子\nv0.60.0": {
+    "en": "Creator:\nMiaoDouzi\nv0.60.0",
+    "vi": "Tác giả:\nMiaoDouzi\nv0.60.0"
+  },
+  "作者：喵喵喵豆子": {
+    "en": "Creator: MiaoDouzi",
+    "vi": "Tác giả: MiaoDouzi"
+  },
+  "僵尸图鉴": {
+    "en": "Zombie Almanac",
+    "vi": "Sổ Tay Zombie"
+  },
+  "内测人员感谢：\nfallen、末怕Solitaire、WonderSwitch、法法、伞、（一片空白）\n阿都ai42、凉凉的彩虹花、（一片空白）、柠檬龙、Sunflower_SW\n一盆路灯、流月时光流逝、牢投、九彩圣临夜星羽、洞烛我老婆、濛江\n俗名、墨森gs、小帅angel、fky61125、星落、张先生、雨行者_阿翔\n收获的明天\n\n": {
+    "en": "Beta Testers Thanks:\nfallen, Mopa Solitaire, WonderSwitch, Fafa, San, (Blank)\nAdu_ai42, Cool Rainbow Flower, (Blank), Lemon Dragon, Sunflower_SW\nLamppost Pot, Liuyue, Laotou, Jiucai Xingyu, Dongzhu, Mengjiang\nSuming, Mosen gs, Xiaoshuai Angel, fky61125, Xingluo, Mr. Zhang, Yuxingzhe_Axiang\nShouhuo's Tomorrow\n\n",
+    "vi": "Cảm ơn Đội Thử Nghiệm:\nfallen, Mopa Solitaire, WonderSwitch, Fafa, San, (Blank)\nAdu_ai42, Hoa Cầu Vồng Mát, (Blank), Rồng Chanh, Sunflower_SW\nChậu Đèn Đường, Liuyue, Laotou, Jiucai Xingyu, Dongzhu, Mengjiang\nSuming, Mosen gs, Xiaoshuai Angel, fky61125, Xingluo, Mr. Zhang, Yuxingzhe_Axiang\nShouhuo's Tomorrow\n\n"
+  },
+  "再点击10次清空存档\n并退出游戏！！！！": {
+    "en": "Tap 10 more times to WIPE SAVE\nand exit the game!!!!",
+    "vi": "Bấm thêm 10 lần nữa để XÓA SAVE\nvà thoát game!!!!"
+  },
+  "冒险IF-A - 1": {
+    "en": "Adv. IF-A - 1",
+    "vi": "Phiêu Lưu IF-A - 1"
+  },
+  "冒险IF-A - 2": {
+    "en": "Adv. IF-A - 2",
+    "vi": "Phiêu Lưu IF-A - 2"
+  },
+  "冒险IF-A - 3\n": {
+    "en": "Adv. IF-A - 3\n",
+    "vi": "Phiêu Lưu IF-A - 3\n"
+  },
+  "冒险模式 - 1": {
+    "en": "Adventure - 1",
+    "vi": "Phiêu Lưu - 1"
+  },
+  "冒险模式 - 2": {
+    "en": "Adventure - 2",
+    "vi": "Phiêu Lưu - 2"
+  },
+  "冒险模式 - 3\n": {
+    "en": "Adventure - 3\n",
+    "vi": "Phiêu Lưu - 3\n"
+  },
+  "冒险模式 - 4": {
+    "en": "Adventure - 4",
+    "vi": "Phiêu Lưu - 4"
+  },
+  "冒险模式 - 5\n": {
+    "en": "Adventure - 5\n",
+    "vi": "Phiêu Lưu - 5\n"
+  },
+  "冷却快快": {
+    "en": "Fast Cooldown",
+    "vi": "Hồi Chiêu Nhanh"
+  },
+  "切换分辨率": {
+    "en": "Resolution",
+    "vi": "Độ Phân Giải"
+  },
+  "切换难度": {
+    "en": "Difficulty",
+    "vi": "Đổi Độ Khó"
+  },
+  "卡槽不遮挡：开": {
+    "en": "Unblocked Slots: ON",
+    "vi": "Không Che Ô Thẻ: BẬT"
+  },
+  "历史最佳通关层数：": {
+    "en": "Best Floor Cleared: ",
+    "vi": "Kỷ Lục Tầng Cao Nhất: "
+  },
+  "名单": {
+    "en": "Credits",
+    "vi": "Danh Sách"
+  },
+  "向僵尸射出豌豆": {
+    "en": "Shoots peas at zombies",
+    "vi": "Bắn đậu vào zombie"
+  },
+  "喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵喵": {
+    "en": "Meow meow meow meow meow meow meow meow meow meow meow meow meow meow meow meow meow meow meow meow!",
+    "vi": "Meo meo meo meo meo meo meo meo meo meo meo meo meo meo meo meo meo meo meo meo!"
+  },
+  "困难": {
+    "en": "Hard",
+    "vi": "Khó"
+  },
+  "展开攻击": {
+    "en": "Engage!",
+    "vi": "Tấn Công!"
+  },
+  "开关全屏": {
+    "en": "Fullscreen",
+    "vi": "Toàn Màn Hình"
+  },
+  "开关平板适配": {
+    "en": "Tablet Mode",
+    "vi": "Chế Độ Tablet"
+  },
+  "开启": {
+    "en": "ON",
+    "vi": "BẬT"
+  },
+  "开启平板模式": {
+    "en": "Tablet Fit ON",
+    "vi": "Bật Chế Độ Tablet"
+  },
+  "当前分辨率为：": {
+    "en": "Current Resolution: ",
+    "vi": "Độ phân giải hiện tại: "
+  },
+  "当前平板模式": {
+    "en": "Tablet Fit",
+    "vi": "Chế độ Tablet"
+  },
+  "当前难度": {
+    "en": "Difficulty",
+    "vi": "Độ khó hiện tại"
+  },
+  "当前难度：": {
+    "en": "Difficulty: ",
+    "vi": "Độ khó: "
+  },
+  "恭喜你！获得了新植物喵": {
+    "en": "Congrats! You drew a new plant~",
+    "vi": "Chúc mừng! Bạn vừa rút được cây mới~"
+  },
+  "抽卡版 菜单": {
+    "en": "Gacha Menu",
+    "vi": "Menu Rút Thẻ"
+  },
+  "抽卡版交流群，群号664631223，欢迎来玩": {
+    "en": "Official QQ Group: 664631223 · EN/VI Port by Heagon",
+    "vi": "Nhóm QQ tác giả: 664631223 · Bản Việt Hóa bởi Heagon"
+  },
+  "无尽完全重新开始": {
+    "en": "Full Endless Reset",
+    "vi": "Chơi Lại Vô Tận Từ Đầu"
+  },
+  "无尽模式\n\n": {
+    "en": "Endless Mode\n\n",
+    "vi": "Chế Độ Vô Tận\n\n"
+  },
+  "显示血量：开": {
+    "en": "Show HP: ON",
+    "vi": "Hiện Máu: BẬT"
+  },
+  "更多僵尸要来了！": {
+    "en": "More zombies are coming!",
+    "vi": "Nhiều zombie sắp ập tới!"
+  },
+  "杀杀僵尸\n": {
+    "en": "Slay Zombies\n",
+    "vi": "Diệt Zombie\n"
+  },
+  "正常": {
+    "en": "Normal",
+    "vi": "Bình Thường"
+  },
+  "每层随机提供可用卡牌。": {
+    "en": "Each floor deals random usable cards.",
+    "vi": "Mỗi tầng phát ngẫu nhiên thẻ có thể dùng."
+  },
+  "注意：判定为作弊的情况可能为修改存档或游玩新版后打开旧版。若被判定为作弊，需要在主菜单选项内删除存档\n若未执行过上述操作却判定为作弊，请B站私信喵喵喵豆子": {
+    "en": "Note: Anti-cheat triggers on edited saves or downgrading versions. Delete save in Main Menu Options if triggered.\nIf triggered falsely without editing, message MiaoDouzi on Bilibili.",
+    "vi": "Lưu ý: Hệ thống báo gian lận nếu bạn sửa file save hoặc hạ phiên bản. Hãy xóa save ở Cài Đặt Menu Chính nếu bị dính.\nNếu không làm gì mà vẫn bị báo lỗi, hãy nhắn cho MiaoDouzi trên Bilibili."
+  },
+  "点击10次": {
+    "en": "Tap 10x",
+    "vi": "Bấm 10 lần"
+  },
+  "点击加速": {
+    "en": "Tap Speed",
+    "vi": "Chạm Tăng Tốc"
+  },
+  "点击草坪，移动植物\n植物不会死亡~": {
+    "en": "Tap lawn to move plants\nPlants won't die here~",
+    "vi": "Chạm bãi cỏ để dời cây\nCây sẽ không chết ở đây~"
+  },
+  "点击选择一个商品": {
+    "en": "Tap an item to inspect",
+    "vi": "Chạm vào món đồ để xem"
+  },
+  "特别感谢：浊酒\n\n": {
+    "en": "Special Thanks: Zhuojiu\n\n",
+    "vi": "Đặc Biệt Cảm Ơn: Zhuojiu\n\n"
+  },
+  "玩玩小游戏\n": {
+    "en": "Mini-Games\n",
+    "vi": "Trò Chơi Nhỏ\n"
+  },
+  "生产阳光": {
+    "en": "Makes Sun",
+    "vi": "Tạo Mặt Trời"
+  },
+  "第1关": {
+    "en": "Level 1",
+    "vi": "Màn 1"
+  },
+  "简单": {
+    "en": "Easy",
+    "vi": "Dễ"
+  },
+  "返回": {
+    "en": "Back",
+    "vi": "Quay Lại"
+  },
+  "返回游戏": {
+    "en": "Back to Game",
+    "vi": "Tiếp Tục Chơi"
+  },
+  "返回选关": {
+    "en": "Level Select",
+    "vi": "Chọn Màn"
+  },
+  "这里是详细数据\n": {
+    "en": "Detailed Stats\n",
+    "vi": "Thông Số Chi Tiết\n"
+  },
+  "退出": {
+    "en": "Quit",
+    "vi": "Thoát"
+  },
+  "选项": {
+    "en": "Options",
+    "vi": "Tùy Chọn"
+  },
+  "通关后仍可正常抽卡（当前层需大于等于历史最佳）\n抽到的卡会永久进入背包并必定包含在下一轮随机卡牌中": {
+    "en": "Still drops Gacha cards on clear (floor must >= Best).\nDrawn cards stay in your bag forever and always appear in future floors.",
+    "vi": "Qua tầng vẫn rút thẻ bình thường (tầng hiện tại >= Kỷ lục).\nThẻ rút được giữ vĩnh viễn trong túi và luôn có ở lượt ngẫu nhiên sau."
+  },
+  "部分贴图绘画：寂の花    _-TQ-_\n            咕呱要摸鱼     咸鱼小偷\nIOS端技术支持：萌新迎风听雨": {
+    "en": "Texture Art: Ji no Hana    _-TQ-_\n             Gugua     Xianyu Xiaotou\niOS Tech Support: Mengxin Tingyu",
+    "vi": "Vẽ Ảnh: Ji no Hana    _-TQ-_\n        Gugua     Xianyu Xiaotou\nHỗ Trợ iOS: Mengxin Tingyu"
+  },
+  "重新开始": {
+    "en": "Restart",
+    "vi": "Chơi Lại"
+  },
+  "限定抽卡模式": {
+    "en": "Limited Gacha",
+    "vi": "Rút Thẻ Giới Hạn"
+  },
+  "随机植物\nvs随机僵尸": {
+    "en": "Random Plants\nvs Random Zombies",
+    "vi": "Cây Ngẫu Nhiên\nvs Zombie Ngẫu Nhiên"
+  },
+  "难度:": {
+    "en": "Diff:",
+    "vi": "Độ khó:"
+  },
+  "音乐": {
+    "en": "Music",
+    "vi": "Nhạc Nền"
+  },
+  "音效": {
+    "en": "SFX",
+    "vi": "Âm Thanh"
+  },
+  "鼠标移到卡牌上查看僵尸的特性": {
+    "en": "Tap a card to inspect zombie traits",
+    "vi": "Chạm vào thẻ để xem thông tin zombie"
+  },
+  "！！！警告\n若您不是在B站“喵喵喵豆子”所给出的下载链接处下载的，\n皆为盗版，甚至可能有病毒，请从正确途径下载": {
+    "en": "!!! WARNING\nOriginal game by MiaoDouzi on Bilibili.\nUnofficial free EN/VI port by Heagon — never pay for this APK!",
+    "vi": "!!! CẢNH BÁO\nGame gốc của MiaoDouzi trên Bilibili.\nBản Việt/Anh Hóa miễn phí 100% bởi Heagon — không trả tiền mua APK!"
+  },
+  " 作弊者": {
+    "en": " [Cheater]",
+    "vi": " [Gian lận]"
+  },
+  "1976年的那场僵尸战争，使它遭受了严重的创伤。它变得呆滞，变得迟钝，总是把事情搞得一团糟……但它尽力打击僵尸的心一直炽热。\n——半夏": {
+    "en": "The Zombie War of '76 left it scarred, sluggish, and clumsy, always messing things up... yet its heart still burns fiercely to smash zombies.\n— Banxia",
+    "vi": "Cuộc chiến Zombie năm 1976 khiến nó tổn thương nặng, lờ đờ và hậu đậu hay làm hỏng việc... nhưng trái tim diệt zombie vẫn luôn rực cháy.\n— Banxia"
+  },
+  "A无尽轮回 第": {
+    "en": "IF-A Endless Lv.",
+    "vi": "IF-A Vô Tận Màn "
+  },
+  "A无穷：": {
+    "en": "IF-A Inf: ",
+    "vi": "IF-A Vô Cực: "
+  },
+  "A第": {
+    "en": "IF-A Lv.",
+    "vi": "IF-A Màn "
+  },
+  "Debug ： 开": {
+    "en": "Debug : ON",
+    "vi": "Debug : BẬT"
+  },
+  "SUPER坚不可摧": {
+    "en": "SUPER Last Stand",
+    "vi": "Bất Khả Chiến Bại SUPER"
+  },
+  "boom！蟑螂茄子癫狂地笑着。路障僵尸？铁桶僵尸？在他眼里都没有区别，他只想创造一个盛大的爆炸。\n——空白": {
+    "en": "BOOM! Roach Eggplant cackles wildly. Conehead or Buckethead—all the same to him; he just lives for a grand explosion.\n— Kongbai",
+    "vi": "BÙM! Cà Tím Gián cười điên dại. Đội nón hay đội xô với hắn đều như nhau, hắn chỉ muốn tạo ra một vụ nổ thật hoành tráng.\n— Kongbai"
+  },
+  "“一些窝瓜总会在空中思考要不要砸下去。至于为什么它们能悬浮，相对权威的解释是它们已经傻到不知道怎么遵守万有引力定律了。\n——小鸡电台": {
+    "en": "\"Some Squashes pause mid-air to ponder whether to slam down. Experts say they're simply too dumb to obey gravity.\"\n— Chicken Radio",
+    "vi": "\"Vài quả Bí Đè hay lơ lửng giữa không trung ngẫm xem có nên đập xuống không. Giới chuyên môn bảo tụi nó ngố tới mức quên cả định luật vạn vật hấp dẫn.\"\n— Chicken Radio"
+  },
+  "“一天一个苹果，医生远离我”；可如果医生就是苹果呢？\n——半夏": {
+    "en": "\"An apple a day keeps the doctor away\"—but what if the doctor IS the apple?\n— Banxia",
+    "vi": "\"Mỗi ngày một quả táo, bác sĩ chẳng tìm đến\"; nhưng nếu bác sĩ lại chính là quả táo thì sao?\n— Banxia"
+  },
+  "“人们都说我和其他吸血鬼一样惧怕阳光，这是谣言。”吸血鬼向日葵晒着日光浴，“其他吸血鬼不知道，阳光才是最鲜美的血液呢。”\n——WonderSwitch": {
+    "en": "\"Folks say I fear sunlight like other vampires—total rumor,\" Vampire Sunflower purrs while sunbathing. \"Sun is the freshest blood of all!\"\n— WonderSwitch",
+    "vi": "\"Người ta đồn tôi sợ nắng như ma cà rồng khác, tin đồn nhảm!\" Hướng Dương Hút Máu tắm nắng đáp: \"Họ không biết Mặt trời mới là dòng máu tươi ngon nhất.\"\n— WonderSwitch"
+  },
+  "“你很幸运，我是和你一伙的，”毁灭菇说，“我能摧毁任何你所珍视的东西，小菜一碟。”": {
+    "en": "\"You're lucky I'm on your side,\" says Doom-shroom. \"I could destroy everything you hold dear. It wouldn't be hard.\"",
+    "vi": "\"May cho bạn là tôi đứng cùng phe đấy,\" Nấm Hủy Diệt nói, \"tôi có thể thổi bay mọi thứ bạn trân quý, dễ như trở bàn tay.\""
+  },
+  "“你相信光吗？”阳光豆对着每一个靠近他的僵尸问，其实不管僵尸信不信，其他植物接下来的攻击都会把他打出光来。\n——雨行者_阿翔": {
+    "en": "\"Do you believe in light?\" Sun Bean asks every approaching zombie—believer or not, the plants behind it will beat Sun right out of them.\n— Yuxingzhe_Axiang",
+    "vi": "\"Bạn có tin vào ánh sáng không?\" Đậu Mặt Trời hỏi từng con zombie tới gần. Tin hay không thì lát nữa cây phe ta cũng đánh cho nó phọt sáng ra thôi.\n— Yuxingzhe_Axiang"
+  },
+  "“像你这样弱不禁风，连一场感冒都抵挡不了！”受到这样的嘲讽以后，为了证明自己，寒冰之花就把自己关在了冰箱里面。希望他不会为这个决定感到后悔。\n——半夏": {
+    "en": "\"Frail as you are, you couldn't survive a common cold!\" Stung by that taunt, Frost Blossom locked itself inside a freezer to prove its toughness.\n— Banxia",
+    "vi": "\"Yếu ớt như ngươi đến cơn cảm lạnh còn chẳng chịu nổi!\" Bị châm chọc thế, Hoa Băng Giá tự nhốt mình trong tủ đông để chứng minh bản thân. Mong nó không hối hận.\n— Banxia"
+  },
+  "“冰豌豆能使僵尸减速，火豌豆能造成伤害，那我同时发射不就好了”冰火豌豆这样想着，实际上，他只是让僵尸感冒的概率大幅上升罢了\n——杰斯顿·钢丝球·威廉姆斯": {
+    "en": "\"Ice slows 'em, Fire hurts 'em—why not shoot both?!\" Frostfire reasoned. Mostly it just gives zombies a wicked head cold.\n— Jester Steelwool Williams",
+    "vi": "\"Đậu băng làm chậm, đậu lửa gây sát thương, bắn cả hai cùng lúc chẳng phải bá sao?\" Thực ra nó chỉ làm zombie dễ bị cảm lạnh hơn thôi.\n— Jester Steelwool Williams"
+  },
+  "“口径即是力量，当量就是正义！”这就是超级机枪射手一直在贯彻的信条，这位在七六年那场僵尸战争幸存的老兵总是有种火力不足恐惧症。\n——小林见过夕": {
+    "en": "\"Caliber is power, firepower is justice!\" That's Super Gatling Pea's creed—this '76 war veteran never shakes the fear of not having enough dakka.\n— Xiaolin",
+    "vi": "\"Cỡ nòng là sức mạnh, hỏa lực là chân lý!\" Cựu binh chiến tranh năm 76 này luôn mắc chứng sợ thiếu hỏa lực.\n— Xiaolin"
+  },
+  "“咕咕嘎嘎，咕咕嘎嘎！”原始机枪射手这么说。": {
+    "en": "\"Gugu gaga, gugu gaga!\" declares Primal Gatling Pea.",
+    "vi": "\"Gù gù gà gà, gù gù gà gà!\" Súng Máy Nguyên Thủy tuyên bố."
+  },
+  "“喵？”左边的猫猫说到，“喵喵！”右边的猫猫说到。看来中间的猫猫还需要很长时间去教会这两个小家伙说话！\n——平生意": {
+    "en": "\"Meow?\" says the left kitty. \"Meow meow!\" answers the right one. Looks like the middle head still has a long road teaching them to talk!\n— Pingshengyi",
+    "vi": "\"Meo?\" bé mèo bên trái hỏi. \"Meo meo!\" bé mèo bên phải đáp. Xem ra bé mèo ở giữa còn lâu mới dạy được hai nhóc này nói chuyện!\n— Pingshengyi"
+  },
+  "“嗷！”香蒲说。“嗷！嗷！嗷！这让你困惑么？你不会就因为我名字里有猫还有我看着像只猫就期待我喵喵喵的叫？这里可不是这样滴~~我可拒绝被随便归类。": {
+    "en": "\"Woof!\" says Cattail. \"Woof! Woof! Confused? Just 'cause I look like a cat and have 'Cat' in my name, you expected me to meow? I refuse to be pigeonholed!\"",
+    "vi": "\"Gâu!\" Đuôi Mèo sủa. \"Gâu! Gâu! Ngạc nhiên hả? Đừng tưởng thấy mặt giống mèo với tên có chữ Mèo là tôi phải kêu meo meo nha, tôi từ chối bị đóng khung!\""
+  },
+  "“想飞上天和太阳肩并肩……”向日葵总是这么想，尽管她清楚，太阳离我们1.5亿千米远。\n——ZnYBr5": {
+    "en": "\"I wanna fly up and stand shoulder to shoulder with the Sun...\" Sky Sunflower always dreams, even knowing the Sun is 150 million km away.\n— ZnYBr5",
+    "vi": "\"Ước gì bay lên trời sánh vai cùng Mặt trời...\" Hướng Dương Bay luôn mơ thế, dù biết Mặt trời cách xa tới 150 triệu km.\n— ZnYBr5"
+  },
+  "“我一直很好奇，那些被我用魔法变没了的子弹都去了哪里，不过我不能想太多，因为一想就会头疼。”\n——空白": {
+    "en": "\"I always wonder where the projectiles I vanish with magic end up—better not think too hard, though; gives me a headache.\"\n— Kongbai",
+    "vi": "\"Tôi luôn tò mò đống đạn bị mình dùng phép biến mất đã đi đâu, nhưng nghĩ nhiều lại đau đầu nên thôi.\"\n— Kongbai"
+  },
+  "“我今后一定要参军报国，”模仿小草说，声音清脆洪亮，“虽然我们只有勇气、勇气和勺子，但我相信，保家卫国的热血能构筑一个更美好的未来。”\n——WonderSwitch": {
+    "en": "\"One day I'll join the army and defend our home!\" Mimic Sprout declares proudly. \"Even with just grit, courage, and a spoon, our passion will build a brighter future.\"\n— WonderSwitch",
+    "vi": "\"Sau này tôi nhất định nhập ngũ bảo vệ quê hương!\" Cỏ Non Bắt Chước hô vang. \"Dù chỉ có lòng dũng cảm và cái thìa, nhiệt huyết sẽ dựng nên tương lai tươi đẹp.\"\n— WonderSwitch"
+  },
+  "“我以前那份没前途的工作，是为一个面包房生产酵母孢，”大喷菇说。“然后小喷菇，上帝保佑它，告诉了我这个喷杀僵尸的机会。现在我真觉得自己完全不同了。”": {
+    "en": "\"I was in a dead-end job making yeast spores for a bakery,\" says Fume-shroom. \"Then Puff-shroom—bless 'em—told me about blasting zombies. Now I feel like a whole new mushroom.\"",
+    "vi": "\"Trước kia tôi làm công việc bế tắc sản xuất bào tử men cho tiệm bánh,\" Nấm Phun Độc kể. \"Rồi Nấm Nhỏ chỉ cho tôi cơ hội phun zombie này. Giờ tôi thấy mình khác hẳn.\""
+  },
+  "“我准备好了！”窝瓜大吼道，“干吧！！算我一份！没人比我厉害！我就是你要的人！来啊！等啥啊？要的就是这个！”": {
+    "en": "\"I'm ready!\" Squash yells. \"Let's do it! Put me in! Nobody's better! I'm your guy! Come on! Bring it!\"",
+    "vi": "\"Tôi sẵn sàng rồi!\" Bí Đè gào lên. \"Chiến thôi!! Cho tôi vào! Không ai đỉnh bằng tôi đâu! Nhào vô!\""
+  },
+  "“我已经受不了了！”懒喵豆射手抱怨到，眼皮不住地颤动。“我才不想费力地把豌豆发射出去呢，除非……这能让我早点下班！”\n——WonderSwitch": {
+    "en": "\"I can't take this anymore!\" Lazy Cat-Peashooter yawns, eyelids drooping. \"Why bother shooting peas at all... unless it lets me clock out early!\"\n— WonderSwitch",
+    "vi": "\"Chịu hết nổi rồi!\" Đậu Mèo Lười càu nhàu, mí mắt díu lại. \"Tôi lười bắn đậu muốn chết, trừ phi... làm vậy giúp tôi tan làm sớm hơn!\"\n— WonderSwitch"
+  },
+  "“我是一个让植物栽种的花盆，但我也是一棵植物。是不是很意外？”": {
+    "en": "\"I'm a pot for planting plants, yet I'm also a plant. Doesn't that just blow your mind?\"",
+    "vi": "\"Tôi là cái chậu để trồng cây, nhưng bản thân tôi cũng là một cái cây. Bất ngờ chưa?\""
+  },
+  "“我真是脑子进水了才会打赌往脑子里灌水，”水盆抱怨道，“现在我脑子真进水了。”\n——空白": {
+    "en": "\"Must've had water on the brain to take that bet,\" Water Pot grumbles. \"And now my brain literally IS full of water.\"\n— Kongbai",
+    "vi": "\"Đúng là não úng nước mới cá cược đổ nước vào đầu,\" Chậu Nước cằn nhằn, \"giờ đầu tôi đầy nước thật luôn rồi.\"\n— Kongbai"
+  },
+  "“我要‘爆’开了，”樱桃一号说。“不，我们是要‘炸’开了！”它哥哥樱桃二号说。经过激烈的商议之后，他们才统一“爆炸”这个说法。": {
+    "en": "\"I'm gonna detonate!\" says Cherry #1. \"No, we're gonna explode!\" says #2. After intense debate, they agreed on 'explode.'",
+    "vi": "\"Em sắp nổ rồi!\" Anh Đào 1 hét. \"Không, chúng ta sắp tung tóe!\" Anh Đào 2 cãi. Sau hồi tranh luận nảy lửa, cả hai chốt gọi là \"nổ tung\"."
+  },
+  "“拥有着真龙之色，还有着真龙之首，怎么就不是龙了？”可爱柠檬龙们如是解释，然而大家还是把它们视作可爱的吉祥物，但僵尸并不这么认为，当然不是因为酸不仅能腐蚀防具，还能侵蚀身体，而是因为它们没有欣赏可爱的脑子\n——雨行者_阿翔": {
+    "en": "\"Dragon colors, dragon head—how are we NOT dragons?!\" Cute Lemon Dragons insist. Plants treat them like mascots, though zombies learn better—acid melts armor and flesh alike.\n— Yuxingzhe_Axiang",
+    "vi": "\"Có màu rồng thật, đầu rồng thật, sao lại bảo không phải rồng?\" Rồng Chanh Đáng Yêu giải thích. Cây coi tụi nó là linh vật, còn zombie thì không—vì axit ăn mòn cả giáp lẫn thịt.\n— Yuxingzhe_Axiang"
+  },
+  "“樱桃肯定是一个一个地吃的啦”小樱桃如此说道，“两个两个地吃怎么想都很怪吧”但事实证明，现在没人吃樱桃，呃...也不爱吃破片手榴弹，他们更喜欢吃脑子\n——Ciel": {
+    "en": "\"Cherries are meant to be eaten one by one,\" Mini Cherry says. Turns out nobody eats cherries—or frag grenades—around here anyway; they only want brains.\n— Ciel",
+    "vi": "\"Anh đào là phải ăn từng quả một chứ,\" Anh Đào Nhỏ nói. Tiếc là ở đây chẳng ai thèm ăn anh đào hay lựu đạn, lũ zombie chỉ khoái ăn não thôi.\n— Ciel"
+  },
+  "“滴度当”卡槽冷却器拿着扳手拧松了卡槽的螺丝，作为临时工的他很喜欢这份工作，但是质检员可能要头疼了\n——雾岐": {
+    "en": "*Clink-clank!* The Seed Resetter loosens seed-slot bolts with his wrench. As a temp worker he loves the gig—quality control, not so much.\n— Wuqi",
+    "vi": "\"Keng keng!\" Bộ Đặt Lại Hồi Chiêu cầm cờ-lê nới lỏng ốc khay thẻ. Làm thời vụ nên cậu rất khoái việc này, chỉ khổ bên kiểm định chất lượng.\n— Wuqi"
+  },
+  "“给我阳光，我还你更多阳光；给我脑子，我一定会还你更多脑子。”墓上写着。\n—拉狗厨师长": {
+    "en": "\"Give me Sun, I'll return more Sun; give me brains, I'll surely return more brains,\" reads the gravestone.\n— Chef Lagou",
+    "vi": "\"Đưa ta Mặt trời, ta trả gấp bội Mặt trời; đưa ta não, ta sẽ trả lại nhiều não hơn.\" Dòng chữ khắc trên bia mộ.\n— Chef Lagou"
+  },
+  "“请问您是如何变得这么强大的呢？”猫猫星机枪被这样问到。“很简单，你只需要每天看10分钟的书，晒10分钟的太阳就可以了。”而其他植物不知道的是，猫猫星机枪会用剩下的时间来看快乐星猫\n——阿都ai42": {
+    "en": "\"How'd you get so strong?\" asked Starcat Gatling. \"Easy: read 10 mins and sunbathe 10 mins a day.\" Secretly, it spends the rest of the day bingeing Starcat cartoons.\n— Adu_ai42",
+    "vi": "\"Làm sao bạn mạnh thế?\" Súng Máy Mèo Sao đáp: \"Dễ ợt, đọc sách 10 phút, tắm nắng 10 phút mỗi ngày.\" Thực ra thời gian còn lại cậu cày phim hoạt hình Mèo Sao.\n— Adu_ai42"
+  },
+  "“谁在那？”胆小菇低声说，声音细微难辨。“走开！我不想见任何人。除非……除非你是马戏团的人。”": {
+    "en": "\"Who's there?\" whispers Scaredy-shroom barely audibly. \"Go away! I don't want to see anybody. Unless... unless you're from the circus.\"",
+    "vi": "\"Ai đó?\" Nấm Nhút Nhát thì thầm lí nhí. \"Đi đi! Tôi không muốn gặp ai hết. Trừ phi... bạn là người của gánh xiếc.\""
+  },
+  "“轻伤不下火线”是受伤向日葵最喜欢的一句话，不过他受到的伤好像没法算作轻伤。\n——空白": {
+    "en": "\"Never leave the frontline for a scratch!\" is Injured Sunflower's motto—though her wounds look way past a scratch.\n— Kongbai",
+    "vi": "\"Bị thương nhẹ không rời chiến tuyến!\" là câu cửa miệng của Hướng Dương Bị Thương, dù vết thương của cô chẳng nhẹ chút nào.\n— Kongbai"
+  },
+  "“这家伙从哪出来的？”植物们最初只是把他当做一个打包的很精致的普通僵尸，直到……\n——雨行者_阿翔": {
+    "en": "\"Where'd this guy pop out from?\" At first the plants thought he was just a nicely gift-wrapped Basic Zombie, until...\n— Yuxingzhe_Axiang",
+    "vi": "\"Tên này ở đâu chui ra vậy?\" Ban đầu lũ cây tưởng hắn chỉ là Zombie Thường được gói quà đẹp mắt, cho tới khi...\n— Yuxingzhe_Axiang"
+  },
+  "“这是待会儿会用到的妙妙武器。”随机礼盒射手指了指头上的随机礼盒，不过随机礼盒射手没头脑，记不住这里面都是什么武器，总让他身边的植物不高兴。\n——雨行者_阿翔": {
+    "en": "\"This is a surprise tool that'll help us later!\" Giftbox Peashooter points to the box on his head—only he's too scatterbrained to remember what's inside, annoying his neighbors.\n— Yuxingzhe_Axiang",
+    "vi": "\"Đây là món vũ khí bí mật lát nữa sẽ dùng tới.\" Đậu Hộp Quà chỉ lên cái hộp trên đầu, nhưng đầu óc rỗng tuếch chẳng nhớ nổi bên trong đựng gì khiến cây bên cạnh phát bực.\n— Yuxingzhe_Axiang"
+  },
+  "“避雷针其实是引雷的，所以不要躲在下面”电能土豆雷总是说，“不然你就会像我一样。”\n——此注销": {
+    "en": "\"Lightning rods actually attract lightning, so don't hide under them,\" Volt Potato Mine warns, \"or you'll wind up like me.\"\n— Deactivated",
+    "vi": "\"Cột thu lôi thực chất là hút sét đấy, đừng trốn dưới đó,\" Mìn Khoai Tây Điện nhắc nhở, \"kẻo lại thành ra giống tôi.\"\n— Deactivated"
+  },
+  "一些人说土豆雷很懒，因为他总是把所有事情留到最后。土豆雷才没空理他们，他正忙着考虑他的投资战略呢。": {
+    "en": "Some folks say Potato Mine is lazy, that he leaves everything to the last minute. Potato Mine doesn't say anything—he's busy thinking about his investment strategy.",
+    "vi": "Nhiều người bảo Mìn Khoai Tây lười biếng vì toàn để nước tới chân mới nhảy. Nó chẳng thèm chấp vì còn bận tính toán chiến lược đầu tư."
+  },
+  "一些僵尸渴望走得更远、得到更多，这也促使他们由普通成为非凡。那就是撑杆僵尸。": {
+    "en": "Some zombies crave to go further, achieve more, which drives them from the ordinary into greatness. That's Pole Vaulting Zombie.",
+    "vi": "Có những zombie khao khát tiến xa hơn, vươn tới tầm cao mới, thôi thúc chúng từ tầm thường trở nên phi phàm. Đó là Zombie Nhảy Sào."
+  },
+  "一些豌豆射手摔伤了，把身体都摔变形了。园艺师建议恢复期里不要发射豌豆，不过它们发现了另一种打击僵尸的方法。\n——小鸡电台": {
+    "en": "A few Peashooters took a nasty tumble and bent out of shape. The gardener told them to stop shooting while recovering, so they invented another way to clobber zombies.\n— Chicken Radio",
+    "vi": "Vài Đậu Bắn bị ngã dập mình biến dạng hết cả. Người làm vườn khuyên tạm ngừng bắn trong lúc dưỡng thương, thế là tụi nó nghĩ ra cách khác để nện zombie.\n— Chicken Radio"
+  },
+  "一朝被蛇咬，十年怕井绳。那么被杂草咬了呢？杂草很好奇这个，于是他开始咬僵尸。\n——空白": {
+    "en": "Once bitten, twice shy of a rope. What if you're bitten by a Weed? Weed got curious about that, so he started chomping zombies.\n— Kongbai",
+    "vi": "Một lần bị rắn cắn, mười năm sợ dây thừng. Thế bị Cỏ Dại cắn thì sao? Cỏ Dại tò mò câu đó lắm nên bắt đầu đi cắn zombie.\n— Kongbai"
+  },
+  "一棵植物，怎么能如此快地生长，并发射如此多的豌豆呢？豌豆射手：“努力工作，奉献自己，再加上一份阳光，高纤维和氧化碳均衡搭配，这种健康早餐让一切成为可能。”": {
+    "en": "How can a single plant grow and shoot so many peas so quickly? Peashooter: \"Hard work, dedication, and a balanced breakfast of sunlight and high-fiber carbon dioxide make it all possible.\"",
+    "vi": "Làm sao một cái cây mọc nhanh và bắn nhiều đậu thế? Đậu Bắn: \"Chăm chỉ, cống hiến, cộng thêm bữa sáng lành mạnh gồm ánh nắng, chất xơ và CO2 cân đối tạo nên điều kỳ diệu.\""
+  },
+  "一次生产：15\n生产速度：24秒（首次生产3秒）\n花费：-25\n冷却：20秒": {
+    "en": "Sun/Cycle: 15\nProd. Rate: 24s (First: 3s)\nCost: -25\nCooldown: 20s",
+    "vi": "Tạo mỗi lần: 15\nTốc tạo: 24s (Đầu: 3s)\nGiá: -25\nHồi chiêu: 20s"
+  },
+  "一次生产：15\n生产速度：24秒（首次生产3秒）\n花费：25\n冷却：10秒\n补充：能种在非草地上；能种植植物": {
+    "en": "Sun/Cycle: 15\nProd. Rate: 24s (First: 3s)\nCost: 25\nCooldown: 10s\nNote: Plantable on bare ground; holds plants",
+    "vi": "Tạo mỗi lần: 15\nTốc tạo: 24s (Đầu: 3s)\nGiá: 25\nHồi chiêu: 10s\nLưu ý: Trồng trên nền cứng; đỡ được cây khác"
+  },
+  "一次生产：15\n生产速度：24秒（首次生产3秒）\n花费：50\n冷却：9秒\n补充：飞天植物，可以种植在任何地方": {
+    "en": "Sun/Cycle: 15\nProd. Rate: 24s (First: 3s)\nCost: 50\nCooldown: 9s\nNote: Flying plant, plantable anywhere",
+    "vi": "Tạo mỗi lần: 15\nTốc tạo: 24s (Đầu: 3s)\nGiá: 50\nHồi chiêu: 9s\nLưu ý: Cây bay, trồng được ở mọi nơi"
+  },
+  "一次生产：15*14\n生产速度：45秒（首次生产7-12秒）\n花费：50\n冷却：12秒\n每种植一次此植物，花费+75；有时费用会重置": {
+    "en": "Sun/Cycle: 15*14\nProd. Rate: 45s (First: 7-12s)\nCost: 50\nCooldown: 12s\nCost +75 per plant placed; occasionally resets",
+    "vi": "Tạo mỗi lần: 15*14\nTốc tạo: 45s (Đầu: 7-12s)\nGiá: 50\nHồi chiêu: 12s\nMỗi lần trồng giá +75; thỉnh thoảng sẽ đặt lại giá"
+  },
+  "一次生产：15+25+50\n生产速度：24秒（首次生产3秒）\n花费：125\n冷却：9秒": {
+    "en": "Sun/Cycle: 15+25+50\nProd. Rate: 24s (First: 3s)\nCost: 125\nCooldown: 9s",
+    "vi": "Tạo mỗi lần: 15+25+50\nTốc tạo: 24s (Đầu: 3s)\nGiá: 125\nHồi chiêu: 9s"
+  },
+  "一次生产：15,长大后25\n生产速度：24秒（首次生产3秒）\n花费：25\n冷却：7.5秒\n补充：长大时间90秒。蘑菇，白天阳光增加75": {
+    "en": "Sun/Cycle: 15 (25 grown)\nProd. Rate: 24s (First: 3s)\nCost: 25\nCooldown: 7.5s\nNote: Grows in 90s. Mushroom (+75 Sun in Day)",
+    "vi": "Tạo mỗi lần: 15 (lớn: 25)\nTốc tạo: 24s (Đầu: 3s)\nGiá: 25\nHồi chiêu: 7.5s\nLưu ý: Lớn sau 90s. Nấm, ban ngày +75 giá"
+  },
+  "一次生产：25\n生产速度：24秒（首次生产3秒）\n花费：50\n冷却：7.5秒": {
+    "en": "Sun/Cycle: 25\nProd. Rate: 24s (First: 3s)\nCost: 50\nCooldown: 7.5s",
+    "vi": "Tạo mỗi lần: 25\nTốc tạo: 24s (Đầu: 3s)\nGiá: 50\nHồi chiêu: 7.5s"
+  },
+  "一次生产：25*2\n生产速度：24秒（首次生产3秒）\n花费：100\n冷却：7.5秒": {
+    "en": "Sun/Cycle: 25*2\nProd. Rate: 24s (First: 3s)\nCost: 100\nCooldown: 7.5s",
+    "vi": "Tạo mỗi lần: 25*2\nTốc tạo: 24s (Đầu: 3s)\nGiá: 100\nHồi chiêu: 7.5s"
+  },
+  "一次生产：25+1/4概率额外生产15\n生产速度：24秒（首次生产3秒）\n花费：50\n冷却：7.5秒": {
+    "en": "Sun/Cycle: 25 (+25% chance for +15)\nProd. Rate: 24s (First: 3s)\nCost: 50\nCooldown: 7.5s",
+    "vi": "Tạo mỗi lần: 25 (+25% thêm 15)\nTốc tạo: 24s (Đầu: 3s)\nGiá: 50\nHồi chiêu: 7.5s"
+  },
+  "一次生产：25,升级后50\n生产速度：24秒（首次生产3秒）\n花费：25\n冷却：7.5秒": {
+    "en": "Sun/Cycle: 25 (50 upgraded)\nProd. Rate: 24s (First: 3s)\nCost: 25\nCooldown: 7.5s",
+    "vi": "Tạo mỗi lần: 25 (nâng cấp: 50)\nTốc tạo: 24s (Đầu: 3s)\nGiá: 25\nHồi chiêu: 7.5s"
+  },
+  "一次生产：25,长大后50\n生产速度：24秒（首次生产3秒）\n花费：25\n冷却：7.5秒\n补充：长大需月夜升级。蘑菇，白天阳光增加75": {
+    "en": "Sun/Cycle: 25 (50 grown)\nProd. Rate: 24s (First: 3s)\nCost: 25\nCooldown: 7.5s\nNote: Grows via Moonlit upgrade. Mushroom (+75 Sun in Day)",
+    "vi": "Tạo mỗi lần: 25 (lớn: 50)\nTốc tạo: 24s (Đầu: 3s)\nGiá: 25\nHồi chiêu: 7.5s\nLưu ý: Cần nâng cấp Nguyệt Dạ để lớn. Nấm, ban ngày +75 giá"
+  },
+  "一次生产：25，若成功吸血则额外生产25*3\n生产速度：24秒（首次生产3秒）\n花费：50\n冷却：7.5秒": {
+    "en": "Sun/Cycle: 25 (+25*3 on lifesteal)\nProd. Rate: 24s (First: 3s)\nCost: 50\nCooldown: 7.5s",
+    "vi": "Tạo mỗi lần: 25 (+25*3 nếu hút máu)\nTốc tạo: 24s (Đầu: 3s)\nGiá: 50\nHồi chiêu: 7.5s"
+  },
+  "一片空白": {
+    "en": "Total Blank",
+    "vi": "Trống Trơn"
+  },
+  "三头机枪并不明白，自己的思考能力分明是别人的三倍，为什么还是被委任了战斗的工作。\n----在它没有意识到自己还拥有三挺机枪之前，恐怕永远都别想下火线了。\n——伞": {
+    "en": "Tri-Gatling Pea can't fathom why, with three times the brainpower, he's stuck on combat duty.\n— Until he notices his three machine guns, he's never leaving the frontlines.\n— San",
+    "vi": "Súng Máy Ba Đầu không hiểu sao trí tuệ gấp ba người thường mà vẫn bị điều ra tuyến đầu.\n— Chừng nào chưa nhận ra mình mang hẳn ba khẩu súng máy thì còn lâu mới được xuất ngũ.\n— San"
+  },
+  "三线射手喜欢读书，下棋和在公园里呆坐。他也喜欢演出，特别是现代爵士乐。“我正在寻找我生命中的另一半，”他说。三线射手最爱的数字是5。": {
+    "en": "Threepeater likes reading, backgammon, and long periods of sitting motionless in the park. He loves modern jazz. \"I'm just looking for that special someone,\" he says. Favorite number: 5.",
+    "vi": "Đậu Ba Hàng thích đọc sách, chơi cờ và ngồi thẫn thờ trong công viên. Cậu mê nhạc jazz hiện đại. \"Tôi vẫn đang tìm một nửa của đời mình,\" cậu nói. Số yêu thích: 5."
+  },
+  "不安之树最喜欢的节日是圣诞节，因为那一天他就可以把身上那些吓人的眼珠子换成灯泡了——闪闪发亮还能切换不同的颜色！当然，就算是圣诞节，他仍然要担任着花园里的守卫这一职位，毕竟灯泡也能把僵尸晃得头晕眼花。": {
+    "en": "Tree of Dread's favorite holiday is Christmas—he gets to swap his creepy eyeballs for colorful twinkling bulbs! Still guards the garden, blinding zombies with festive glare.",
+    "vi": "Ngày lễ yêu thích của Cây Bất An là Giáng Sinh, vì hôm đó nó được thay đống nhãn cầu rùng rợn bằng bóng đèn nhấp nháy đủ màu! Đèn cũng đủ làm zombie hoa mắt chóng mặt."
+  },
+  "不安之树特效：关": {
+    "en": "Dread Tree FX: OFF",
+    "vi": "Hiệu ứng Cây Bất An: TẮT"
+  },
+  "不掉落阳光": {
+    "en": "No Sun Drops",
+    "vi": "Không Rơi Mặt Trời"
+  },
+  "不管从任何角度来看都只是一个普通的墓碑……这玩意是怎么冒出来的？\n—ねこはしずく": {
+    "en": "From every angle it's just a plain old gravestone... how did this thing even sprout here?\n— Nekohashizuku",
+    "vi": "Nhìn từ góc nào cũng chỉ là một tấm bia mộ tầm thường... rốt cuộc thứ này mọc đâu ra vậy?\n— Nekohashizuku"
+  },
+  "不管靶子铁桶僵尸在铁桶上画这样的装饰是出于什么目的，他确实成功吸引了许多僵尸的注意。顺带一提，后来他被僵尸空军部队拘留了。\n——ねこはしずく": {
+    "en": "Whatever his reason for painting a bullseye on his bucket, it sure drew everyone's attention. By the way, he was later detained by the Zombie Air Force.\n— Nekohashizuku",
+    "vi": "Không rõ hắn vẽ tâm bắn lên xô làm gì, nhưng quả thực thu hút cực nhiều sự chú ý. Nhân tiện, sau đó hắn bị Không quân Zombie bắt giữ rồi.\n— Nekohashizuku"
+  },
+  "不要让矿工逃走！！！\n（本关有手套喔）": {
+    "en": "Don't let the Diggers escape!!!\n(Glove available in this stage~)",
+    "vi": "Đừng để Thợ Mỏ chạy thoát!!!\n(Màn này có Găng Tay nhé~)"
+  },
+  "与外表恰恰相反，月夜阳光菇实际上相当友善和团结，至少它周围的月夜植物都这么认为。\n——ねこはしずく": {
+    "en": "Despite looks, Moonlit Sun-shroom is warm and supportive—at least every Moonlit plant nearby thinks so.\n— Nekohashizuku",
+    "vi": "Trái ngược vẻ ngoài, Nấm Mặt Trời Nguyệt Dạ thực chất rất thân thiện và đoàn kết—ít nhất các cây Nguyệt Dạ quanh nó đều nghĩ vậy.\n— Nekohashizuku"
+  },
+  "与尊崇“火力至上”的三头机枪不同，三线机枪射手更追求雨露均沾，当然，这是它们自己的说辞，实际上，是三个头意见不一久而久之长到了不同方向而已。\n——雨行者_阿翔": {
+    "en": "Unlike firepower-obsessed Tri-Gatling, Three-Lane Gatling claims to spread bullets evenly—truth is, its three heads argued until they grew in different directions.\n— Yuxingzhe_Axiang",
+    "vi": "Khác với Súng Máy Ba Đầu chuộng hỏa lực tập trung, Súng Máy Ba Hàng bảo muốn chia đều đạn—thực ra ba cái đầu cãi nhau riết rồi mọc lệch ra ba hướng.\n— Yuxingzhe_Axiang"
+  },
+  "严格来说，螺旋珊瑚并不是植物，但考虑到花园里的其他成员，螺旋珊瑚觉得自己还算正常的那一批。\n——小林见过夕": {
+    "en": "Strictly speaking, Spiral Coral isn't a plant—yet looking at the rest of the garden roster, it feels pretty normal.\n— Xiaolin",
+    "vi": "Nói đúng ra San Hô Xoắn Ốc không phải thực vật, nhưng nhìn dàn thành viên trong vườn thì nó vẫn thấy mình khá bình thường.\n— Xiaolin"
+  },
+  "为了自己打喷嚏不影响其他植物，月夜大喷菇用两个热水袋防止毒雾喷到其他植物上，直到她发现热水袋里的毒雾能让自己的喷嚏有更大的威力时…\n—拉狗厨师长": {
+    "en": "To keep sneezes off neighbors, Moonlit Fume-shroom used two hot-water bags to catch fumes—until realizing they turbocharge her blasts...\n— Chef Lagou",
+    "vi": "Để hắt hơi không văng sang hàng xóm, Nấm Phun Nguyệt Dạ dùng hai túi chườm chặn khí độc—cho tới khi phát hiện khí tụ lại giúp hắt hơi uy lực hơn hẳn...\n— Chef Lagou"
+  },
+  "也许这家伙比起小丑更适合去当一个魔术师，因为没人知道他是怎么把这么多小鬼塞进一个小盒子里的。\n——ねこはしずく": {
+    "en": "More magician than clown—nobody knows how he crammed that many Imps inside one tiny jack-in-the-box.\n— Nekohashizuku",
+    "vi": "Tên này hợp làm ảo thuật gia hơn là chú hề, vì chẳng ai hiểu hắn nhét sao nổi cả đống Zombie Nhí vào cái hộp nhỏ xíu ấy.\n— Nekohashizuku"
+  },
+  "人们想知道，坚果墙和高坚果是否在竞争。高坚果以男中音的声调大声笑了。“我们之间怎么会存在竞争关系？我们是哥们儿。你知道坚果墙为我做了什么吗……”高坚果的声音越来越小，他狡黠地笑着。": {
+    "en": "People wonder if there's a rivalry between Wall-nut and Tall-nut. Tall-nut laughs a rich baritone. \"How could we compete? We're bros. If you only knew what Wall-nut has done for me...\" Tall-nut's voice trails off and he smiles knowingly.",
+    "vi": "Mọi người tò mò liệu Óc Chó và Óc Chó Cao có ganh đua nhau không. Óc Chó Cao cười vang trầm ấm: \"Cạnh tranh gì chứ? Anh em cả đấy. Bạn mà biết Óc Chó đã làm gì cho tôi...\" Giọng cậu nhỏ dần rồi mỉm cười đầy ẩn ý."
+  },
+  "人们都说寒冰樱桃炸弹很高冷，但只有他自己知道，他只是被冻得说不了话。 \n——空白": {
+    "en": "Folks call Ice Cherry Bomb aloof and cold, though only he knows he's just frozen too stiff to speak.\n— Kongbai",
+    "vi": "Ai cũng bảo Bom Anh Đào Băng lạnh lùng kiêu kỳ, chỉ mình nó biết đơn giản là bị đóng băng cứng họng không nói nổi thôi.\n— Kongbai"
+  },
+  "他不慎弄丢了挖掘许可证…的一半。\n——WonderSwitch": {
+    "en": "He accidentally lost... half of his excavation permit.\n— WonderSwitch",
+    "vi": "Hắn lỡ tay làm mất... một nửa giấy phép đào hầm.\n— WonderSwitch"
+  },
+  "众所周知僵尸并不会魔法，他们只是拿着根棍子而已。真正在释放魔法的其实是他们头上的帽子。\n——ねこはしずく": {
+    "en": "Everyone knows zombies don't know magic—they just wave sticks. The hats on their heads are the ones actually casting spells.\n— Nekohashizuku",
+    "vi": "Ai cũng biết zombie chẳng biết phép thuật, chỉ cầm que khua khoắng thôi. Thứ thực sự thi triển ma pháp là chiếc mũ trên đầu chúng.\n— Nekohashizuku"
+  },
+  "伤害/20：200\n射速：随机\n花费：91\n冷却：7.5秒\n补充：每次攻击后会随机下一次攻击的攻击速度": {
+    "en": "Dmg: 20/200\nFire Rate: Random\nCost: 91\nCooldown: 7.5s\nNote: Randomizes attack speed after every shot",
+    "vi": "Sát thương: 20/200\nTốc bắn: Ngẫu nhiên\nGiá: 91\nHồi chiêu: 7.5s\nLưu ý: Sau mỗi phát bắn sẽ ngẫu nhiên tốc đánh kế tiếp"
+  },
+  "伤害：0\n射速：9~15秒\n血量：本体270+一类800\n权重：3": {
+    "en": "Damage: 0\nFire Rate: 9-15s\nHP: Body 270 + Tier-1 Armor 800\nWeight: 3",
+    "vi": "Sát thương: 0\nTốc đánh: 9-15s\nMáu: Thân 270 + Giáp loại 1 800\nTrọng số: 3"
+  },
+  "伤害：10\n射速：2.5秒\n额外效果：冰冻，击中的僵尸静止五秒\n花费：200\n冷却：7.5\n种植类型：水地\n补充：跟踪子弹，优先瞄准未冰冻的僵尸": {
+    "en": "Damage: 10 | Fire Rate: 2.5s\nEffect: Freeze (immobilizes zombie 5s)\nCost: 200 | CD: 7.5s | Aquatic\nNote: Homing shots, prioritizes unfrozen zombies",
+    "vi": "Sát thương: 10 | Tốc bắn: 2.5s\nHiệu ứng: Đóng Băng đứng yên 5s\nGiá: 200 | Hồi chiêu: 7.5s | Dưới nước\nLưu ý: Đạn truy đuổi, ưu tiên zombie chưa đóng băng"
+  },
+  "伤害：10\n额外效果：中毒，使僵尸减速并每秒造成15伤害，不可叠加\n射速：4.3秒\n花费：225\n冷却：10秒\n补充：优先攻击未中毒的僵尸": {
+    "en": "Damage: 10 | Fire Rate: 4.3s\nEffect: Poison (slows + 15 DPS, non-stacking)\nCost: 225 | CD: 10s\nNote: Prioritizes unpoisoned zombies",
+    "vi": "Sát thương: 10 | Tốc bắn: 4.3s\nHiệu ứng: Trúng Độc (làm chậm + 15 ST/s, không cộng dồn)\nGiá: 225 | Hồi chiêu: 10s\nLưu ý: Ưu tiên zombie chưa Trúng Độc"
+  },
+  "伤害：10*（2~4）\n射速：0.65秒\n花费：200\n冷却：10秒": {
+    "en": "Damage: 10*(2~4)\nFire Rate: 0.65s\nCost: 200\nCooldown: 10s",
+    "vi": "Sát thương: 10*(2~4)\nTốc bắn: 0.65s\nGiá: 200\nHồi chiêu: 10s"
+  },
+  "伤害：10*（4~8）\n射速：0.45秒\n花费：300\n冷却：10秒": {
+    "en": "Damage: 10*(4~8)\nFire Rate: 0.45s\nCost: 300\nCooldown: 10s",
+    "vi": "Sát thương: 10*(4~8)\nTốc bắn: 0.45s\nGiá: 300\nHồi chiêu: 10s"
+  },
+  "伤害：100*16*30\n花费：125\n冷却：55\n补充：每0.1s发射16个子弹，共发射30圈子弹，发射完后过一会退场": {
+    "en": "Damage: 100*16*30\nCost: 125\nCooldown: 55s\nNote: Fires 16 shots every 0.1s for 30 rings, then disappears",
+    "vi": "Sát thương: 100*16*30\nGiá: 125\nHồi chiêu: 55s\nLưu ý: Mỗi 0.1s bắn 16 đạn, tổng 30 vòng rồi rút lui"
+  },
+  "伤害：100/200\n射速：3秒/4.5秒\n花费：200\n冷却：7.5秒\n补充：月夜升级后群体伤害，但击退范围略微降低。": {
+    "en": "Damage: 100/200 | Fire Rate: 3s/4.5s\nCost: 200 | CD: 7.5s\nNote: Moonlit upgrade deals AoE damage with slightly shorter knockback.",
+    "vi": "Sát thương: 100/200 | Tốc bắn: 3s/4.5s\nGiá: 200 | Hồi chiêu: 7.5s\nLưu ý: Nâng cấp Nguyệt Dạ gây sát thương lan, tầm đẩy lùi giảm nhẹ."
+  },
+  "伤害：120*3\n射速：2秒\n花费：350\n冷却：15秒\n补充：子弹不会被浪费。有概率产生金苹果，另僵尸眩晕0.66秒": {
+    "en": "Damage: 120*3 | Fire Rate: 2s\nCost: 350 | CD: 15s\nNote: No wasted shots. May launch Golden Apples that stun 0.66s",
+    "vi": "Sát thương: 120*3 | Tốc bắn: 2s\nGiá: 350 | Hồi chiêu: 15s\nLưu ý: Không phí đạn. Có tỷ lệ bắn Táo Vàng làm choáng 0.66s"
+  },
+  "伤害：15\n射速：0.57秒\n射程：前方三格\n花费：150\n冷却：7.5秒\n血量上限：5000\n补充：子弹可以穿透。攻击时，恢复自身以及前方两格的植物35血量": {
+    "en": "Dmg: 15 | Rate: 0.57s | Range: 3 tiles ahead\nCost: 150 | CD: 7.5s | Max HP: 5000\nNote: Piercing shots; heals self & 2 tiles ahead by 35 HP",
+    "vi": "ST: 15 | Tốc: 0.57s | Tầm: 3 ô trước\nGiá: 150 | HC: 7.5s | Máu tối đa: 5000\nLưu ý: Đạn xuyên thấu; mỗi đòn hồi 35 máu cho mình và 2 ô phía trước"
+  },
+  "伤害：150\n射速：3.2秒\n花费：225\n冷却：7.5秒\n补充：死亡后变成地刺，伤害115，射速1.39秒": {
+    "en": "Damage: 150 | Rate: 3.2s\nCost: 225 | CD: 7.5s\nNote: Turns into Spikeweed on death (115 dmg, 1.39s rate)",
+    "vi": "Sát thương: 150 | Tốc bắn: 3.2s\nGiá: 225 | HC: 7.5s\nLưu ý: Chết biến thành Gai Đất (115 ST, tốc 1.39s)"
+  },
+  "伤害：150\n攻速：5秒\n花费：325   冷却：10秒\n补充：附加感电的僵尸会在短暂延迟后对自身造成180点伤害，随后将感电状态传染给中等范围内未感电的僵尸。若无可传染目标，则感电消失。感电无法叠加。": {
+    "en": "Dmg: 150 | Rate: 5s | Cost: 325 | CD: 10s\nNote: Shocked zombies take 180 dmg after a delay and chain Shock to nearby unshocked zombies (non-stacking).",
+    "vi": "ST: 150 | Tốc: 5s | Giá: 325 | HC: 10s\nLưu ý: Nhiễm Điện gây 180 ST sau thoáng chốc rồi lây lan sang zombie quanh đó (không cộng dồn)."
+  },
+  "伤害：160\n花费：50\n冷却：7.5秒\n补充：点击植物，消耗15阳光发射子弹": {
+    "en": "Damage: 160\nCost: 50 | Cooldown: 7.5s\nNote: Tap plant to spend 15 Sun and fire a shot",
+    "vi": "Sát thương: 160\nGiá: 50 | Hồi chiêu: 7.5s\nLưu ý: Chạm vào cây, tốn 15 Mặt trời để bắn đạn"
+  },
+  "伤害：175/100\n射速：1.49秒/2.6秒\n射程：上中下三行前方四格/上中下三行\n花费：225\n冷却：7.5秒\n补充：群体伤害。蘑菇，白天阳光增加75": {
+    "en": "Dmg: 175/100 | Rate: 1.49s/2.6s\nRange: 3 rows (4 tiles / full row)\nCost: 225 | CD: 7.5s\nNote: AoE. Mushroom (+75 Sun in Day)",
+    "vi": "ST: 175/100 | Tốc: 1.49s/2.6s\nTầm: 3 hàng (4 ô / cả hàng)\nGiá: 225 | HC: 7.5s\nLưu ý: Sát thương lan. Nấm, ban ngày +75 giá"
+  },
+  "伤害：1800\n出土时间：15秒\n花费：25\n冷却：30秒": {
+    "en": "Damage: 1800\nArm Time: 15s\nCost: 25\nCooldown: 30s",
+    "vi": "Sát thương: 1800\nThời gian mọc: 15s\nGiá: 25\nHồi chiêu: 30s"
+  },
+  "伤害：1800\n出土时间：7.5秒\n花费：75   冷却：30秒\n补感电：附加感电的僵尸会在短暂延迟后对自身造成180点伤害，随后将感电状态传染给中等范围内未感电的僵尸。若无可传染目标，则感电消失。感电无法叠加": {
+    "en": "Dmg: 1800 | Arm: 7.5s | Cost: 75 | CD: 30s\nNote (Shock): Deals 180 delayed dmg and chains Shock to nearby unshocked zombies (non-stacking).",
+    "vi": "ST: 1800 | Mọc: 7.5s | Giá: 75 | HC: 30s\nLưu ý (Nhiễm Điện): Gây 180 ST trễ rồi lây lan sang zombie gần (không cộng dồn)."
+  },
+  "伤害：1800\n血量：4000\n花费：125\n冷却：50秒": {
+    "en": "Damage: 1800\nHP: 4000\nCost: 125\nCooldown: 50s",
+    "vi": "Sát thương: 1800\nMáu: 4000\nGiá: 125\nHồi chiêu: 50s"
+  },
+  "伤害：20\n射速：0.9秒\n血量：本体870\n权重：5": {
+    "en": "Damage: 20\nFire Rate: 0.9s\nHP: Body 870\nWeight: 5",
+    "vi": "Sát thương: 20\nTốc đánh: 0.9s\nMáu: Thân 870\nTrọng số: 5"
+  },
+  "伤害：20\n射速：1.49秒\n射程：前方三格\n花费：0\n冷却：7.5秒\n补充：蘑菇，白天阳光增加75": {
+    "en": "Dmg: 20 | Rate: 1.49s | Range: 3 tiles\nCost: 0 | CD: 7.5s\nNote: Mushroom (+75 Sun in Day)",
+    "vi": "ST: 20 | Tốc: 1.49s | Tầm: 3 ô\nGiá: 0 | HC: 7.5s\nLưu ý: Nấm, ban ngày +75 giá"
+  },
+  "伤害：20\n射速：1.49秒\n射程：前方四格\n花费：75\n冷却：7.5秒\n补充：群体伤害。蘑菇，白天阳光增加75": {
+    "en": "Dmg: 20 | Rate: 1.49s | Range: 4 tiles\nCost: 75 | CD: 7.5s\nNote: AoE. Mushroom (+75 Sun in Day)",
+    "vi": "ST: 20 | Tốc: 1.49s | Tầm: 4 ô\nGiá: 75 | HC: 7.5s\nLưu ý: Sát thương lan. Nấm, ban ngày +75 giá"
+  },
+  "伤害：20\n射速：1.49秒\n花费：100\n冷却：7.5秒": {
+    "en": "Damage: 20\nFire Rate: 1.49s\nCost: 100\nCooldown: 7.5s",
+    "vi": "Sát thương: 20\nTốc bắn: 1.49s\nGiá: 100\nHồi chiêu: 7.5s"
+  },
+  "伤害：20\n射速：1.49秒\n花费：25\n冷却：7.5秒\n补充：当有僵尸靠近时会胆小。蘑菇，白天阳光增加75": {
+    "en": "Dmg: 20 | Rate: 1.49s | Cost: 25 | CD: 7.5s\nNote: Hides when zombies approach. Mushroom (+75 Sun in Day)",
+    "vi": "ST: 20 | Tốc: 1.49s | Giá: 25 | HC: 7.5s\nLưu ý: Trốn khi zombie tới gần. Nấm, ban ngày +75 giá"
+  },
+  "伤害：20\n射速：1.49秒\n花费：75\n冷却：7.5秒\n补充：当有僵尸靠近时会变为其他植物，僵尸离开后恢复": {
+    "en": "Dmg: 20 | Rate: 1.49s | Cost: 75 | CD: 7.5s\nNote: Morphs into another plant when zombies near; reverts when safe",
+    "vi": "ST: 20 | Tốc: 1.49s | Giá: 75 | HC: 7.5s\nLưu ý: Biến thành cây khác khi zombie lại gần, hết nguy hiểm sẽ hồi phục"
+  },
+  "伤害：20\n射速：1.49秒\n额外效果：寒冷，使僵尸减速\n射程：前方四格\n花费：125\n冷却：7.5秒\n补充：群体伤害。蘑菇，白天阳光增加75": {
+    "en": "Dmg: 20 | Rate: 1.49s | Chill (slows)\nRange: 4 tiles | Cost: 125 | CD: 7.5s\nNote: AoE. Mushroom (+75 Sun in Day)",
+    "vi": "ST: 20 | Tốc: 1.49s | Lạnh Giá (làm chậm)\nTầm: 4 ô | Giá: 125 | HC: 7.5s\nLưu ý: Sát thương lan. Nấm, ban ngày +75 giá"
+  },
+  "伤害：20\n射速：1.5秒\n花费：100\n冷却：7.5秒\n补充：至少有三颗子弹会命中僵尸\n补充：蘑菇，白天阳光增加75": {
+    "en": "Dmg: 20 | Rate: 1.5s | Cost: 100 | CD: 7.5s\nNote: At least 3 shots hit zombies. Mushroom (+75 Sun in Day)",
+    "vi": "ST: 20 | Tốc: 1.5s | Giá: 100 | HC: 7.5s\nLưu ý: Ít nhất 3 đạn trúng zombie. Nấm, ban ngày +75 giá"
+  },
+  "伤害：20\n射速：3.3秒\n花费：125\n冷却：7.5秒\n补充：每次点击有5%几率进入kmj或kkkkkkmj状态，发射15*4/15*13颗子弹。每次攻击完后也有2%几率进入": {
+    "en": "Dmg: 20 | Rate: 3.3s | Cost: 125 | CD: 7.5s\nNote: 5% tap chance (2% per shot) for kmj/kkkkkkmj burst firing 15*4 / 15*13 peas",
+    "vi": "ST: 20 | Tốc: 3.3s | Giá: 125 | HC: 7.5s\nLưu ý: Mỗi lần chạm có 5% (2% sau đòn đánh) vào trạng thái kmj/kkkkkkmj bắn 15*4 / 15*13 đạn"
+  },
+  "伤害：20\n射速：3.5秒\n花费：150\n冷却：7.5秒": {
+    "en": "Damage: 20\nFire Rate: 3.5s\nCost: 150\nCooldown: 7.5s",
+    "vi": "Sát thương: 20\nTốc bắn: 3.5s\nGiá: 150\nHồi chiêu: 7.5s"
+  },
+  "伤害：20\n射速：3秒\n花费：0\n冷却：7.5秒\n补充：优先锁定最后的僵尸；有概率胡乱投掷": {
+    "en": "Dmg: 20 | Rate: 3s | Cost: 0 | CD: 7.5s\nNote: Targets the rearmost zombie; may lob erratically",
+    "vi": "ST: 20 | Tốc: 3s | Giá: 0 | HC: 7.5s\nLưu ý: Ưu tiên nhắm zombie cuối hàng; có tỷ lệ ném lung tung"
+  },
+  "伤害：20\n射速：3秒\n花费：50\n冷却：3秒": {
+    "en": "Damage: 20\nFire Rate: 3s\nCost: 50\nCooldown: 3s",
+    "vi": "Sát thương: 20\nTốc bắn: 3s\nGiá: 50\nHồi chiêu: 3s"
+  },
+  "伤害：20\n射速：9~15秒\n血量：本体270+一类370\n权重：4": {
+    "en": "Damage: 20\nFire Rate: 9-15s\nHP: Body 270 + Tier-1 Armor 370\nWeight: 4",
+    "vi": "Sát thương: 20\nTốc đánh: 9-15s\nMáu: Thân 270 + Giáp loại 1 370\nTrọng số: 4"
+  },
+  "伤害：20\n最慢攻速:0.672秒\n血量：2000\n初始血量：1800\n自身回复：35\n花费：250\n冷却：15\n补充：攻速=当前血量/2000*0.672": {
+    "en": "Dmg: 20 | Base Rate: 0.672s | HP: 2000 (Init: 1800)\nHeal: 35 | Cost: 250 | CD: 15s\nNote: Interval = (CurHP / 2000) * 0.672s",
+    "vi": "ST: 20 | Tốc chậm nhất: 0.672s | Máu: 2000 (Đầu: 1800)\nHồi máu: 35 | Giá: 250 | HC: 15s\nLưu ý: Tốc đánh = (Máu hiện tại / 2000) * 0.672s"
+  },
+  "伤害：20\n额外效果：寒冷，使僵尸减速\n射速：2.3秒\n射程：前方三格\n花费：0\n冷却：8.5秒\n补充：蘑菇，白天阳光增加75": {
+    "en": "Dmg: 20 | Chill (slows) | Rate: 2.3s\nRange: 3 tiles | Cost: 0 | CD: 8.5s\nNote: Mushroom (+75 Sun in Day)",
+    "vi": "ST: 20 | Lạnh Giá (làm chậm) | Tốc: 2.3s\nTầm: 3 ô | Giá: 0 | HC: 8.5s\nLưu ý: Nấm, ban ngày +75 giá"
+  },
+  "伤害：20\n额外效果：寒冷，使僵尸减速\n射速：3秒\n花费：125\n冷却：7.5秒": {
+    "en": "Damage: 20 | Chill (slows)\nFire Rate: 3s | Cost: 125 | CD: 7.5s",
+    "vi": "Sát thương: 20 | Lạnh Giá (làm chậm)\nTốc bắn: 3s | Giá: 125 | Hồi chiêu: 7.5s"
+  },
+  "伤害：20   攻速：1.49秒\n花费：25   冷却：10秒\n补充：附加感电的僵尸会在短暂延迟后对自身造成180点伤害，随后将感电状态传染给中等范围内未感电的僵尸。若无可传染目标，则感电消失。感电无法叠加。蘑菇，白天阳光增加75": {
+    "en": "Dmg: 20 | Rate: 1.49s | Cost: 25 | CD: 10s\nNote: Shock deals 180 delayed dmg & chains to nearby unshocked zombies. Mushroom (+75 Sun in Day)",
+    "vi": "ST: 20 | Tốc: 1.49s | Giá: 25 | HC: 10s\nLưu ý: Nhiễm Điện gây 180 ST trễ rồi lây sang zombie gần. Nấm, ban ngày +75 giá"
+  },
+  "伤害：20*12\n射速：12秒\n花费：0\n冷却：3.5秒\n补充：点击可花费350阳光将攻速改变为1.5秒": {
+    "en": "Dmg: 20*12 | Rate: 12s | Cost: 0 | CD: 3.5s\nNote: Tap to spend 350 Sun and boost fire rate to 1.5s",
+    "vi": "ST: 20*12 | Tốc: 12s | Giá: 0 | HC: 3.5s\nLưu ý: Chạm để tốn 350 Mặt trời tăng tốc bắn thành 1.5s"
+  },
+  "伤害：20*2\n射速：1.5秒\n花费：250\n冷却：25\n种植类型：水地\n补充：跟踪子弹": {
+    "en": "Damage: 20*2 | Rate: 1.5s\nCost: 250 | CD: 25s | Aquatic\nNote: Homing shots",
+    "vi": "Sát thương: 20*2 | Tốc: 1.5s\nGiá: 250 | HC: 25s | Dưới nước\nLưu ý: Đạn truy đuổi"
+  },
+  "伤害：20*2\n攻速：1.49秒\n花费：200\n冷却：7.5秒\n补充：有边路补偿": {
+    "en": "Damage: 20*2 | Rate: 1.49s\nCost: 200 | CD: 7.5s\nNote: Edge-lane bonus",
+    "vi": "Sát thương: 20*2 | Tốc: 1.49s\nGiá: 200 | HC: 7.5s\nLưu ý: Có bù đạn ở hàng rìa"
+  },
+  "伤害：20*2/20*4\n射速：1.49/1.8秒\n花费：150\n冷却：7.5秒": {
+    "en": "Damage: 20*2 / 20*4\nFire Rate: 1.49s / 1.8s\nCost: 150 | Cooldown: 7.5s",
+    "vi": "Sát thương: 20*2 / 20*4\nTốc bắn: 1.49s / 1.8s\nGiá: 150 | Hồi chiêu: 7.5s"
+  },
+  "伤害：20*3\n射速：1.8秒\n花费：75\n冷却：7.5秒\n补充：有防具僵尸额外造成30+防具当前血量*0.2伤害\n对无防具的僵尸附加5秒的毒": {
+    "en": "Dmg: 20*3 | Rate: 1.8s | Cost: 75 | CD: 7.5s\nNote: +30+20% Armor HP bonus dmg vs armored; applies 5s Poison to unarmored",
+    "vi": "ST: 20*3 | Tốc: 1.8s | Giá: 75 | HC: 7.5s\nLưu ý: Gặp giáp gây thêm 30+20% máu giáp; gặp không giáp gây Độc 5s"
+  },
+  "伤害：20*3\n攻速：1.49秒\n花费：325\n冷却：7.5秒\n补充：有边路补偿": {
+    "en": "Damage: 20*3 | Rate: 1.49s\nCost: 325 | CD: 7.5s\nNote: Edge-lane bonus",
+    "vi": "Sát thương: 20*3 | Tốc: 1.49s\nGiá: 325 | HC: 7.5s\nLưu ý: Có bù đạn ở hàng rìa"
+  },
+  "伤害：20*3*4\n攻速：1.49秒\n花费：700\n冷却：7.5秒\n补充：有边路补偿": {
+    "en": "Damage: 20*3*4 | Rate: 1.49s\nCost: 700 | CD: 7.5s\nNote: Edge-lane bonus",
+    "vi": "Sát thương: 20*3*4 | Tốc: 1.49s\nGiá: 700 | HC: 7.5s\nLưu ý: Có bù đạn ở hàng rìa"
+  },
+  "伤害：20*4\n射速：1.49秒\n花费：100\n冷却：7.5秒": {
+    "en": "Damage: 20*4\nFire Rate: 1.49s\nCost: 100\nCooldown: 7.5s",
+    "vi": "Sát thương: 20*4\nTốc bắn: 1.49s\nGiá: 100\nHồi chiêu: 7.5s"
+  },
+  "伤害：20*4\n射速：1.49秒\n花费：325\n冷却：10秒": {
+    "en": "Damage: 20*4\nFire Rate: 1.49s\nCost: 325\nCooldown: 10s",
+    "vi": "Sát thương: 20*4\nTốc bắn: 1.49s\nGiá: 325\nHồi chiêu: 10s"
+  },
+  "伤害：20*4\n射速：3秒\n花费：200\n冷却：7.5秒": {
+    "en": "Damage: 20*4\nFire Rate: 3s\nCost: 200\nCooldown: 7.5s",
+    "vi": "Sát thương: 20*4\nTốc bắn: 3s\nGiá: 200\nHồi chiêu: 7.5s"
+  },
+  "伤害：20*4，更多移至补充\n射速：1.49秒\n花费：450\n冷却：10秒\n补充：初始花费225阳光，进场即返75。普攻为伤害40的斜向/跟踪星星，四次普功后强化一枚伤害200、带小范围击退的大星星。": {
+    "en": "Dmg: 20*4 (see Note) | Rate: 1.49s | Cost: 450 | CD: 10s\nNote: Starts at 225 Sun, refunds 75. Fires 40-dmg diagonal/homing stars; every 4th shot launches a 200-dmg knockback Big Star.",
+    "vi": "ST: 20*4 (xem Lưu ý) | Tốc: 1.49s | Giá: 450 | HC: 10s\nLưu ý: Giá đầu 225, đặt xong hoàn 75. Bắn sao chéo/truy đuổi 40 ST; mỗi 4 đòn bắn 1 Sao Lớn 200 ST đẩy lùi."
+  },
+  "伤害：20*5\n射速：3秒\n花费：175\n冷却：25秒\n补充：跟踪子弹；飞天植物，可以种植在任何地方": {
+    "en": "Dmg: 20*5 | Rate: 3s | Cost: 175 | CD: 25s\nNote: Homing shots; Flying plant, plantable anywhere",
+    "vi": "ST: 20*5 | Tốc: 3s | Giá: 175 | HC: 25s\nLưu ý: Đạn truy đuổi; Cây bay, trồng ở mọi nơi"
+  },
+  "伤害：20*6\n射速：1.52秒\n花费：200\n冷却：10秒\n补充：有概率开大:每次普通攻击后都会使开大概率增加0.8%；开大后发射的子弹由等级决定，1级6*7，2级15*6，3级25*6": {
+    "en": "Dmg: 20*6 | Rate: 1.52s | Cost: 200 | CD: 10s\nNote: +0.8% Ult chance per shot; Ult fires Lv.1 6*7, Lv.2 15*6, Lv.3 25*6",
+    "vi": "ST: 20*6 | Tốc: 1.52s | Giá: 200 | HC: 10s\nLưu ý: Mỗi đòn thường +0.8% mở Chiêu Cuối; bắn theo cấp: C1 6*7, C2 15*6, C3 25*6"
+  },
+  "伤害：20*6\n射速：1.5秒\n花费：475\n冷却：7.5\n种植类型：水地\n补充：跟踪子弹": {
+    "en": "Damage: 20*6 | Rate: 1.5s\nCost: 475 | CD: 7.5s | Aquatic\nNote: Homing shots",
+    "vi": "Sát thương: 20*6 | Tốc: 1.5s\nGiá: 475 | HC: 7.5s | Dưới nước\nLưu ý: Đạn truy đuổi"
+  },
+  "伤害：20*6\n射速：2秒\n花费：100\n冷却：7.5秒\n补充：至少有三颗子弹会命中僵尸": {
+    "en": "Damage: 20*6 | Rate: 2s\nCost: 100 | CD: 7.5s\nNote: At least 3 shots guaranteed to hit",
+    "vi": "Sát thương: 20*6 | Tốc: 2s\nGiá: 100 | HC: 7.5s\nLưu ý: Ít nhất 3 viên đạn chắc chắn trúng zombie"
+  },
+  "伤害：20+25+小范围群攻15\n额外效果：寒冷，使僵尸减速\n射速：1.49秒\n花费：275\n冷却：7.5秒\n补充：火焰子弹更慢，所以会立刻解冻": {
+    "en": "Dmg: 20+25+15 splash | Chill | Rate: 1.49s\nCost: 275 | CD: 7.5s\nNote: Fire pea lags behind, immediately thawing targets",
+    "vi": "ST: 20+25+15 lan | Lạnh Giá | Tốc: 1.49s\nGiá: 275 | HC: 7.5s\nLưu ý: Đậu lửa bay chậm hơn nên sẽ rã băng ngay lập tức"
+  },
+  "伤害：20+30\n血量：1000\n攻速：僵尸离得越近越快，最快0.6，最慢2.7\n花费：150\n冷却：7.5\n被剑攻击到的僵尸会进入3s的寒冷，有20%的概率进入0.6s的冰冻": {
+    "en": "Dmg: 20+30 | HP: 1000 | Rate: 0.6-2.7s (closer=faster)\nCost: 150 | CD: 7.5s\nSword hits inflict 3s Chill and 20% chance of 0.6s Freeze",
+    "vi": "ST: 20+30 | Máu: 1000 | Tốc: 0.6-2.7s (gần=nhanh)\nGiá: 150 | HC: 7.5s\nChém trúng gây Lạnh Giá 3s và 20% Đóng Băng 0.6s"
+  },
+  "伤害：20/被感电僵尸150\n射速：1.49秒\n射程：前方四格\n花费：150\n冷却：7.5秒\n补充：群体伤害。攻击的每只僵尸有六分之一概率附着感电。感电的特性详见其他感电植物，此处不再重复。蘑菇，白天阳光增加75": {
+    "en": "Dmg: 20 (150 vs Shocked) | Rate: 1.49s | Range: 4 tiles\nCost: 150 | CD: 7.5s\nNote: AoE; 1/6 chance to Shock per hit. Mushroom (+75 Sun in Day)",
+    "vi": "ST: 20 (150 lên Nhiễm Điện) | Tốc: 1.49s | Tầm: 4 ô\nGiá: 150 | HC: 7.5s\nLưu ý: Sát thương lan; 1/6 tỷ lệ gây Nhiễm Điện. Nấm, ban ngày +75 giá"
+  },
+  "伤害：25+小范围群攻15\n射速：1.49秒\n花费：175\n冷却：7.5秒": {
+    "en": "Damage: 25 + 15 small splash\nFire Rate: 1.49s\nCost: 175 | Cooldown: 7.5s",
+    "vi": "Sát thương: 25 + 15 lan nhỏ\nTốc bắn: 1.49s\nGiá: 175 | Hồi chiêu: 7.5s"
+  },
+  "伤害：25+小范围群攻15\n额外效果：寒冷，使僵尸减速\n射速：1.49秒\n花费：175\n冷却：7.5秒": {
+    "en": "Damage: 25 + 15 small splash | Chill (slows)\nFire Rate: 1.49s | Cost: 175 | CD: 7.5s",
+    "vi": "Sát thương: 25 + 15 lan nhỏ | Lạnh Giá\nTốc bắn: 1.49s | Giá: 175 | Hồi chiêu: 7.5s"
+  },
+  "伤害：30\n攻速：0.5秒\n血量：8000\n花费：75\n冷却：30秒": {
+    "en": "Damage: 30 | Rate: 0.5s\nHP: 8000 | Cost: 75 | Cooldown: 30s",
+    "vi": "Sát thương: 30 | Tốc: 0.5s\nMáu: 8000 | Giá: 75 | Hồi chiêu: 30s"
+  },
+  "伤害：30\n花费：0\n冷却：2.75秒\n补充：被僵尸无视。攻击范围很小": {
+    "en": "Damage: 30 | Cost: 0 | CD: 2.75s\nNote: Ignored by zombies. Tiny attack range",
+    "vi": "Sát thương: 30 | Giá: 0 | HC: 2.75s\nLưu ý: Bị zombie phớt lờ. Tầm đánh rất nhỏ"
+  },
+  "伤害：40\n射速：1.49秒\n花费：100\n冷却：7.5秒\n补充：被僵尸无视。豌豆会回旋": {
+    "en": "Damage: 40 | Rate: 1.49s | Cost: 100 | CD: 7.5s\nNote: Ignored by zombies. Peas boomerang back",
+    "vi": "Sát thương: 40 | Tốc: 1.49s | Giá: 100 | HC: 7.5s\nLưu ý: Bị zombie phớt lờ. Đậu bay vòng quay lại"
+  },
+  "伤害：40\n射速：3.3秒\n花费：25\n冷却：12秒": {
+    "en": "Damage: 40\nFire Rate: 3.3s\nCost: 25 | Cooldown: 12s",
+    "vi": "Sát thương: 40\nTốc bắn: 3.3s\nGiá: 25 | Hồi chiêu: 12s"
+  },
+  "伤害：40*4\n射速：1.49秒\n花费：325\n冷却：15秒\n补充：被僵尸无视。": {
+    "en": "Damage: 40*4 | Rate: 1.49s\nCost: 325 | CD: 15s\nNote: Ignored by zombies.",
+    "vi": "Sát thương: 40*4 | Tốc: 1.49s\nGiá: 325 | HC: 15s\nLưu ý: Bị zombie phớt lờ."
+  },
+  "伤害：50\n射速：3秒\n花费：175\n冷却：12.5秒\n补充：25%击退约1格，75%眩晕0.9秒": {
+    "en": "Dmg: 50 | Rate: 3s | Cost: 175 | CD: 12.5s\nNote: 25% knockback ~1 tile, 75% stun 0.9s",
+    "vi": "ST: 50 | Tốc: 3s | Giá: 175 | HC: 12.5s\nLưu ý: 25% đẩy lùi ~1 ô, 75% choáng 0.9s"
+  },
+  "伤害：50\n攻速：1.33秒\n血量：400\n花费：50\n冷却：12秒\n补充：击中僵尸时生产15阳光。在场时，每一秒血量-15，当血量低于50时离场": {
+    "en": "Dmg: 50 | Rate: 1.33s | HP: 400 | Cost: 50 | CD: 12s\nNote: +15 Sun on hit. Loses 15 HP/s; vanishes below 50 HP",
+    "vi": "ST: 50 | Tốc: 1.33s | Máu: 400 | Giá: 50 | HC: 12s\nLưu ý: Đánh trúng tạo 15 Mặt trời. Mất 15 máu/s; dưới 50 máu rút lui"
+  },
+  "伤害：50*4\n射速：2.3秒\n花费：225\n冷却：7.5秒\n补充：25%击退约1格，75%眩晕0.9秒": {
+    "en": "Dmg: 50*4 | Rate: 2.3s | Cost: 225 | CD: 7.5s\nNote: 25% knockback ~1 tile, 75% stun 0.9s",
+    "vi": "ST: 50*4 | Tốc: 2.3s | Giá: 225 | HC: 7.5s\nLưu ý: 25% đẩy lùi ~1 ô, 75% choáng 0.9s"
+  },
+  "伤害：60+中等范围群攻20\n射速：3秒\n花费：300\n冷却：7.5秒": {
+    "en": "Damage: 60 + 20 med AoE\nFire Rate: 3s | Cost: 300 | CD: 7.5s",
+    "vi": "Sát thương: 60 + 20 lan vừa\nTốc bắn: 3s | Giá: 300 | Hồi chiêu: 7.5s"
+  },
+  "伤害：60+中等范围群攻20\n额外效果：中毒，使僵尸减速并每秒造成15伤害，不可叠加\n射速：3秒\n花费：650\n冷却：7.5秒": {
+    "en": "Dmg: 60 + 20 med AoE | Rate: 3s\nPoison: slows + 15 DPS (no stack)\nCost: 650 | CD: 7.5s",
+    "vi": "ST: 60 + 20 lan vừa | Tốc: 3s\nTrúng Độc: làm chậm + 15 ST/s\nGiá: 650 | Hồi chiêu: 7.5s"
+  },
+  "伤害：600+500*5\n花费：125\n冷却：40秒": {
+    "en": "Damage: 600 + 500*5\nCost: 125\nCooldown: 40s",
+    "vi": "Sát thương: 600 + 500*5\nGiá: 125\nHồi chiêu: 40s"
+  },
+  "伤害：600+中等范围群攻200\n射速：3秒\n花费：800\n冷却：7.5秒": {
+    "en": "Damage: 600 + 200 med AoE\nFire Rate: 3s | Cost: 800 | CD: 7.5s",
+    "vi": "Sát thương: 600 + 200 lan vừa\nTốc bắn: 3s | Giá: 800 | Hồi chiêu: 7.5s"
+  },
+  "伤害：80；对寒冷：160；对冰冻：400\n射速：3.3秒\n花费：250\n冷却：7.5秒\n补充：攻击僵尸使范围内僵尸冰冻5s，再次命中解除冰冻并造成高额伤害（400）": {
+    "en": "Dmg: 80 (160 Chilled / 400 Frozen) | Rate: 3.3s | Cost: 250 | CD: 7.5s\nNote: Freezes AoE 5s; next hit shatters Freeze for 400 dmg",
+    "vi": "ST: 80 (Lạnh 160 / Đóng Băng 400) | Tốc: 3.3s | Giá: 250 | HC: 7.5s\nLưu ý: Đóng băng vùng 5s; bắn trúng lại phá băng gây 400 ST"
+  },
+  "伤害：90\n射速：1.49秒\n射程：前方四格\n花费：100\n冷却：7.5秒\n补充：群体伤害。蘑菇，白天阳光增加75": {
+    "en": "Dmg: 90 | Rate: 1.49s | Range: 4 tiles\nCost: 100 | CD: 7.5s\nNote: AoE. Mushroom (+75 Sun in Day)",
+    "vi": "ST: 90 | Tốc: 1.49s | Tầm: 4 ô\nGiá: 100 | HC: 7.5s\nLưu ý: Sát thương lan. Nấm, ban ngày +75 giá"
+  },
+  "伤害：90\n射速：3秒\n花费：175\n冷却：15秒\n补充：死亡后对3*3范围造成1100的爆炸伤害": {
+    "en": "Damage: 90 | Rate: 3s | Cost: 175 | CD: 15s\nNote: Explodes for 1100 dmg in 3x3 on death",
+    "vi": "Sát thương: 90 | Tốc: 3s | Giá: 175 | HC: 15s\nLưu ý: Chết nổ gây 1100 ST trong vùng 3x3"
+  },
+  "伤害：90+3*60\n射速：在1.33秒和3.33秒之间切换\n花费：225\n冷却：10秒\n补充：子弹命中时，对僵尸附加感电": {
+    "en": "Dmg: 90 + 3*60 | Rate: 1.33s / 3.33s toggle\nCost: 225 | CD: 10s\nNote: Applies Shock on hit",
+    "vi": "ST: 90 + 3*60 | Tốc: chuyển đổi 1.33s / 3.33s\nGiá: 225 | HC: 10s\nLưu ý: Đạn trúng gây Nhiễm Điện"
+  },
+  "伤害：中等范围群攻1800\n花费：150\n冷却：50秒": {
+    "en": "Damage: 1800 med AoE\nCost: 150\nCooldown: 50s",
+    "vi": "Sát thương: 1800 lan vừa\nGiá: 150\nHồi chiêu: 50s"
+  },
+  "伤害：中等范围群攻38\n射速：3.9秒\n血量：8000\n单次反伤伤害：20\n花费：175\n冷却：30秒\n补充：可以逼出矿工；无法锁定在自己身前两格的僵尸": {
+    "en": "Dmg: 38 med AoE | Rate: 3.9s | HP: 8000 | Thorn: 20\nCost: 175 | CD: 30s\nNote: Forces Diggers up; blind spot 2 tiles ahead",
+    "vi": "ST: 38 lan vừa | Tốc: 3.9s | Máu: 8000 | Phản: 20\nGiá: 175 | HC: 30s\nLưu ý: Ép Thợ Mỏ trồi lên; không nhắm được 2 ô ngay trước mặt"
+  },
+  "伤害：中等范围群攻390\n额外效果：寒冷，使僵尸减速\n花费：75\n冷却：8.5秒": {
+    "en": "Damage: 390 med AoE | Chill (slows)\nCost: 75 | Cooldown: 8.5s",
+    "vi": "Sát thương: 390 lan vừa | Lạnh Giá (làm chậm)\nGiá: 75 | Hồi chiêu: 8.5s"
+  },
+  "伤害：中等范围群攻90\n射速：4.3秒\n花费：200\n冷却：30秒\n补充：被僵尸无视。会炸掉范围内其他的全息植物": {
+    "en": "Dmg: 90 med AoE | Rate: 4.3s | Cost: 200 | CD: 30s\nNote: Ignored by zombies. Destroys other Holo plants in range",
+    "vi": "ST: 90 lan vừa | Tốc: 4.3s | Giá: 200 | HC: 30s\nLưu ý: Bị zombie phớt lờ. Làm nổ các cây Toàn Ảnh khác trong tầm"
+  },
+  "伤害：全屏20\n额外效果：冰冻，全屏僵尸静止10秒，结束后寒冷10秒\n花费：100\n冷却：65秒\n补充：蘑菇，白天阳光增加75，点击造成的冻结时间大约为3.5秒": {
+    "en": "Dmg: 20 global | Freeze 10s + Chill 10s\nCost: 100 | CD: 65s\nNote: Mushroom (+75 Sun in Day); tap freezes ~3.5s",
+    "vi": "ST: 20 toàn sân | Đóng Băng 10s rồi Lạnh Giá 10s\nGiá: 100 | HC: 65s\nLưu ý: Nấm, ban ngày +75 giá; bấm đóng băng ~3.5s"
+  },
+  "伤害：全屏20\n额外效果：冰冻，全屏僵尸静止10秒，结束后寒冷10秒\n花费：75\n冷却：50秒\n补充：蘑菇，白天阳光增加75": {
+    "en": "Dmg: 20 global | Freeze 10s + Chill 10s\nCost: 75 | CD: 50s\nNote: Mushroom (+75 Sun in Day)",
+    "vi": "ST: 20 toàn sân | Đóng Băng 10s rồi Lạnh Giá 10s\nGiá: 75 | HC: 50s\nLưu ý: Nấm, ban ngày +75 giá"
+  },
+  "伤害：前方约两格半群攻300\n攻速：2秒\n初始攻速：1秒\n血量：900\n花费：0\n冷却：3.5秒\n补充：在场每秒花费10阳光，阳光不足50自动退场": {
+    "en": "Dmg: 300 (~2.5 tiles AoE) | Rate: 2s (1st: 1s)\nHP: 900 | Cost: 0 | CD: 3.5s\nNote: Costs 10 Sun/s; retreats if Sun < 50",
+    "vi": "ST: 300 (~2.5 ô lan) | Tốc: 2s (đầu: 1s)\nMáu: 900 | Giá: 0 | HC: 3.5s\nLưu ý: Tốn 10 Mặt trời/s; dưới 50 Mặt trời tự rút lui"
+  },
+  "伤害：单体20*2/群伤80\n月夜升级伤害：单体20*2/群伤0\n射速：1.5秒;花费：175;冷却：15\n种植类型：水地\n补充：跟踪子弹\n额外效果：升级后子弹可挂毒，使僵尸减速并每秒造成15伤害，不可叠加": {
+    "en": "Dmg: 20*2 / AoE 80 (Moonlit: 20*2 / AoE 0)\nRate: 1.5s | Cost: 175 | CD: 15s | Aquatic | Homing\nMoonlit Poison: slows + 15 DPS (no stack)",
+    "vi": "ST: 20*2 / Lan 80 (Nguyệt Dạ: 20*2 / Lan 0)\nTốc: 1.5s | Giá: 175 | HC: 15s | Dưới nước | Truy đuổi\nĐộc: làm chậm + 15 ST/s (không cộng dồn)"
+  },
+  "伤害：大范围群攻1800\n射速：7秒\n花费：175\n冷却：50秒\n在场时，cd无法降低。种植时会附带三个寒冰追踪射手。发射六次子弹后，会进入25秒的休息时间。": {
+    "en": "Dmg: 1800 wide AoE | Rate: 7s | Cost: 175 | CD: 50s\nBlocks CD reduction; spawns 3 Ice Trackers. Rests 25s after 6 shots.",
+    "vi": "ST: 1800 lan rộng | Tốc: 7s | Giá: 175 | HC: 50s\nKhóa giảm hồi chiêu; kèm 3 Xạ Thủ Băng Truy Đuổi. Bắn 6 phát nghỉ 25s."
+  },
+  "伤害：大范围群攻1800\n花费：125\n冷却：50秒\n补充：炸完留坑。蘑菇，白天阳光增加75": {
+    "en": "Dmg: 1800 wide AoE | Cost: 125 | CD: 50s\nNote: Leaves Crater. Mushroom (+75 Sun in Day)",
+    "vi": "ST: 1800 lan rộng | Giá: 125 | HC: 50s\nLưu ý: Để lại hố bom. Nấm, ban ngày +75 giá"
+  },
+  "伤害：大范围群攻1800\n花费：125\n冷却：炸死0只僵尸时，冷却为0秒；1只僵尸，冷却3秒；2只，5秒；3只，7秒；>3，10秒；>6，20秒；>9，38秒；>15，50秒": {
+    "en": "Dmg: 1800 wide AoE | Cost: 125\nCD by kills: 0->0s, 1->3s, 2->5s, 3->7s, >3->10s, >6->20s, >9->38s, >15->50s",
+    "vi": "ST: 1800 lan rộng | Giá: 125\nHồi chiêu theo số diệt: 0->0s, 1->3s, 2->5s, 3->7s, >3->10s, >6->20s, >9->38s, >15->50s"
+  },
+  "伤害：大范围群攻1800\n花费：175\n冷却：50秒\n补充：炸完点燃范围内的豌豆，并留下一个火炬树桩。蘑菇，白天阳光增加75": {
+    "en": "Dmg: 1800 wide AoE | Cost: 175 | CD: 50s\nNote: Ignites peas & leaves Torchwood. Mushroom (+75 Sun in Day)",
+    "vi": "ST: 1800 lan rộng | Giá: 175 | HC: 50s\nLưu ý: Đốt đậu & để lại Gốc Cây Đuốc. Nấm, ban ngày +75 giá"
+  },
+  "伤害：小范围群攻1800\n花费：0\n冷却：25秒\n补充：滞空后等待8秒后下落": {
+    "en": "Damage: 1800 small AoE\nCost: 0 | CD: 25s\nNote: Hovers 8s before dropping",
+    "vi": "Sát thương: 1800 lan nhỏ\nGiá: 0 | HC: 25s\nLưu ý: Lơ lửng 8s rồi rơi xuống"
+  },
+  "伤害：小范围群攻1800\n花费：50\n冷却：50秒": {
+    "en": "Damage: 1800 small AoE\nCost: 50\nCooldown: 50s",
+    "vi": "Sát thương: 1800 lan nhỏ\nGiá: 50\nHồi chiêu: 50s"
+  },
+  "伤害：小范围群攻1800+20*34*15\n花费：200\n冷却：50秒": {
+    "en": "Damage: 1800 small AoE + 20*34*15\nCost: 200\nCooldown: 50s",
+    "vi": "Sát thương: 1800 lan nhỏ + 20*34*15\nGiá: 200\nHồi chiêu: 50s"
+  },
+  "伤害：小范围群攻1800+大范围群攻1800\n花费：150\n冷却：50秒\n补充：滞空后等待12秒后下落造成大范围爆炸": {
+    "en": "Dmg: 1800 small + 1800 wide AoE\nCost: 150 | CD: 50s\nNote: Hovers 12s before massive detonation",
+    "vi": "ST: 1800 lan nhỏ + 1800 lan rộng\nGiá: 150 | HC: 50s\nLưu ý: Lơ lửng 12s rồi rơi nổ cực lớn"
+  },
+  "伤害：小范围群攻200\n花费：25\n冷却：3秒": {
+    "en": "Damage: 200 small AoE\nCost: 25\nCooldown: 3s",
+    "vi": "Sát thương: 200 lan nhỏ\nGiá: 25\nHồi chiêu: 3s"
+  },
+  "伤害：小范围群攻80\n射速：3.5秒\n花费：150\n冷却：10秒\n种植类型：水地\n补充：跟踪子弹": {
+    "en": "Damage: 80 small AoE | Rate: 3.5s\nCost: 150 | CD: 10s | Aquatic\nNote: Homing shots",
+    "vi": "Sát thương: 80 lan nhỏ | Tốc: 3.5s\nGiá: 150 | HC: 10s | Dưới nước\nLưu ý: Đạn truy đuổi"
+  },
+  "伤害：正常20，击中寒冷的敌人60，击中冰冻的敌人200\n射速：1.7秒\n冰冻，命中的僵尸静止2秒，结束后寒冷3秒\n花费：200\n冷却：10秒": {
+    "en": "Dmg: 20 (60 Chilled / 200 Frozen) | Rate: 1.7s\nFreeze 2s then Chill 3s | Cost: 200 | CD: 10s",
+    "vi": "ST: 20 (Lạnh 60 / Đóng Băng 200) | Tốc: 1.7s\nĐóng băng 2s rồi Lạnh Giá 3s | Giá: 200 | HC: 10s"
+  },
+  "伤害：比较随机，但是挺高的哈哈\n花费：125\n冷却：50秒": {
+    "en": "Damage: Pretty random, yet surprisingly high haha\nCost: 125\nCooldown: 50s",
+    "vi": "Sát thương: Khá ngẫu nhiên nhưng rất cao haha\nGiá: 125\nHồi chiêu: 50s"
+  },
+  "伤害：秒杀\n攻速：2秒或5秒\n范围：2.5格或1格\n花费：150\n冷却：10秒": {
+    "en": "Damage: Instant Kill | Rate: 2s or 5s\nRange: 2.5 or 1 tile\nCost: 150 | Cooldown: 10s",
+    "vi": "Sát thương: Hạ gục tức thì | Tốc: 2s hoặc 5s\nTầm: 2.5 ô hoặc 1 ô\nGiá: 150 | Hồi chiêu: 10s"
+  },
+  "伤害：秒杀*6\n射速：15秒\n花费：100\n冷却：10秒": {
+    "en": "Damage: Instant Kill * 6\nFire Rate: 15s\nCost: 100 | Cooldown: 10s",
+    "vi": "Sát thương: Hạ gục * 6\nTốc bắn: 15s\nGiá: 100 | Hồi chiêu: 10s"
+  },
+  "伤害：秒杀*6\n射速：15秒\n花费：175\n冷却：15秒\n补充：可以秒杀自身、其余植物、子弹、僵尸": {
+    "en": "Dmg: Instant Kill * 6 | Rate: 15s | Cost: 175 | CD: 15s\nNote: Can insta-kill itself, plants, shots, and zombies",
+    "vi": "ST: Hạ gục * 6 | Tốc: 15s | Giá: 175 | HC: 15s\nLưu ý: Có thể hạ gục luôn cả bản thân, cây khác, đạn và zombie"
+  },
+  "伤害：随机\n射速：1.49秒\n花费：175\n冷却：10秒": {
+    "en": "Damage: Random\nFire Rate: 1.49s\nCost: 175 | Cooldown: 10s",
+    "vi": "Sát thương: Ngẫu nhiên\nTốc bắn: 1.49s\nGiá: 175 | Hồi chiêu: 10s"
+  },
+  "低调从来不是西瓜投手的风格，“太阳——赐予我——力量，我可是草地上最能打的人”，他说“我不是吹牛，瞅瞅那些统计数字，你就就明白了。”": {
+    "en": "Melon-pult never hides his pride. \"Sun—grant me—power, I pack the hardest punch on the lawn!\" he boasts. \"No brag—just check my stats!\"",
+    "vi": "Khiêm tốn chưa bao giờ là phong cách của Dưa Hấu Ném. \"Mặt trời hãy ban sức mạnh! Tôi đánh thấm nhất cái sân này đấy, cứ xem thống kê thì biết!\""
+  },
+  "作为一个卷心菜脑袋，他无法理解为什么二爷没有脑子也能做数独，所以他捡起来二爷的眼睛试图变得更聪明，不过他貌似不怎么适应这么高的度数\n——雾岐fog": {
+    "en": "As a cabbage-head, he couldn't fathom how Newspaper Zombie does Sudoku without brains—so he put on his glasses to get smarter. Shame about the crazy prescription.\n— Wuqi_fog",
+    "vi": "Là một cái đầu bắp cải, cậu chẳng hiểu sao ông già đọc báo không có não vẫn giải được Sudoku, bèn nhặt kính đeo thử... mà độ cận cao quá hoa hết cả mắt.\n— Wuqi_fog"
+  },
+  "作弊者": {
+    "en": "Cheater",
+    "vi": "Kẻ Gian Lận"
+  },
+  "你可以在任何地方看到龙舌兰练剑的身影：水池边、屋顶上、还有在植委会缴纳罚款时。\n——空白": {
+    "en": "You can spot Bonk-Agave practicing swordplay everywhere: poolside, rooftop, and paying fines at the Plant Council.\n— Kongbai",
+    "vi": "Bạn có thể thấy Cây Thùa Kiếm luyện kiếm ở khắp nơi: cạnh hồ bơi, trên mái nhà, và cả lúc đi nộp phạt ở Hội Đồng Thực Vật.\n— Kongbai"
+  },
+  "你可以在水池边听到爆炸猫尾草的叫声：“嗷！”，估计他又点了爆辣的菜吧，明明他吃不了一点辣。\n——空白": {
+    "en": "You'll hear Blast Cattail howling \"OUCH!\" by the pool—probably ordered extra-spicy food again despite zero spice tolerance.\n— Kongbai",
+    "vi": "Bên hồ bơi hay nghe tiếng Đuôi Mèo Nổ gào \"Á!!\"—chắc lại gọi món siêu cay dù chẳng ăn được tí ớt nào.\n— Kongbai"
+  },
+  "你知道他们常说什么……“三个臭皮匠，顶个诸葛亮。”这个跨代强手可谓是面面俱到。\n—拉狗厨师长": {
+    "en": "You know what they say: \"Three heads are better than one.\" This cross-era powerhouse has every angle covered.\n— Chef Lagou",
+    "vi": "Người ta hay bảo \"Ba cây chụm lại nên hòn núi cao.\" Tay súng đa thế hệ này đúng chuẩn công thủ toàn diện.\n— Chef Lagou"
+  },
+  "你知道那些被你滚出去的坚果保龄球都去了哪里吗？部分中的他们没有停下，不受控制地滚入地狱之中，出来变成如今恐怖的地狱坚果……话说他们的眼珠子去哪了，不安之树能来解释一下吗？\n—拉狗厨师长": {
+    "en": "Wonder where those bowling Wall-nuts rolled off to? Some never stopped, tumbling straight into Hell and emerging as Hellnuts... Wait, where'd their eyes go? Tree of Dread, explain!\n— Chef Lagou",
+    "vi": "Bạn có biết đống Óc Chó bowling lăn đi đâu không? Một số lăn thẳng xuống địa ngục rồi biến thành Óc Chó Địa Ngục... Khoan, mắt tụi nó đâu rồi, Cây Bất An giải thích coi?\n— Chef Lagou"
+  },
+  "俗话说，长的越粉，打架越狠。天使猫猫果并不这么认为，它坚称它只是个平平无奇的御宅族。\n——ねこはしずく": {
+    "en": "They say the pinker they look, the harder they hit. Angel Cat-Star begs to differ—insisting it's just an ordinary otaku.\n— Nekohashizuku",
+    "vi": "Tục ngữ có câu: càng hồng càng đấm đau. Sao Mèo Thiên Sứ không nghĩ vậy, cậu khăng khăng mình chỉ là một otaku bình thường.\n— Nekohashizuku"
+  },
+  "倍": {
+    "en": "x",
+    "vi": "x"
+  },
+  "倍 | 僵尸移速": {
+    "en": "x | Zom Spd ",
+    "vi": "x | Tốc Zom "
+  },
+  "僵尸速度快": {
+    "en": "Fast Zombies",
+    "vi": "Zombie Nhanh"
+  },
+  "僵尸速度正常": {
+    "en": "Normal Zom Speed",
+    "vi": "Tốc Zombie Bình Thường"
+  },
+  "僵尸速度稍快": {
+    "en": "Quick Zombies",
+    "vi": "Zombie Hơi Nhanh"
+  },
+  "元": {
+    "en": " Coins",
+    "vi": " Xu"
+  },
+  "全息机枪射手常说“回头是岸”，于是他调转枪口对准了正面来犯的僵尸。作为全息豌豆植物，他也深知背后来敌的危险性，所以他也不介意当一次“回头客”。\n——雨行者_阿翔": {
+    "en": "Holo Gatling Pea always preaches \"turn back before it's too late\"—by spinning around to blast front-row zombies, never forgetting the rear either.\n— Yuxingzhe_Axiang",
+    "vi": "Súng Máy Toàn Ảnh hay bảo \"quay đầu là bờ\" rồi xoay nòng bắn thẳng zombie phía trước, nhưng vẫn không quên canh chừng sau lưng.\n— Yuxingzhe_Axiang"
+  },
+  "全息樱桃炸弹是个典型的“窝里横”，通过炸翻其他的全息植物试图吓跑僵尸，毕竟但凡长点脑子的都会离这个杀害同类的家伙远一点。哦对了，僵尸没长脑子。\n——雨行者_阿翔": {
+    "en": "Holo Cherry Bomb bullies his own kind, blowing up fellow Holo plants to scare off anyone with a brain. Too bad zombies don't have brains.\n— Yuxingzhe_Axiang",
+    "vi": "Bom Anh Đào Toàn Ảnh chuyên bắt nạt đồng loại để hù kẻ nào có não phải tránh xa. Tiếc là zombie làm gì có não.\n— Yuxingzhe_Axiang"
+  },
+  "全部随机！！": {
+    "en": "ALL RANDOM!!",
+    "vi": "NGẪU NHIÊN TOÀN BỘ!!"
+  },
+  "关": {
+    "en": " ",
+    "vi": " "
+  },
+  "关于他的技能效果啊那是非常的牛逼啊，具体牛逼在什么地方呢我也不知道反正这里写他的技能效果，如果字数不够呢字就缩小一点吧应该也是": {
+    "en": "His skill effects are totally epic—not sure exactly how, this placeholder box just shows skill text and shrinks if it gets too long.",
+    "vi": "Hiệu ứng kỹ năng của cây này bá cháy lắm, cụ thể bá chỗ nào thì tôi cũng chẳng biết, chỗ này ghi tạm mô tả vậy thôi, dài quá thì chữ tự nhỏ lại."
+  },
+  "关闭": {
+    "en": "OFF",
+    "vi": "TẮT"
+  },
+  "其实坑也是一株植物，毕竟“一个萝卜一个坑”\n——空白": {
+    "en": "Turns out a Crater counts as a plant too—after all, every radish needs its hole.\n— Kongbai",
+    "vi": "Hóa ra Hố Bom cũng tính là một loại cây, dù sao \"một củ cải một cái hố\" mà.\n— Kongbai"
+  },
+  "再点击": {
+    "en": "Tap ",
+    "vi": "Bấm thêm "
+  },
+  "冒险IF-A 第": {
+    "en": "Adventure IF-A Lv.",
+    "vi": "Phiêu Lưu IF-A Màn "
+  },
+  "冰天雪地 种子雨": {
+    "en": "Frozen Tundra · Seed Rain",
+    "vi": "Băng Tuyết · Mưa Hạt Giống"
+  },
+  "冰天雪地 第": {
+    "en": "Frozen Tundra Lv.",
+    "vi": "Băng Tuyết Màn "
+  },
+  "初始阳光": {
+    "en": "Init Sun ",
+    "vi": "Mặt trời đầu "
+  },
+  "别看棱镜果看上去老实，如果你敲一敲他的脑袋，他就会暴起：“我要代表太阳消灭你！”然后向前射出一道高能射线。不过，他貌似只会向前射击，所以战斗时，你只需把他摆到合适的位置——然后疯狂地敲击他的脑壳！\n——雨行者_阿翔": {
+    "en": "Prism Fruit looks mild, but tap his head and he snaps: \"In the name of the Sun, I'll blast you!\" Place him right and tap his noggin like crazy!\n— Yuxingzhe_Axiang",
+    "vi": "Quả Lăng Kính trông hiền lành thế thôi chứ gõ đầu nó một cái là nó gào lên bắn tia năng lượng cực mạnh về phía trước. Cứ đặt đúng hàng rồi gõ điên cuồng!\n— Yuxingzhe_Axiang"
+  },
+  "别问它是从哪里掏出钱的，收下这些硬币，你就是共犯了！\n——ねこはしずく": {
+    "en": "Don't ask where it pulls those coins from—pocket them and you're an accomplice!\n— Nekohashizuku",
+    "vi": "Đừng hỏi nó moi tiền ở đâu ra, cầm mấy đồng xu này là bạn thành đồng phạm rồi đấy!\n— Nekohashizuku"
+  },
+  "勇者菇是胆小菇家族的骄傲，它克服了对僵尸的恐惧。当然这和它的腿上的关节炎绝对没有任何关系。\n——ねこはしずく": {
+    "en": "Hero-shroom is the pride of the Scaredy clan for conquering its fear—totally unrelated to the arthritis in its legs.\n— Nekohashizuku",
+    "vi": "Nấm Dũng Sĩ là niềm tự hào của họ Nấm Nhút Nhát vì vượt qua nỗi sợ zombie. Dĩ nhiên chẳng liên quan gì tới bệnh khớp ở chân nó đâu.\n— Nekohashizuku"
+  },
+  "单枪匹马": {
+    "en": "Solo Gunner",
+    "vi": "Đơn Thương Độc Mã"
+  },
+  "单枪匹马2": {
+    "en": "Solo Gunner 2",
+    "vi": "Đơn Thương Độc Mã 2"
+  },
+  "南瓜头最近都没收到，关于他表哥刃菲尔德的消息。很明显，刃菲尔德是个大明星，是一种……叫什么运动来着……的体育明星？佩格跳跳球大师？南瓜头反正搞不懂是什么运动，他只想做好他自己的工作。": {
+    "en": "Pumpkin hasn't heard from his cousin Renfield lately. Apparently he's a big star in some sport—what was it... Peggle? Pumpkin doesn't get it; he just focuses on his own job.",
+    "vi": "Vỏ Bí Ngô lâu rồi chưa nghe tin anh họ Renfield. Hình như anh ấy là ngôi sao môn thể thao gì ấy... Peggle hay gì đó? Bí Ngô chịu, chỉ biết làm tốt việc của mình."
+  },
+  "卡槽不遮挡：关": {
+    "en": "Unblocked Slots: OFF",
+    "vi": "Không Che Ô Thẻ: TẮT"
+  },
+  "卡槽数-2": {
+    "en": "Slots -2",
+    "vi": "Ô Thẻ -2"
+  },
+  "卡槽数-3": {
+    "en": "Slots -3",
+    "vi": "Ô Thẻ -3"
+  },
+  "卡槽数-4": {
+    "en": "Slots -4",
+    "vi": "Ô Thẻ -4"
+  },
+  "卡槽数正常": {
+    "en": "Normal Slots",
+    "vi": "Số Ô Thẻ Chuẩn"
+  },
+  "原始豌豆不懂其他植物的语言，也不理解僵尸入侵的目的，但她乐于对抗僵尸，只因体会到了40万年前狩猎的乐趣。\n——WonderSwitch": {
+    "en": "Primal Peashooter speaks no modern plant language and doesn't care why zombies attack—she just loves the thrill of a 400,000-year-old hunt.\n— WonderSwitch",
+    "vi": "Đậu Nguyên Thủy chẳng hiểu tiếng cây hiện đại, cũng chẳng màng lũ zombie định làm gì—cô chỉ mê cảm giác săn mồi từ 40 vạn năm trước.\n— WonderSwitch"
+  },
+  "双向大喷菇是大喷菇和忧郁菇的大哥，因为他通透、有远见，还能记住他们三个的生日，而且从来不会记错。\n——小林见过夕": {
+    "en": "Split Fume-shroom is the big bro to Fume and Gloom—sharp, far-sighted, and never forgets all three of their birthdays.\n— Xiaolin",
+    "vi": "Nấm Phun Hai Chiều là anh cả của Nấm Phun và Nấm U Sầu—sáng suốt, nhìn xa trông rộng và nhớ vanh vách sinh nhật cả ba anh em.\n— Xiaolin"
+  },
+  "双线射手的两个头配合十分默契，放心大胆地将自己的盲区交给对方。那中间来的僵尸怎么办？没事，另一个头会出手的——他们总是这样想。\n——雨行者_阿翔": {
+    "en": "Split-Lane's two heads trust each other blindly with their blind spots. What if a zombie walks down the middle? \"The other guy's got it!\"—both think.\n— Yuxingzhe_Axiang",
+    "vi": "Hai đầu của Đậu Hai Hàng phối hợp ăn ý, tin tưởng giao điểm mù cho nhau. Còn zombie đi giữa thì sao? \"Chắc đầu kia bắn!\"—cả hai đều nghĩ thế.\n— Yuxingzhe_Axiang"
+  },
+  "发射豌豆攻击僵尸，豌豆的伤害取决于你喂了几包猫粮~~\n当前豌豆伤害：": {
+    "en": "Shoots peas at zombies; pea damage scales with how much Cat Food you bought~~\nCurrent Pea Dmg: ",
+    "vi": "Bắn đậu vào zombie, sát thương tăng theo số gói Thức Ăn Mèo đã mua~~\nSát thương đậu: "
+  },
+  "只要吃下这一口，他就能完成人生的蜕变——为什么一定要吃啊？他就那么贪吃吗？\n——TAICHILEAF-闪耀繁星": {
+    "en": "One bite is all it takes to transform his whole life—wait, why's he gotta eat zombies?! Is he really that greedy?\n— TAICHILEAF-Starlight",
+    "vi": "Chỉ cần ngoạm một miếng là đổi đời ngay—cơ mà sao cứ phải ăn mới chịu? Bộ tham ăn tới mức đó luôn à?\n— TAICHILEAF-Starlight"
+  },
+  "可爱向日葵总是打扮得美美的，时不时对着大家做一个Wink。“这么可爱真是抱歉！诺，这是赔偿！”事实上，她还是个富婆。——雨行者_阿翔": {
+    "en": "Cute Sunflower dresses up and throws winks everywhere. \"Sorry for being so cute—here's compensation!\" Oh, and she's secretly loaded.\n— Yuxingzhe_Axiang",
+    "vi": "Hướng Dương Đáng Yêu lúc nào cũng chải chuốt lộng lẫy và nháy mắt: \"Xin lỗi vì quá dễ thương nha, đền bù nè!\" Thực ra cô còn là đại gia ngầm nữa.\n— Yuxingzhe_Axiang"
+  },
+  "叶子保护伞：“砰！你喜欢这样不，我还可以做给你瞧。砰！哇！我快速向上张开我的叶子，来保护我的邻居。耶！就是这样。没错，就是这样，相信我。": {
+    "en": "Umbrella Leaf: \"Bozz! Like that? I can do it again! Bozz! Whoa! I pop up fast to protect everybody around me. Yeah! Like that! Just like that. Believe me.\"",
+    "vi": "Lá Dù Bảo Vệ: \"Bụp! Thích không, tôi làm lại cho coi nè! Bụp! Đấy, tôi bung tán thật nhanh che chở hàng xóm. Chuẩn không cần chỉnh luôn, tin tôi đi!\""
+  },
+  "向日葵女王是向日葵界的明星，因为很多向日葵都错把她当成了太阳。后来她确实成为了植物界的太阳。\n——平生意": {
+    "en": "Sunflower Queen is a superstar—so many Sunflowers mistook her for the real Sun that she eventually became the Sun of the plant world.\n— Pingshengyi",
+    "vi": "Nữ Hoàng Hướng Dương là minh tinh giới hoa mặt trời; bao nhiêu cây nhận nhầm cô là Mặt Trời thật, rồi cô thành Mặt Trời của thế giới thực vật luôn.\n— Pingshengyi"
+  },
+  "向日葵情不自禁地和着节拍起舞。是什么节拍呢？嗨，是大地自己用来提神的爵士节拍，这种频率的节拍，只有向日葵才能听到。": {
+    "en": "Sunflower can't resist bouncing to the beat. What beat? That's the earth's own jazz beat, pulsing at a frequency that only Sunflowers can hear.",
+    "vi": "Hướng Dương cứ lắc lư theo nhịp điệu không ngừng. Nhịp gì thế? Là điệu nhạc jazz tự nhiên của đất mẹ mà chỉ loài Hướng Dương mới nghe thấy."
+  },
+  "咀嚼速度：35秒\n花费：150\n冷却：7.5秒": {
+    "en": "Chew Time: 35s\nCost: 150\nCooldown: 7.5s",
+    "vi": "Tốc độ nhai: 35s\nGiá: 150\nHồi chiêu: 7.5s"
+  },
+  "和其他僵尸一样，路障头僵尸盲目地向前。但某些事物却使他停下脚步，捡起一个交通路障，并固实在自己的脑袋上。是的，他很喜欢参加聚会。": {
+    "en": "Conehead Zombie mindlessly shambles forward like any other zombie, except something compelled him to pick up a traffic cone and slap it on his head. Yes, he loves to party.",
+    "vi": "Cũng vô tri như bao zombie khác, nhưng một thứ gì đó khiến hắn dừng lại nhặt chiếc nón giao thông đội lên đầu. Đúng vậy, hắn mê tiệc tùng lắm."
+  },
+  "哇。你购买了第二十份猫粮！\n你好像获得了一张神奇的卡牌~": {
+    "en": "Whoa! You bought your 20th Cat Food!\nLooks like you unlocked a mysterious card~",
+    "vi": "Ồ! Bạn đã mua tới gói Thức Ăn Mèo thứ 20!\nHình như bạn vừa nhận được một lá thẻ thần kỳ~"
+  },
+  "哇，天上下礼盒啦~~\n点击可以打开礼盒！\n快看看里面有什么吧~": {
+    "en": "Whoa, a Giftbox fell from the sky~~\nTap to open it!\nLet's see what's inside~",
+    "vi": "Ồ, Hộp Quà từ trên trời rơi xuống kìa~~\nChạm để mở hộp nào!\nMau xem bên trong có gì nhé~"
+  },
+  "商店为什么会卖这个？不清楚。\n要不然疯狂的购买吧？": {
+    "en": "Why does the shop even sell this? No clue.\nWhy not buy a ton of 'em anyway?",
+    "vi": "Chẳng hiểu sao cửa hàng lại bán thứ này.\nHay là cứ mua điên cuồng xem sao?"
+  },
+  "商店特供僵尸精灵球——\n局内开始时，天上掉落一个！\n需要购买使用次数~~\n当前购买次数：": {
+    "en": "Shop Special: Zombie Pokéball —\nDrops one from the sky at stage start!\nRequires buying charges~~\nCharges owned: ",
+    "vi": "Đặc sản Cửa Hàng: Cầu Tinh Linh Zombie —\nĐầu trận rơi 1 quả từ trên trời!\nCần mua lượt dùng~~\nSố lượt hiện có: "
+  },
+  "商店特供天降礼盒——\n局内第三轮开始时，天上掉落一个！\n需要购买使用次数~~\n当前购买次数：": {
+    "en": "Shop Special: Sky Giftbox —\nDrops one from the sky on Wave 3!\nRequires buying charges~~\nCharges owned: ",
+    "vi": "Đặc sản Cửa Hàng: Hộp Quà Trời Rơi —\nĐầu đợt 3 rơi 1 hộp từ trên trời!\nCần mua lượt dùng~~\nSố lượt hiện có: "
+  },
+  "商店特供樱桃炸弹——\n无冷却，0阳光！\n只不过需要购买使用次数~~\n当前购买次数：": {
+    "en": "Shop Special: Cherry Bomb —\n0 Cooldown, 0 Sun!\nJust needs buying charges~~\nCharges owned: ",
+    "vi": "Đặc sản Cửa Hàng: Bom Anh Đào —\nKhông hồi chiêu, 0 Mặt trời!\nChỉ cần mua lượt sử dụng~~\nSố lượt hiện có: "
+  },
+  "商店特供阳光精灵球——\n局内开始时，自动种植一个！\n需要购买使用次数~~\n当前购买次数：": {
+    "en": "Shop Special: Sun Pokéball —\nAuto-plants one at stage start!\nRequires buying charges~~\nCharges owned: ",
+    "vi": "Đặc sản Cửa Hàng: Cầu Tinh Linh Mặt Trời —\nĐầu trận tự động trồng 1 cây!\nCần mua lượt dùng~~\nSố lượt hiện có: "
+  },
+  "土豪橄榄球僵尸名副其实地有“钞”能力，面对他时一定要小心头顶。\n——ねこはしずく": {
+    "en": "Rich Football Zombie truly has \"cash\" superpowers—watch above your head when facing him!\n— Nekohashizuku",
+    "vi": "Zombie Bóng Bầu Dục Đại Gia đúng nghĩa sở hữu \"siêu năng lực tiền tệ\"—gặp hắn nhớ coi chừng trên đầu đấy!\n— Nekohashizuku"
+  },
+  "在大喷菇家族中，最数电能大喷菇最暴躁、雷点最多，如果你不怕死踏进了电能大喷菇的雷点，那么他不介意向你展示一下他的雷点到底有多少。\n——雨行者_阿翔": {
+    "en": "Volt Fume-shroom has the shortest temper and the most triggers in the Fume family—step on his nerves and he'll happily shock you senseless.\n— Yuxingzhe_Axiang",
+    "vi": "Trong nhà Nấm Phun, Nấm Phun Điện cộc tính nhất. Đừng dại chọc trúng ổ điện của anh ta kẻo bị giật tung người.\n— Yuxingzhe_Axiang"
+  },
+  "在球场上，橄榄球僵尸表现出110%的激情，他进攻防守样样在行。虽然他完全不知道橄榄球是什么。": {
+    "en": "Football Zombie gives 110% on the field. He's a team player, both an offensive and defensive force. He has no idea what a football is.",
+    "vi": "Trên sân cỏ, Zombie Bóng Bầu Dục cháy hết 110% đam mê, công thủ toàn diện—dù hắn mù tịt chẳng biết bóng bầu dục là cái gì."
+  },
+  "坚不可摧": {
+    "en": "Last Stand",
+    "vi": "Bất Khả Chiến Bại"
+  },
+  "坚果墙：“人们想知道，经常被僵尸啃的感觉怎样？他们不知道，我有限的感官，只能让我感到一种麻麻的感觉，像是，令人放松的背部按摩。”": {
+    "en": "Wall-nut: \"People wonder how I feel about getting constantly chewed on by zombies. What they don't realize is with my limited senses all I can feel is a kind of tingle, like a relaxing back rub.\"",
+    "vi": "Óc Chó: \"Mọi người hay hỏi cảm giác bị zombie gặm suốt ngày ra sao. Thực ra giác quan tôi hạn chế nên chỉ thấy tê tê như đang được mát-xa lưng thôi.\""
+  },
+  "大丽菊仪态端庄，优雅大气，你说她为什么会上战场？大抵是因为她自制的防狼喷雾产生了杀伤性。\n——雨行者_阿翔": {
+    "en": "Dahlia is poised and graceful—why's she on the battlefield? Probably because her homemade pepper spray turned out lethal.\n— Yuxingzhe_Axiang",
+    "vi": "Hoa Thược Dược đoan trang thanh lịch, sao lại ra chiến trường? Chắc tại bình xịt tự chế của cô lỡ tay pha hơi quá liều sát thương.\n— Yuxingzhe_Axiang"
+  },
+  "大嘴花几乎可以去“恐怖小店”，来表演它的绝技了，不过他的经济人榨取了他太多的钱，所以他没去成。尽管如此，大嘴花没有怨言，只说了句这只是交易的一部分。": {
+    "en": "Chomper almost got a gig doing his stunts for The Little Shop of Horrors, but his agent wanted too much off the top, so it fell through. Chomper's not bitter, though. He says it's just part of the business.",
+    "vi": "Hoa Nuốt Chửng suýt được lên sân khấu \"Cửa Hàng Kinh Dị\" biểu diễn tuyệt kỹ, nhưng quản lý đòi hoa hồng cao quá nên hủy kèo. Cậu chẳng than vãn, bảo đó chỉ là quy luật thương trường."
+  },
+  "大嘴花吞下去的僵尸都到哪里去了？现在你也许知道了。\n——ねこはしずく": {
+    "en": "Ever wonder where zombies swallowed by Chomper go? Now maybe you know.\n— Nekohashizuku",
+    "vi": "Lũ zombie bị Hoa Nuốt Chửng nuốt chửng rốt cuộc đi đâu? Giờ có lẽ bạn đã rõ rồi đấy.\n— Nekohashizuku"
+  },
+  "大家所提倡的新时代坚果——绿色、健康、特别能吃苦。草本高坚果距离这个标准只差一个“苦”。不过面对这个高坚果的时候，“苦”貌似对于僵尸来讲已经淋漓尽致了。\n——雨行者_阿翔": {
+    "en": "The modern nut ideal: green, healthy, and tough as nails. Herbal Tall-nut leaves all the bitterness to the zombies gnawing on him.\n— Yuxingzhe_Axiang",
+    "vi": "Hình mẫu Óc Chó thời đại mới: xanh, sạch, chịu đắng giỏi. Cơ mà với Óc Chó Cao Thảo Mộc thì phần đắng cay dành hết cho lũ zombie nhai nó.\n— Yuxingzhe_Axiang"
+  },
+  "大家都喜欢和全息牵牛花聊天，因为他的声音很有穿透力。不过僵尸不会说话，那全息牵牛花就只能让他们掏心掏肺了。\n——雨行者_阿翔": {
+    "en": "Everyone loves chatting with Holo Morning Glory—his voice really pierces through! Since zombies can't talk, he pierces straight through them instead.\n— Yuxingzhe_Axiang",
+    "vi": "Ai cũng thích trò chuyện với Bìm Bìm Toàn Ảnh vì giọng cậu có sức xuyên thấu cao. Tiếc là zombie không biết nói, nên cậu xuyên thẳng qua tụi nó luôn.\n— Yuxingzhe_Axiang"
+  },
+  "大家都很好奇他为什么把自己搞成这个鬼样子。“我不道啊！她说紫色更有韵味。”至少，僵尸们见了他都走不动道。\n——雨行者_阿翔": {
+    "en": "Everyone asks why he looks like such a mess. \"Dunno! She said purple has more charm.\" At least zombies freeze in their tracks at the sight of him.\n— Yuxingzhe_Axiang",
+    "vi": "Ai cũng tò mò sao nó tự biến mình thành bộ dạng này. \"Chịu! Cô ấy bảo màu tím quyến rũ hơn.\" Ít nhất zombie nhìn thấy là đơ người không đi nổi.\n— Yuxingzhe_Axiang"
+  },
+  "大家都说冬青投手不大好相处，但冬青投手才没时间管这些呢，这个星期他还有十四场相亲要参加\n——小林见过夕": {
+    "en": "Folks say Holly-pult is prickly to deal with, not that he cares—he's got fourteen blind dates booked this week.\n— Xiaolin",
+    "vi": "Mọi người bảo Nhựa Ruồi Ném khó tính lắm, mà cậu chẳng rảnh bận tâm—tuần này còn tận 14 buổi xem mắt đang chờ.\n— Xiaolin"
+  },
+  "大蒜有着良好的杀毒效果，那大蒜哪来的毒？既然能让杀毒的中了毒，那这毒相比于僵尸毒又如何？好吧，能想出这些问题的人简直有毒！\n——雨行者_阿翔": {
+    "en": "Garlic is famous for killing toxins, so how is Poison Garlic toxic?! Wait—whoever came up with this riddle must be toxic themselves!\n— Yuxingzhe_Axiang",
+    "vi": "Tỏi vốn giải độc cực tốt, thế Tỏi Độc lấy độc ở đâu ra? Người nghĩ ra mấy câu hỏi xoắn não này đúng là độc thật!\n— Yuxingzhe_Axiang"
+  },
+  "天降礼盒": {
+    "en": "Sky Giftbox",
+    "vi": "Hộp Quà Trời Rơi"
+  },
+  "太极、四两拨千斤、又或者是斗转星移？当其他植物还在用武林秘籍来猜测全息金鱼草的能力的时候，她已经获得了爆炸学博士学位。": {
+    "en": "Tai Chi or kung fu deflection? While other plants guessed using martial arts manuals, she went out and earned a Ph.D. in Explosives.",
+    "vi": "Thái Cực Quyền hay Đẩu Chuyển Tinh Di? Trong lúc các cây khác còn tra bí kíp võ lâm đoán chiêu thức của cô, cô đã lấy bằng Tiến sĩ Chất Nổ rồi."
+  },
+  "她很擅长给僵尸带来初恋般的感觉，没错，就是触电的感觉。说不定僵尸心碎而死了。\n——TAICHILEAF-闪耀繁星": {
+    "en": "She excels at giving zombies that first-love tingle—literally high-voltage shock. Maybe their hearts just stop on the spot.\n— TAICHILEAF-Starlight",
+    "vi": "Cô rất giỏi mang lại cho zombie cảm giác rung động như mối tình đầu—đúng nghĩa bị điện giật đến vỡ tim mà chết.\n— TAICHILEAF-Starlight"
+  },
+  "如今，变装成吸血鬼是草坪上化装舞会的最新潮流，得知吸血向日葵化妆成了西方的向日葵，他便选择了成为东方的吸血鬼……这是哪个东方？\n——耄3tr": {
+    "en": "Vampire cosplay is the hottest lawn-party craze. Seeing Vampire Sunflower go Western, he chose Eastern vampire style... wait, which East is this?\n— Mao3tr",
+    "vi": "Hóa trang ma cà rồng đang là mốt trên bãi cỏ. Thấy Hướng Dương Hút Máu theo phong cách phương Tây, cậu chọn làm ma cà rồng phương Đông... cơ mà Đông nào vậy?\n— Mao3tr"
+  },
+  "如何高效排出体内过多的豌豆曾让豌豆窝瓜格外烦恼,但很明显现在的他学会了利用重力势能。\n——WonderSwitch": {
+    "en": "Expelling excess peas used to trouble Pea-Squash—clearly he's mastered gravitational potential energy now.\n— WonderSwitch",
+    "vi": "Cách xả bớt đống đậu tích trong bụng từng làm Đậu Bí Đè đau đầu, nhưng rõ ràng giờ cậu đã biết tận dụng thế năng trọng trường.\n— WonderSwitch"
+  },
+  "如果有硬币砸在你的头顶，请不要惊讶，那是飞天金盏花路过了这里。\n——ねこはしずく": {
+    "en": "Don't be startled if a coin bonks you on the head—that's just Sky Marigold flying overhead.\n— Nekohashizuku",
+    "vi": "Nếu có đồng xu rơi trúng đầu thì đừng ngạc nhiên, Cúc Vạn Thọ Bay vừa lướt qua trên đó đấy.\n— Nekohashizuku"
+  },
+  "存档文件不存在！": {
+    "en": "Save file does not exist!",
+    "vi": "Không tìm thấy tệp lưu!"
+  },
+  "孟德尔挑战": {
+    "en": "Mendel Challenge",
+    "vi": "Thử Thách Mendel"
+  },
+  "它只是看上去是个萝卜伞，当它张开伞叶的时候，你就会看见藏在伞叶下无穷无尽的子弹。\n——ねこはしずく": {
+    "en": "It only looks like a humble radish umbrella—pop those leaves open and endless bullets pour out.\n— Nekohashizuku",
+    "vi": "Trông bề ngoài cứ tưởng chiếc dù củ cải hiền lành, chứ bung tán lá ra là thấy hàng vạn viên đạn giấu bên dưới.\n— Nekohashizuku"
+  },
+  "寒冰大喷菇总能减速成片的僵尸，这让寒冰小喷菇非常羡慕，当问起寒冰大喷菇的诀窍时，他只是耸耸肩：“寒潮不都是大范围降温吗？”": {
+    "en": "Ice Fume-shroom chills whole crowds, making Ice Puff-shroom jealous. Asked for his secret, he shrugs: \"Doesn't every cold wave drop temperatures everywhere?\"",
+    "vi": "Nấm Phun Băng luôn làm chậm cả bầy zombie khiến Nấm Nhỏ Băng ngưỡng mộ. Hỏi bí quyết thì anh chỉ nhún vai: \"Không khí lạnh tràn về chẳng phải làm mát diện rộng sao?\""
+  },
+  "寒冰小喷菇很崇拜寒冰射手，经常向他请教保持“冷酷”和“冰冷”的秘诀。但寒冰小喷菇不知道的是，寒冰射手根本没有让自己变得很“冷”。\n——小林见过夕": {
+    "en": "Ice Puff-shroom idolizes Snow Pea and begs for tips on acting \"cool\"—never realizing Snow Pea isn't trying to be cool at all.\n— Xiaolin",
+    "vi": "Nấm Nhỏ Băng thần tượng Đậu Băng lắm, suốt ngày hỏi bí quyết giữ vẻ \"lạnh lùng\"—chẳng hay Đậu Băng có gồng mình lạnh lùng gì đâu.\n— Xiaolin"
+  },
+  "寒冰投手以前其实是个射手，只不过最近他发现相比起直接射击，下冰雹貌似更能对付门后面的那些家伙\n——杰斯顿·钢丝球·威廉姆斯": {
+    "en": "Ice Pea-pult used to be a straight shooter, until discovering hailstorms handle guys hiding behind screen doors way better.\n— Jester Steelwool Williams",
+    "vi": "Đậu Băng Ném từng là xạ thủ bắn thẳng, nhưng gần đây thấy gọi mưa đá trị lũ cầm khiên cửa sắt hiệu quả hơn nhiều.\n— Jester Steelwool Williams"
+  },
+  "寒冰菇皱着眉头，倒不是因为它不高兴或不满意，只是因为，它儿时因受创伤而遗留下了面瘫。": {
+    "en": "Ice-shroom frowns, not because he's unhappy or displeased, you understand, but because he suffered a childhood injury that left his nerves paralyzed.",
+    "vi": "Nấm Băng cau mày không phải vì khó chịu hay bất mãn đâu, chỉ tại hồi nhỏ bị chấn thương nên mặt bị liệt cơ thôi."
+  },
+  "射速：26秒\n花费：125\n冷却：10秒\n每次攻击时，生产一只魅惑的普通/路障/铁桶僵尸": {
+    "en": "Rate: 26s | Cost: 125 | CD: 10s\nSpawns a hypnotized Basic, Conehead, or Buckethead each attack",
+    "vi": "Tốc: 26s | Giá: 125 | HC: 10s\nMỗi đòn triệu hồi 1 Zombie Thường/Nón/Xô đồng minh"
+  },
+  "射速：45秒\n花费：50\n冷却：30秒\n补充：飞天植物，可以种植在任何地方": {
+    "en": "Rate: 45s | Cost: 50 | CD: 30s\nNote: Flying plant, plantable anywhere",
+    "vi": "Tốc: 45s | Giá: 50 | HC: 30s\nLưu ý: Cây bay, trồng ở mọi nơi"
+  },
+  "射速：50秒\n花费：100\n冷却：50秒": {
+    "en": "Fire Rate: 50s\nCost: 100\nCooldown: 50s",
+    "vi": "Tốc đánh: 50s\nGiá: 100\nHồi chiêu: 50s"
+  },
+  "小喷菇：“我也是最近才知道僵尸的存在，和很多蘑菇一样，我只是把他们想象成童话和电影里的怪物。不过这次的经历已经让我大开眼界了。": {
+    "en": "Puff-shroom: \"I only recently learned about the existence of zombies. Like many fungi, I'd just imagined them as fairy-tale and movie monsters. This has really opened my eyes.\"",
+    "vi": "Nấm Phun Nhỏ: \"Gần đây tôi mới biết zombie có thật, trước giờ cứ tưởng chỉ là quái vật trong cổ tích hay phim ảnh. Chuyến này mở mang tầm mắt quá.\""
+  },
+  "小鬼僵尸虽然瘦小，却很结实。他们精通僵尸柔道，僵尸空手道和僵尸关节技。另外，他还会吹口琴。": {
+    "en": "The Imp may be small, but he's wiry. He's proficient in zombie judo, zombie karate and zombie bare-knuckle brawling. He also plays the harmonica.",
+    "vi": "Zombie Nhí tuy nhỏ con nhưng dai sức lắm. Hắn thông thạo judo zombie, karate zombie, khóa khớp zombie, lại còn biết thổi kèn harmonica."
+  },
+  "尽管冬日僵尸表示在前院从天而降更能给大家惊喜，但是大家一致认为是冬日僵尸日益增长的体重导致他早已钻不进烟囱并且让机械麋鹿罢工。\n—拉狗厨师长": {
+    "en": "Winter Zombie claims parachuting into the front yard is a better surprise—though everyone knows his waistline simply outgrew chimneys and broke the reindeer.\n— Chef Lagou",
+    "vi": "Zombie Mùa Đông bảo nhảy dù xuống sân trước cho bất ngờ, nhưng ai chẳng biết béo quá nên chui không lọt ống khói làm tuần lộc đình công.\n— Chef Lagou"
+  },
+  "层": {
+    "en": "F",
+    "vi": " Tầng"
+  },
+  "巨人僵尸曾透露自己是吃了一种神奇的蘑菇才变得如此强大，事实证明他并没有开玩笑。\n——ねこはしずく": {
+    "en": "Gargantuar once claimed he grew giant by eating a magic mushroom—turns out he wasn't joking.\n— Nekohashizuku",
+    "vi": "Zombie Khổng Lồ từng tiết lộ mình hóa to lớn nhờ ăn một cây nấm thần kỳ—hóa ra hắn chẳng đùa chút nào.\n— Nekohashizuku"
+  },
+  "开局阳光0": {
+    "en": "Start Sun 0",
+    "vi": "Mặt trời đầu 0"
+  },
+  "开局阳光100": {
+    "en": "Start Sun 100",
+    "vi": "Mặt trời đầu 100"
+  },
+  "开局阳光25": {
+    "en": "Start Sun 25",
+    "vi": "Mặt trời đầu 25"
+  },
+  "开局阳光75": {
+    "en": "Start Sun 75",
+    "vi": "Mặt trời đầu 75"
+  },
+  "强壮如巨人僵尸，也有一颗未泯的童心，看得出来，在分到礼盒的时候，他的嘴角就已经压不下去了\n——雨行者_阿翔": {
+    "en": "Even mighty Gargantuar has a childlike heart—you can tell he can't stop grinning whenever he gets a Giftbox.\n— Yuxingzhe_Axiang",
+    "vi": "To khỏe như Zombie Khổng Lồ cũng có tâm hồn trẻ thơ, nhìn cái miệng cười không ngậm lại được khi nhận Hộp Quà là biết.\n— Yuxingzhe_Axiang"
+  },
+  "当伽刚特尔走动的时候，大地在震颤。当他悲叹的时候，所有的僵尸都沉寂了。他是僵尸们梦想成为的偶像。不过呢，他到现在还没交到女朋友。": {
+    "en": "When Gargantuar walks, the earth trembles. When he moans, other zombies fall silent. He is the zombie other zombies dream they could be. Still can't find a girlfriend, though.",
+    "vi": "Mỗi bước Khổng Lồ đi làm rung chuyển mặt đất. Mỗi tiếng gầm khiến mọi zombie im bặt. Hắn là thần tượng của cả bầy—chỉ tội tới giờ vẫn ế."
+  },
+  "当前速度2X": {
+    "en": "Speed: 2X",
+    "vi": "Tốc độ: 2X"
+  },
+  "当机枪射手宣布他要参军的时候，他的父母很为他担心，他们异口同声地对他说：“亲爱的，但这太危险了。”机枪射手拒绝让步，“生活本就危险，”他这样回答着，此时他的眼睛里，正闪烁着钢铁般的信念。": {
+    "en": "Gatling Pea's parents were concerned when he announced his intention to join the military. \"But honey, it's so dangerous!\" they said in unison. Gatling Pea wouldn't budge. \"Life is dangerous,\" he replied, eyes glinting with steely conviction.",
+    "vi": "Khi Đậu Súng Máy tuyên bố nhập ngũ, bố mẹ lo sốt vó: \"Con ơi, nguy hiểm lắm!\" Cậu đáp gọn với ánh mắt kiên định: \"Cuộc sống vốn dĩ hiểm nguy mà!\""
+  },
+  "彩虹狂欢": {
+    "en": "Rainbow Party",
+    "vi": "Lễ Hội Cầu Vồng"
+  },
+  "彩虹门僵尸上回拜访了正在开派对的房主，这让他成功获得了一顶派对帽并把网门涂成彩色——只是颜料脱落的问题有点严重。\n——小鸡电台": {
+    "en": "Rainbow Shield Zombie crashed a homeowner's party, scoring a party hat and painting his screen door—too bad the paint chips badly.\n— Chicken Radio",
+    "vi": "Zombie Cửa Cầu Vồng lần trước ghé nhà đang mở tiệc, tiện tay chôm cái mũ tiệc và sơn cửa sắt bảy màu—chỉ tội sơn hơi dễ tróc.\n— Chicken Radio"
+  },
+  "很难说为什么僵尸能学会魔法，或许他们还保留着肌肉记忆？但是很明显他们还是不能给自己变出脑子。——TAICHILEAF-闪耀繁星": {
+    "en": "Hard to tell how zombies learned magic—muscle memory, maybe? Clearly they still can't conjure up brains for themselves.\n— TAICHILEAF-Starlight",
+    "vi": "Chẳng rõ sao zombie học được phép thuật, chắc do ký ức cơ bắp? Có điều rõ ràng chúng vẫn chẳng biến ra nổi bộ não cho mình.\n— TAICHILEAF-Starlight"
+  },
+  "心灵手巧": {
+    "en": "Nimble Hands",
+    "vi": "Khéo Tay Hay Làm"
+  },
+  "快快把你的金币存起来吧！\n每一次购买，都可以使你结算时额外获得10金币！\n获胜额外金币数量：": {
+    "en": "Save up your coins right now!\nEach purchase grants +10 bonus Coins on stage clear!\nWin Bonus Coins: ",
+    "vi": "Mau tích trữ Xu ngay đi!\nMỗi lần mua tặng thêm 10 Xu khi qua màn!\nXu thưởng thêm khi thắng: "
+  },
+  "快快把你的金币存起来吧！\n每一次购买，都可以使你获得的所有货币价值+1！\n当前购买次数：": {
+    "en": "Save up your coins right now!\nEach purchase gives +1 value to ALL coin drops!\nPurchases: ",
+    "vi": "Mau tích trữ Xu ngay đi!\nMỗi lần mua giúp mọi đồng tiền nhặt được +1 giá trị!\nSố lần đã mua: "
+  },
+  "快快把你的金币存起来吧！\n每一次购买，都可以使你获得的货币价值+1！\n当前购买次数：": {
+    "en": "Save up your coins right now!\nEach purchase gives +1 value to coins earned!\nPurchases: ",
+    "vi": "Mau tích trữ Xu ngay đi!\nMỗi lần mua giúp tiền nhận được +1 giá trị!\nSố lần đã mua: "
+  },
+  "恶魔铁桶僵尸总戴着那只锈迹斑斑的铁桶，一半是为了在尸潮里彰显自己的恐怖存在感，一半是因为其他恶魔铁桶僵尸把这桶扣在他头上的。\n—拉狗厨师长": {
+    "en": "Demon Buckethead wears that rusty bucket half for intimidation, half because other Demon Bucketheads jammed it onto his head.\n— Chef Lagou",
+    "vi": "Zombie Xô Ác Quỷ đội cái xô gỉ sét nửa để ra oai trong bầy, nửa vì mấy con Xô Ác Quỷ khác úp thẳng lên đầu hắn.\n— Chef Lagou"
+  },
+  "恶魔高坚果战无不胜，直到它迎来它命中注定的死亡——不知谁在它前面种了个坚果。\n——ねこはしずく": {
+    "en": "Demon Tall-nut was undefeated until meeting his fated doom—somebody planted a Wall-nut right in front of him.\n— Nekohashizuku",
+    "vi": "Óc Chó Cao Ác Quỷ bất khả chiến bại cho tới ngày gặp định mệnh đời mình—ai đó trồng ngay một quả Óc Chó trước mặt hắn.\n— Nekohashizuku"
+  },
+  "愤怒僵尸的怒火并不持久，因为他总会在敲打植物的同时锤到自己的脑袋。\n——WonderSwitch": {
+    "en": "Rage Zombie's temper fades fast—mostly because he keeps whacking his own head while pounding plants.\n— WonderSwitch",
+    "vi": "Cơn giận của Zombie Phẫn Nộ chẳng kéo dài lâu, tại hắn cứ mải đập cây rồi tự gõ trúng đầu mình.\n— WonderSwitch"
+  },
+  "戴夫用精灵球绑架的魅惑僵尸，硬是被戴夫说成是稀有精灵。—拉狗厨师长": {
+    "en": "Crazy Dave kidnapped a hypnotized zombie in a Pokéball and insists it's a rare Pokémon.\n— Chef Lagou",
+    "vi": "Dave dùng Cầu Tinh Linh bắt cóc một con zombie bị thôi miên rồi khăng khăng đó là tinh linh hiếm.\n— Chef Lagou"
+  },
+  "执旗桃金娘终于发现了自己鼓舞植物的潜力，于是，她拿起旗子，为其他植物呐喊助威。不信你瞧，她眼里有光！——雨行者_阿翔": {
+    "en": "Flag-Bearer Myrtle finally realized her gift for rallying allies, raising a flag to cheer the lawn on. Look—there's fire in her eyes!\n— Yuxingzhe_Axiang",
+    "vi": "Đào Kim Nương Cầm Cờ đã khám phá ra năng khiếu cổ vũ đồng đội, bèn phất cờ hò reo tiếp lửa cho cả vườn. Nhìn ánh mắt lấp lánh của cô kìa!\n— Yuxingzhe_Axiang"
+  },
+  "抓住矿工！": {
+    "en": "Catch the Diggers!",
+    "vi": "Bắt Lấy Thợ Mỏ!"
+  },
+  "投掷精灵球时不小心抓到的普通僵尸，“放生”他还可以获得阳光哦！\n—拉狗厨师长": {
+    "en": "A Basic Zombie accidentally caught in a Pokéball—\"releasing\" him even refunds you Sun!\n— Chef Lagou",
+    "vi": "Zombie Thường vô tình bắt nhầm khi ném Cầu Tinh Linh, \"thả sinh\" hắn còn nhận lại được Mặt trời đấy!\n— Chef Lagou"
+  },
+  "投资": {
+    "en": "Investment",
+    "vi": "Đầu Tư"
+  },
+  "抽卡冒险 第": {
+    "en": "Gacha Adventure Lv.",
+    "vi": "Phiêu Lưu Rút Thẻ Màn "
+  },
+  "据说他曾一口吞下了一整道彩虹——就像吸面条一样。这个故事让不少人对他产生了畏惧，是的，谁要是敢惹他，那就非要给点颜色看看！\n——雨行者_阿翔": {
+    "en": "Rumor says he once slurped down an entire rainbow like noodles. Mess with him and he'll show you all his colors!\n— Yuxingzhe_Axiang",
+    "vi": "Tương truyền cậu từng húp gọn cả một dải cầu vồng như húp mì. Đụng vào cậu là cậu cho thấy đủ bảy sắc cầu vồng ngay!\n— Yuxingzhe_Axiang"
+  },
+  "据说他曾经捡到了一本死亡笔记，高兴得嘴都笑歪了，美中不足的是，他不识字，只知道大致的几个字，尤其是对自己的名字印象最深刻。\n——雨行者_阿翔": {
+    "en": "Rumor says he found a Death Note and grinned ear to ear—too bad he can't read anything in it except his own name.\n— Yuxingzhe_Axiang",
+    "vi": "Nghe đồn nó từng nhặt được quyển Death Note và cười toe toét, mỗi tội mù chữ nên chỉ đọc hiểu loáng thoáng mỗi tên mình.\n— Yuxingzhe_Axiang"
+  },
+  "据说受到恶魔僵尸诅咒的僵尸死后会成为他的奴仆，僵尸们遇见他就会突然狂暴起来，一半是因为恶魔僵尸的威压，一半是因为跑得慢的要洗他那肮脏的披风。\n—拉狗厨师长": {
+    "en": "Cursed zombies serve Demon Zombie after death—so zombies sprint around him half from sheer dread, half so they aren't stuck washing his filthy cloak.\n— Chef Lagou",
+    "vi": "Nghe bảo zombie dính lời nguyền sẽ thành nô bộc của hắn, nên gặp là chạy thục mạng—nửa vì sợ uy áp, nửa vì chạy chậm sẽ phải đi giặt cái áo choàng bẩn thỉu của hắn.\n— Chef Lagou"
+  },
+  "据说是在远古时期的月夜，一颗流星砸在了原始豌豆射手头上，才诞生了黑石射手…“你可千万别说我是因为不小心掉入未干的水泥地才变成这样的啊！”黑石射手害怕地说。\n—拉狗厨师长": {
+    "en": "Legend says a Moonlit meteor struck a Primal Peashooter to birth Obsidian Shooter... \"Just don't tell anyone I fell into wet cement!\" he panics.\n— Chef Lagou",
+    "vi": "Tương truyền đêm trăng cổ đại có thiên thạch rơi trúng Đậu Nguyên Thủy tạo nên Hắc Thạch Xạ Thủ... \"Đừng bảo ai là tôi lỡ té vào vũng xi măng ướt nhé!\" cậu cuống quýt.\n— Chef Lagou"
+  },
+  "据说树坚果在面对尸潮，在必输的战场上执意留下来，成为了“钉子户”。大多数僵尸都对这个“钉子户”无感，直到有一天矿工僵尸挖到了他的根须。\n——雨行者_阿翔": {
+    "en": "Tree-nut stood his ground against impossible hordes like a stubborn holdout. Most zombies ignored him—until a Digger struck his massive roots.\n— Yuxingzhe_Axiang",
+    "vi": "Óc Chó Cổ Thụ bám trụ lại giữa biển zombie như một \"hộ dân cứng đầu\". Đa số zombie chẳng bận tâm—cho tới hôm Thợ Mỏ đào trúng bộ rễ của ông.\n— Yuxingzhe_Axiang"
+  },
+  "据野史记载，戴夫当初靠他夺得了厨艺争霸赛的冠军，他凭什么？评委给出的反馈是好吃到“爆”，吃过他的没有给出过一条差评！\n——雨行者_阿翔": {
+    "en": "Unofficial history says Dave won the cook-off thanks to him! The judges' review? \"Explosively good!\" Not a single bad review survived.\n— Yuxingzhe_Axiang",
+    "vi": "Dã sử chép Dave từng nhờ nó mà vô địch hội thi nấu ăn! Đánh giá của ban giám khảo: \"Ngon nổ tung!\"—ai nếm xong cũng không kịp chê một lời.\n— Yuxingzhe_Axiang"
+  },
+  "掉落小阳光": {
+    "en": "Drops Small Sun",
+    "vi": "Rơi Mặt Trời Nhỏ"
+  },
+  "文件不存在，无需删除：": {
+    "en": "File not found, nothing to delete: ",
+    "vi": "Tệp không tồn tại, không cần xóa: "
+  },
+  "文件已删除：": {
+    "en": "File deleted: ",
+    "vi": "Đã xóa tệp: "
+  },
+  "文件验证通过，内容未被篡改": {
+    "en": "Save verified, integrity intact.",
+    "vi": "Xác thực tệp thành công, dữ liệu nguyên vẹn."
+  },
+  "斯巴达克斯孢对历史上的斯巴达三百勇士有着近乎狂热的崇敬，为了向他们看齐，他拿起了矛和盾，像他们那样战斗。\n——ZnYBr5": {
+    "en": "Spartacus-shroom idolizes the legendary 300 Spartans—taking up spear and shield to fight just like them.\n— ZnYBr5",
+    "vi": "Nấm Chiến Binh Sparta sùng bái 300 chiến binh Sparta lừng danh, bèn cầm giáo dựng khiên chiến đấu y hệt họ.\n— ZnYBr5"
+  },
+  "无尽轮回 第": {
+    "en": "Endless Cycle Lv.",
+    "vi": "Vòng Lặp Vô Tận Màn "
+  },
+  "无炼狱限制": {
+    "en": "No Inferno Cap",
+    "vi": "Không Giới Hạn Luyện Ngục"
+  },
+  "无种植限制": {
+    "en": "No Plant Limit",
+    "vi": "Không Giới Hạn Trồng"
+  },
+  "无穷：": {
+    "en": "Endless: ",
+    "vi": "Vô Cực: "
+  },
+  "是镀了金的铁桶，还是金色的塑料桶，不管是什么，在被别人发现自己的桶不是真的金桶之后，金桶僵尸会试图毁灭所有发现这一事实的人。\n——TAICHILEAF-闪耀繁星": {
+    "en": "Gold-plated tin or yellow plastic? Whatever it is, once someone notices it's fake gold, Gold Bucket Zombie goes berserk.\n— TAICHILEAF-Starlight",
+    "vi": "Là xô sắt mạ vàng hay xô nhựa sơn vàng? Kệ đi, hễ ai phát hiện ra không phải vàng thật là hắn nổi điên đòi diệt khẩu.\n— TAICHILEAF-Starlight"
+  },
+  "暗影桃金娘是个手无缚鸡之力的弱女子，我们能指望她派上什么用场呢？好吧，至少她敢于反抗，用自己毫无威力的果实砸向僵尸，这倒显著地提起了其他植物的士气。\n——雨行者_阿翔": {
+    "en": "Shadow Myrtle looks frail and harmless—what can she even do? Well, bravely pelting zombies with tiny berries sure rallies everyone else's morale!\n— Yuxingzhe_Axiang",
+    "vi": "Đào Kim Nương Bóng Tối trông mảnh mai yếu ớt, trông mong gì ở cô? Ít nhất cô dám chống trả bằng mấy quả mọng tí hon, khích lệ tinh thần cả vườn cực mạnh!\n— Yuxingzhe_Axiang"
+  },
+  "最好别细想它为什么既能产生阳光又能让月夜植物生长。\n——ねこはしずく": {
+    "en": "Best not to overthink how it makes Sun AND helps Moonlit plants grow.\n— Nekohashizuku",
+    "vi": "Tốt nhất đừng thắc mắc sao nó vừa tạo Mặt trời lại vừa giúp cây Nguyệt Dạ lớn.\n— Nekohashizuku"
+  },
+  "月夜阳光保护伞享受着月光的照射。“月光在照耀我！愿你们也能共享这份月光。哦什么？月光其实是阳光？这份阳光给你了，不用谢我。”\n——空白": {
+    "en": "Moonlit Sun Umbrella basks in moonlight. \"Moonlight shines on me—wait, moonlight is actually Sun?! Here, take this Sun, no thanks needed.\"\n— Kongbai",
+    "vi": "Dù Mặt Trời Nguyệt Dạ tắm ánh trăng: \"Ánh trăng chiếu rọi tôi! Ủa gì, ánh trăng là ánh nắng phản chiếu à? Cho bạn Mặt trời này đấy, khỏi cảm ơn.\"\n— Kongbai"
+  },
+  "月夜黑猫为什么喜欢在黑夜出没还戴着帽子？对于这个问题，月夜黑猫生气地回答道：“没看到太阳把我晒得够黑了吗？”\n—拉狗厨师长": {
+    "en": "Why does Moonlit Cat prowl at night wearing a hat? He snaps back: \"Can't you see how dark the Sun tanned me already?!\"\n— Chef Lagou",
+    "vi": "Sao Mèo Đen Nguyệt Dạ thích đi đêm còn đội mũ? Cậu gắt: \"Không thấy nắng thiêu tôi đen thui thế này rồi à?!\"\n— Chef Lagou"
+  },
+  "有人说空心高坚果缺心眼，但了解他的人都知道他只是情绪稳定罢了。“宰相肚里能撑船，他肚里能过僵尸！”对了，撑杆留下。\n——雨行者_阿翔": {
+    "en": "People call Hollow Tall-nut airheaded, though friends know he's just zen—\"wide enough inside for zombies to walk through!\" Pole Vaults stay out, though.\n— Yuxingzhe_Axiang",
+    "vi": "Người ta bảo Óc Chó Cao Rỗng Ruột thiếu suy nghĩ, nhưng thực ra cậu chỉ điềm tĩnh thôi—\"bụng rộng cho zombie đi qua luôn!\" Trừ mấy tên nhảy sào nhé.\n— Yuxingzhe_Axiang"
+  },
+  "有的僵尸不仅渴望走得更远，更希望看得更广，于是他们换上美瞳，装备武器，迈上了另一层华丽的阶梯。这就是子弹撑杆僵尸，他就是这样。\n——WonderSwitch": {
+    "en": "Some zombies want to jump far AND see wide—slapping on colored lenses and grabbing a gun to reach dazzling new heights. That's Gunner Pole Vaulter.\n— WonderSwitch",
+    "vi": "Có zombie không chỉ muốn nhảy xa mà còn muốn nhìn rộng, bèn đeo kính áp tròng xách súng bước lên tầm cao mới. Đó chính là Zombie Nhảy Sào Bắn Súng.\n— WonderSwitch"
+  },
+  "机枪投手的枪管被人偷走了，于是他只能把自己的子弹扔出去\n——空白": {
+    "en": "Someone stole Gatling-pult's gun barrel, so now he just chucks his bullets by hand.\n— Kongbai",
+    "vi": "Nòng súng của Đậu Súng Máy Ném bị ai chôm mất rồi, đành phải dùng tay ném từng viên đạn đi vậy.\n— Kongbai"
+  },
+  "机枪石榴壳是个典型的话痨，以至于在和很多植物相处时，对方都感到很不耐烦——毕竟谁也不想被石榴籽吐一脸。\n——半夏": {
+    "en": "Gatling Pomegranate Shell is such a chatterbox that everyone loses patience—nobody likes getting sprayed with pomegranate seeds mid-conversation.\n— Banxia",
+    "vi": "Vỏ Lựu Súng Máy nói nhiều có tiếng, cây nào đứng cạnh cũng phát cáu—ai mà muốn bị phun hạt lựu đầy mặt lúc đang nói chuyện chứ.\n— Banxia"
+  },
+  "机枪石榴有很严重的掉牙病，但幸好他还有很严重的生牙病。\n——空白": {
+    "en": "Gatling Pomegranate sheds teeth like crazy—luckily he regrows new ones just as fast.\n— Kongbai",
+    "vi": "Lựu Súng Máy bị rụng răng cực nặng, may sao bệnh mọc răng lại của cậu cũng nặng không kém.\n— Kongbai"
+  },
+  "来自地狱的墓碑，“如果你怕与其他墓碑的主人不熟，就住在这，你和他们很快就熟了。”墓上的地狱笑话。\n—拉狗厨师长": {
+    "en": "A gravestone straight from Hell: \"Afraid you won't warm up to the neighbors? Move in here—you'll be well-done in no time.\"\n— Chef Lagou",
+    "vi": "Bia mộ từ địa ngục: \"Sợ chưa quen với hàng xóm hả? Vào đây ở đi—nóng hầm hập là quen ngay ấy mà.\"\n— Chef Lagou"
+  },
+  "某天，尖刺坚果在玩保龄球时没注意到草坪上的地刺王，于是他的身上就有了几根刺。不过也挺好，毕竟能扎得僵尸满口血。\n——空白": {
+    "en": "One day Spiky Wall-nut bowled straight over a Spikerock and picked up a few thorns. Turned out great for piercing zombies' mouths.\n— Kongbai",
+    "vi": "Hôm nọ đi chơi bowling không để ý cán trúng Gai Đá Vương nên Óc Chó Gai dính đầy gai. Cũng hay, đâm toác mồm lũ zombie.\n— Kongbai"
+  },
+  "植物上限20颗": {
+    "en": "Max Plants: 20",
+    "vi": "Giới hạn 20 cây"
+  },
+  "植物上限25颗": {
+    "en": "Max Plants: 25",
+    "vi": "Giới hạn 25 cây"
+  },
+  "植物上限30颗": {
+    "en": "Max Plants: 30",
+    "vi": "Giới hạn 30 cây"
+  },
+  "植物们觉得与反向机枪对视实在是太尴尬了，但是只有反向机枪自己才知道，他只是在试图治疗自己昨晚睡落枕的脖子\n——阿都ai42": {
+    "en": "Plants find eye contact with Reverse Gatling super awkward—little do they know he's just nursing a stiff neck from sleeping funny.\n— Adu_ai42",
+    "vi": "Các cây thấy nhìn chằm chằm vào Súng Máy Bắn Ngược ngại chết đi được—đâu biết đêm qua cậu ngủ sai tư thế bị vẹo cổ đang ráng nắn lại.\n— Adu_ai42"
+  },
+  "槲寄生是一位可爱的雪女巫，但是很明显僵尸不喜欢玩雪。\n——TAICHILEAF-闪耀繁星": {
+    "en": "Mistletoe is an adorable snow witch—though clearly zombies aren't fans of snowball fights.\n— TAICHILEAF-Starlight",
+    "vi": "Tầm Gửi là cô phù thủy tuyết đáng yêu, nhưng rõ ràng lũ zombie chẳng thích chơi ném tuyết chút nào.\n— TAICHILEAF-Starlight"
+  },
+  "橙梦露炮手十分遵守炮兵的安全守则，只要爆破点离自己太近，就会停止爆破，那僵尸过来了怎么办？不要小瞧炮兵的装甲，还有它身上的火药味。\n——雨行者_阿翔": {
+    "en": "Orange Monroe Cannon strictly obeys artillery safety—halting shells if targets get too close. What then? Never underestimate artillery armor!\n— Yuxingzhe_Axiang",
+    "vi": "Pháo Thủ Cam Monroe tuân thủ nghiêm quy tắc an toàn pháo binh, địch vào gần quá là ngừng nã đạn—nhưng chớ xem thường lớp giáp dày và mùi thuốc súng trên người nó!\n— Yuxingzhe_Axiang"
+  },
+  "次": {
+    "en": "x",
+    "vi": " lần"
+  },
+  "次清空存档\n并退出游戏！！！！": {
+    "en": " more times to WIPE SAVE\nand exit game!!!!",
+    "vi": " lần nữa để XÓA SAVE\nvà thoát game!!!!"
+  },
+  "正常掉阳光": {
+    "en": "Normal Sun Drops",
+    "vi": "Rơi Mặt Trời Thường"
+  },
+  "毁灭窝瓜是窝瓜一族中的长者，不过他一直很苦恼，因为他们家族的基因好像不是很好，“真是的，窝瓜一老被套路，呆瓜更是没用，最近还听到植物们说什么又有一个毁灭呆瓜了，真是丢我毁灭窝瓜的脸！”于是，毁灭呆瓜(划掉)毁灭窝瓜终于爆炸了": {
+    "en": "Doom Squash is the Squash clan elder, stressed about family genes—and hearing about 'Doom Derpy Squash' was the last straw before he blew his top!",
+    "vi": "Bí Đè Hủy Diệt là trưởng lão họ Bí, suốt ngày rầu rĩ vì gen nhà mình hơi ngố—nghe tin có thêm Bí Ngố Hủy Diệt làm ông tức tới mức nổ tung luôn!"
+  },
+  "每个人都喜欢并敬重火炬树桩。他们喜欢他的诚实和坚贞的友谊，以及增强豌豆伤害的能力。但他也有自己的秘密：他不识字！": {
+    "en": "Torchwood is liked and respected by everybody. They love him for his integrity, for his steadfast friendship, and for his ability to greatly maximize pea damage. But he has a secret: he cannot read.",
+    "vi": "Ai cũng quý mến Gốc Cây Đuốc vì sự chân thành, tình bạn thủy chung và khả năng nhân đôi sát thương đậu. Chỉ có một bí mật: anh ta không biết đọc chữ!"
+  },
+  "没有人清楚他究竟是什么植物，也没人清楚这家伙从何而来的。不过，有了他的加入，至少在对抗僵尸这一块，有手就行。\n——雨行者_阿翔": {
+    "en": "Nobody knows what plant it is or where it came from—but with it on the team, smashing zombies literally only takes a hand.\n— Yuxingzhe_Axiang",
+    "vi": "Chẳng ai rõ nó là cây gì hay từ đâu tới, nhưng có nó trong đội hình thì đánh zombie đúng nghĩa \"có tay là làm được\".\n— Yuxingzhe_Axiang"
+  },
+  "没有人能阻止霸气创创战车的前进，就连他自己也不能。他的下一步计划是找给他装上轮子的人算账。\n——WonderSwitch": {
+    "en": "Nothing can stop Turbo Rammer Nut-Tank—not even himself. Next on his to-do list: settle the score with whoever bolted wheels onto him.\n— WonderSwitch",
+    "vi": "Không gì cản nổi Chiến Xa Tông Cực Bá, kể cả chính bản thân cậu. Kế hoạch tiếp theo là đi tìm tính sổ với kẻ đã gắn bánh xe cho mình.\n— WonderSwitch"
+  },
+  "没有植物愿意和恶霸西瓜打雪仗，因为它不仅往雪球里裹石头，还往西瓜里裹刺。\n——ねこはしずく": {
+    "en": "Nobody wants a snowball fight with Bully Melon-pult—he packs rocks in snowballs and spikes inside melons!\n— Nekohashizuku",
+    "vi": "Chẳng cây nào dám chơi ném tuyết với Dưa Hấu Đầu Gấu, vì nó nhét cả đá vào nắm tuyết lẫn gai nhọn vào dưa hấu!\n— Nekohashizuku"
+  },
+  "没有这个植物": {
+    "en": "Plant not found",
+    "vi": "Không có cây này"
+  },
+  "潘多拉的盒子里充满了灾厄，但潘多拉之芽里充满了子弹。\n——半夏": {
+    "en": "Pandora's Box is packed with calamity, while Pandora's Sprout is packed with bullets.\n— Banxia",
+    "vi": "Hộp Pandora chứa đầy tai ương, còn Mầm Pandora thì chứa đầy đạn dược.\n— Banxia"
+  },
+  "火炬毁灭": {
+    "en": "Torch Doom",
+    "vi": "Đuốc Hủy Diệt"
+  },
+  "火焰豌豆是社区里知名的派对达人，时常大喊：“哟哟！谁想要更热烈的气氛！”但其实她本性内向，只是想要博得他人关注。\n——WonderSwitch": {
+    "en": "Fire Peashooter is the lawn's hype-girl screaming \"Who wants more heat?!\"—yet deep down she's an introvert just craving a little attention.\n— WonderSwitch",
+    "vi": "Đậu Lửa là dân quẩy nổi tiếng hay hô: \"Yo yo! Ai muốn khuấy động không khí nào!\"—nhưng thực ra cô hướng nội, chỉ muốn được chú ý chút thôi.\n— WonderSwitch"
+  },
+  "炫彩寒冰菇为何总带着他两个弟弟出场？每当有人这么问他，炫彩寒冰菇总会扯一大堆兄弟情义相关的理由。实际上，他只是患有严重的散光。": {
+    "en": "Why does Prismatic Ice-shroom always bring his two little brothers? He gives speeches about brotherhood—truth is, he's just got terrible astigmatism.",
+    "vi": "Sao Nấm Băng Huyền Ảo lúc nào cũng dắt theo hai đứa em? Hỏi thì anh hay kể chuyện tình huynh đệ thắm thiết—thực ra chỉ tại bị loạn thị nặng thôi."
+  },
+  "点": {
+    "en": "Pt",
+    "vi": "đ"
+  },
+  "点击": {
+    "en": "Tap",
+    "vi": "Chạm"
+  },
+  "炼狱无法选卡": {
+    "en": "Inferno can't be picked",
+    "vi": "Không thể chọn Thẻ Luyện Ngục"
+  },
+  "爆炸杨桃脾气非常“爆”，并不是因为他会爆，而是他在试图找把他的营养液换成硝化甘油的人报仇。\n——雨行者_阿翔": {
+    "en": "Explosive Starfruit has a volatile temper—not just from exploding, he's hunting down whoever swapped his plant food for nitroglycerin.\n— Yuxingzhe_Axiang",
+    "vi": "Khế Nổ tính khí cực \"nổ\", không phải vì biết phát nổ, mà vì đang tìm trả thù kẻ tráo phân bón của cậu thành nitroglycerin.\n— Yuxingzhe_Axiang"
+  },
+  "猫粮": {
+    "en": "Cat Food",
+    "vi": "Thức Ăn Mèo"
+  },
+  "玫瑰剑客是和睦小镇最知名的雇佣兵，但他本人不这么认为。“雇佣兵？那是嫉妒者的说法。”玫瑰剑客端着酒杯嗤之以鼻。“我在乎的是战斗的荣耀，金钱就是荣耀的象征，而谁又不热爱闪闪发光的荣耀呢？”\n——WonderSwitch": {
+    "en": "Rose Swordsman is Neighborville's top mercenary—though he scoffs at the word. \"Combat honor is what matters; gold is simply proof of shiny, glorious honor!\"\n— WonderSwitch",
+    "vi": "Kiếm Sĩ Hoa Hồng là lính đánh thuê khét tiếng nhất thị trấn, nhưng anh phủi tay: \"Đánh thuê gì chứ? Tiền bạc chỉ là thước đo vinh quang chói lòa thôi!\"\n— WonderSwitch"
+  },
+  "珊瑚蝾螈不善于言谈，但却不想被别人忽略，因此不停地冒泡，然而每次他一冒泡，大家都沉默了。\n——雨行者_阿翔": {
+    "en": "Coral Salamander is shy yet hates being ignored, so he keeps blowing bubbles—though whenever he chimes in, the whole chat goes silent.\n— Yuxingzhe_Axiang",
+    "vi": "Kỳ Nhông San Hô ít nói nhưng sợ bị bơ nên cứ sủi bọt liên tục—tiếc là hễ cậu vừa \"ngo ngoe\" thì cả nhóm lại im thin thít.\n— Yuxingzhe_Axiang"
+  },
+  "生产阳光：25*2\n花费：首次50，之后125\n冷却：10\n射速：7\n伤害：30*4\n补充：可点燃经过的子弹；每2.9s让灼烧周围3*3僵尸，给予40伤害": {
+    "en": "Sun: 25*2 | Cost: 50 (1st), then 125 | CD: 10s\nRate: 7s | Dmg: 30*4\nNote: Ignites peas; scorches 3x3 zombies for 40 dmg every 2.9s",
+    "vi": "Tạo MT: 25*2 | Giá: 50 (đầu), sau 125 | HC: 10s\nTốc: 7s | ST: 30*4\nLưu ý: Đốt đạn; mỗi 2.9s thiêu đốt 3x3 zombie gây 40 ST"
+  },
+  "生产阳光：25*5\n花费：0\n冷却：40\n补充：被僵尸无视": {
+    "en": "Sun: 25*5 | Cost: 0 | CD: 40s\nNote: Ignored by zombies",
+    "vi": "Tạo MT: 25*5 | Giá: 0 | HC: 40s\nLưu ý: Bị zombie phớt lờ"
+  },
+  "生产阳光：见简介\n花费：50\n冷却：50\n补充：被僵尸无视": {
+    "en": "Sun: See description | Cost: 50 | CD: 50s\nNote: Ignored by zombies",
+    "vi": "Tạo MT: Xem mô tả | Giá: 50 | HC: 50s\nLưu ý: Bị zombie phớt lờ"
+  },
+  "生命几近消逝，但是属于豌豆的意志让他抬起头来——\n“收下吧，这是我最后的豌豆了。”\n——TAICHILEAF-闪耀繁星": {
+    "en": "His life fading away, a Peashooter's willpower lifts his head—\n\"Take this... my final pea.\"\n— TAICHILEAF-Starlight",
+    "vi": "Sinh mệnh gần tắt, ý chí của loài Đậu vẫn giúp cậu ngẩng đầu lên—\n\"Nhận lấy đi, đây là hạt đậu cuối cùng của tôi.\"\n— TAICHILEAF-Starlight"
+  },
+  "百变派对": {
+    "en": "Shapeshift Party",
+    "vi": "Đại Tiệc Biến Hình"
+  },
+  "百变胆小菇在大学时曾是戏剧社的成员。“变装成其他植物的样子能让我在舞台上更加自信。”百变胆小菇分享着他的经验。“打僵尸的时候也不例外。”\n——WonderSwitch": {
+    "en": "Morph Scaredy-shroom was in college drama club. \"Disguising as other plants gives me stage confidence—works great against zombies too!\"\n— WonderSwitch",
+    "vi": "Nấm Nhút Nhát Biến Hình từng ở CLB kịch thời đại học. \"Hóa trang thành cây khác giúp tôi tự tin hẳn trên sân khấu—đánh zombie cũng thế!\"\n— WonderSwitch"
+  },
+  "看来熬夜会让月光射手的感冒变得更加严重。\n——小林见过夕": {
+    "en": "Turns out pulling all-nighters makes Moonlit Shooter's cold even worse.\n— Xiaolin",
+    "vi": "Xem ra thức khuya làm bệnh cảm của Xạ Thủ Ánh Trăng ngày càng nặng thêm.\n— Xiaolin"
+  },
+  "看起来没有劣质卡了，你白花了300金币......": {
+    "en": "Looks like no Junk Cards remain—you wasted 300 Coins...",
+    "vi": "Hình như hết Thẻ Kém rồi, bạn mất oan 300 Xu..."
+  },
+  "看起来没有史诗卡了，你白花了20000金币......": {
+    "en": "Looks like no Epic Cards remain—you wasted 20,000 Coins...",
+    "vi": "Hình như hết Thẻ Sử Thi rồi, bạn mất oan 20.000 Xu..."
+  },
+  "看起来没有普通卡了，你白花了1000金币......": {
+    "en": "Looks like no Common Cards remain—you wasted 1,000 Coins...",
+    "vi": "Hình như hết Thẻ Thường rồi, bạn mất oan 1.000 Xu..."
+  },
+  "看起来没有稀有卡了，你白花了2000金币......": {
+    "en": "Looks like no Rare Cards remain—you wasted 2,000 Coins...",
+    "vi": "Hình như hết Thẻ Hiếm rồi, bạn mất oan 2.000 Xu..."
+  },
+  "知识的涌入让读报僵尸的大脑产生了惊人的变化，现在的他喜爱挑战高难数独，阅读长篇报道，和亲自挑选品质更优的脑子。\n——WonderSwitch": {
+    "en": "A flood of knowledge transformed Newspaper Zombie's mind—now he craves expert Sudoku, long-form journalism, and hand-picked premium brains.\n— WonderSwitch",
+    "vi": "Lượng tri thức khổng lồ khiến não Zombie Đọc Báo tiến hóa—giờ hắn mê giải Sudoku siêu khó, đọc báo dài kỳ và tự tay chọn não thượng hạng.\n— WonderSwitch"
+  },
+  "矮坚果并不被人在意，为此，它想以温和的方式提升自己的存在感：“嘿！看我，看我！”然而，当又一位僵尸从矮坚果身上踩过时，矮坚果放弃了这种想法，并决定下次见面时狠狠绊对方一脚。\n——伞": {
+    "en": "Ignored by all, Short Wall-nut politely waved \"Hey, look at me!\"—until one too many zombies stepped over him, and he vowed to trip them flat next time.\n— San",
+    "vi": "Chẳng ai thèm để ý, Óc Chó Lùn định kêu nhẹ gây chú ý—nhưng bị zombie giẫm lên đầu hoài nên cậu quyết định lần tới sẽ ngáng chân cho chúng ngã sấp mặt.\n— San"
+  },
+  "矿工僵尸每周花费三天时间来申请他的挖掘许可证。": {
+    "en": "Digger Zombie spends three days a week getting his excavation permits in order.",
+    "vi": "Zombie Thợ Mỏ mất tận ba ngày mỗi tuần chỉ để xin giấy phép đào hầm."
+  },
+  "破损南瓜壳曾经也是一个健康的南瓜壳。虽然抵抗僵尸和保护其他植物让他受了伤，但这也让他在万圣节比普通的南瓜壳更受欢迎！\n——平生意": {
+    "en": "Cracked Pumpkin used to be a healthy Pumpkin. Battle scars from shielding allies hurt, sure—but they make him way cooler on Halloween!\n— Pingshengyi",
+    "vi": "Vỏ Bí Ngô Sứt Mẻ từng rất lành lặn. Tuy bị thương khi che chắn cho đồng đội, nhưng lại giúp cậu đắt show hơn hẳn vào đêm Halloween!\n— Pingshengyi"
+  },
+  "破烂叶子保护伞的保护总是无一差评，和隔壁卖降落伞的奸商同居榜首。\n——ねこはしずく": {
+    "en": "Tattered Umbrella Leaf boasts zero bad reviews—tied #1 with the shady parachute vendor next door.\n— Nekohashizuku",
+    "vi": "Lá Dù Tả Tơi chưa từng nhận một đánh giá xấu nào, đồng hạng nhất với gã bán dù nhảy gian thương kế bên.\n— Nekohashizuku"
+  },
+  "礼盒正常不会出现在牌库中": {
+    "en": "Giftboxes don't appear in normal decks",
+    "vi": "Hộp Quà không xuất hiện trong bộ thẻ thường"
+  },
+  "神奇的猫粮，可以增加猫豆子的子弹伤害！！！\n当前购买次数：": {
+    "en": "Magical Cat Food that boosts MiaoDouzi Shooter's pea damage!!!\nPurchases: ",
+    "vi": "Thức Ăn Mèo thần kỳ giúp tăng sát thương đạn Mèo Đậu!!!\nSố lần đã mua: "
+  },
+  "种子雨VS\n随机礼盒": {
+    "en": "Seed Rain vs\nMystery Boxes",
+    "vi": "Mưa Hạt Giống vs\nHộp Quà Bí Ẩn"
+  },
+  "种子雨随机礼盒": {
+    "en": "Seed Rain & Mystery Boxes",
+    "vi": "Mưa Hạt Giống & Hộp Quà"
+  },
+  "空白": {
+    "en": "Blank",
+    "vi": "Trống"
+  },
+  "第": {
+    "en": "Lv.",
+    "vi": "Màn "
+  },
+  "简介写的很清楚，看简介": {
+    "en": "It's all in the bio—go read it!",
+    "vi": "Mô tả ghi rõ lắm rồi, đọc đi!"
+  },
+  "红眼伽刚特尔在僵尸大本营就是霸者的存在，甚至连他们自己人，都会躲着他们绕道而行": {
+    "en": "Giga-Gargantuars rule the zombie camp—even fellow zombies cross the street to stay out of their way.",
+    "vi": "Khổng Lồ Mắt Đỏ là bá chủ trong trại zombie, đến đồng bọn còn phải dạt sang một bên tránh đường."
+  },
+  "花费：-10\n冷却：0秒\n补充：你知道我要说什么": {
+    "en": "Cost: -10 | CD: 0s\nNote: You already know what I'm gonna say",
+    "vi": "Giá: -10 | HC: 0s\nLưu ý: Bạn biết thừa tôi định nói gì rồi đấy"
+  },
+  "花费：-25\n冷却：5秒\n补充：可以放置在任何地方": {
+    "en": "Cost: -25 | CD: 5s\nNote: Can be placed anywhere",
+    "vi": "Giá: -25 | HC: 5s\nLưu ý: Có thể đặt ở bất kỳ đâu"
+  },
+  "花费：0\n冷却：25秒\n额外效果：冰冻，使小范围内的僵尸静止10秒": {
+    "en": "Cost: 0 | CD: 25s\nEffect: Freeze (immobilizes nearby zombies for 10s)",
+    "vi": "Giá: 0 | HC: 25s\nHiệu ứng: Đóng Băng, giữ chân zombie vùng nhỏ trong 10s"
+  },
+  "花费：0\n冷却：30秒\n吃掉的僵尸进入阳光状态，被攻击时产生15阳光；一个阳光豆可以给予10层阳光": {
+    "en": "Cost: 0 | CD: 30s\nInfected zombies drop 15 Sun per hit (10 stacks per Sun Bean)",
+    "vi": "Giá: 0 | HC: 30s\nZombie ăn phải rơi 15 Mặt trời mỗi lần trúng đòn (tối đa 10 tầng)"
+  },
+  "花费：100\n冷却：10秒": {
+    "en": "Cost: 100\nCooldown: 10s",
+    "vi": "Giá: 100\nHồi chiêu: 10s"
+  },
+  "花费：100\n冷却：15\n补充：有概率变身为其他稀有度的植物，稀有度越高，概率越低": {
+    "en": "Cost: 100 | CD: 15s\nNote: Chance to morph into other rarities (rarer = lower odds)",
+    "vi": "Giá: 100 | HC: 15s\nLưu ý: Có tỷ lệ biến thành cây phẩm chất khác (càng hiếm càng khó ra)"
+  },
+  "花费：100\n冷却：30秒": {
+    "en": "Cost: 100\nCooldown: 30s",
+    "vi": "Giá: 100\nHồi chiêu: 30s"
+  },
+  "花费：125\n冷却：7.5秒": {
+    "en": "Cost: 125\nCooldown: 7.5s",
+    "vi": "Giá: 125\nHồi chiêu: 7.5s"
+  },
+  "花费：150\n冷却：30秒": {
+    "en": "Cost: 150\nCooldown: 30s",
+    "vi": "Giá: 150\nHồi chiêu: 30s"
+  },
+  "花费：150\n冷却：7.5秒\n补充：让自身和前后两格的植物免疫爆炸。自身受到爆炸伤害后，对周围3*3范围造成50爆炸伤害，自身扣除10生命": {
+    "en": "Cost: 150 | CD: 7.5s\nNote: Grants blast immunity to self & 2 tiles ahead/back; deals 50 3x3 blast on hit (-10 HP)",
+    "vi": "Giá: 150 | HC: 7.5s\nLưu ý: Giúp bản thân & 2 ô trước/sau miễn nổ; dính nổ gây 50 ST 3x3 (mất 10 máu)"
+  },
+  "花费：175\n冷却：50秒\n补充：飞天植物，可以种植在任何地方；每秒为自身格子的每个植物恢复137.5血量；自身被僵尸无视": {
+    "en": "Cost: 175 | CD: 50s\nNote: Flying plant, plantable anywhere; heals tile allies 137.5 HP/s; ignored by zombies",
+    "vi": "Giá: 175 | HC: 50s\nLưu ý: Cây bay, trồng mọi nơi; hồi 137.5 máu/s cho mỗi cây cùng ô; zombie phớt lờ"
+  },
+  "花费：225\n冷却：7.5秒\n攻速：16秒": {
+    "en": "Cost: 225 | Cooldown: 7.5s\nAttack Speed: 16s",
+    "vi": "Giá: 225 | Hồi chiêu: 7.5s\nTốc đánh: 16s"
+  },
+  "花费：25\n冷却：50": {
+    "en": "Cost: 25\nCooldown: 50s",
+    "vi": "Giá: 25\nHồi chiêu: 50s"
+  },
+  "花费：25\n冷却：6秒\n补充：能种在非草地上；能种植植物": {
+    "en": "Cost: 25 | CD: 6s\nNote: Plantable on bare ground; holds plants",
+    "vi": "Giá: 25 | HC: 6s\nLưu ý: Trồng trên nền cứng; đỡ được cây khác"
+  },
+  "花费：250\n冷却：7.5秒": {
+    "en": "Cost: 250\nCooldown: 7.5s",
+    "vi": "Giá: 250\nHồi chiêu: 7.5s"
+  },
+  "花费：50\n冷却：10\n补充：能种在非草地上；能种植水生植物": {
+    "en": "Cost: 50 | CD: 10s\nNote: Plantable on bare ground; holds aquatic plants",
+    "vi": "Giá: 50 | HC: 10s\nLưu ý: Trồng trên nền cứng; trồng được cây dưới nước"
+  },
+  "花费：75\n冷却：35秒": {
+    "en": "Cost: 75\nCooldown: 35s",
+    "vi": "Giá: 75\nHồi chiêu: 35s"
+  },
+  "花费：75\n冷却：40": {
+    "en": "Cost: 75\nCooldown: 40s",
+    "vi": "Giá: 75\nHồi chiêu: 40s"
+  },
+  "花费：75\n冷却：40\n补充：魅惑有40%概率成功，若失败：将此僵尸变为巨人僵尸": {
+    "en": "Cost: 75 | CD: 40s\nNote: 40% hypnotize chance; on fail, turns zombie into Gargantuar!",
+    "vi": "Giá: 75 | HC: 40s\nLưu ý: 40% mê hoặc thành công; thất bại biến zombie thành Khổng Lồ!"
+  },
+  "花费：75\n冷却：7.5秒\n补充：消除掉该行自身附近的僵尸子弹": {
+    "en": "Cost: 75 | CD: 7.5s\nNote: Destroys nearby enemy shots in its lane",
+    "vi": "Giá: 75 | HC: 7.5s\nLưu ý: Xóa bỏ đạn của zombie gần mình trong hàng"
+  },
+  "苹果迫击炮每天花十二个小时学习《炮兵射击学》、《炮兵群营战术》和《线膛炮分队射击指挥》。\n——小林见过夕": {
+    "en": "Apple Mortar studies Artillery Ballistics, Battalion Tactics, and Rifled Battery Command for 12 hours a day.\n— Xiaolin",
+    "vi": "Súng Cối Táo dành 12 tiếng mỗi ngày nghiền ngẫm Xạ Kích Pháo Binh, Chiến Thuật Pháo Đội và Chỉ Huy Khẩu Đội.\n— Xiaolin"
+  },
+  "草坪无尽 第": {
+    "en": "Lawn Endless Lv.",
+    "vi": "Sân Cỏ Vô Tận Màn "
+  },
+  "草坪无尽： \n": {
+    "en": "Lawn Endless:\n",
+    "vi": "Sân Cỏ Vô Tận:\n"
+  },
+  "血量显示：关": {
+    "en": "Show HP: OFF",
+    "vi": "Hiện Máu: TẮT"
+  },
+  "血量显示：开": {
+    "en": "Show HP: ON",
+    "vi": "Hiện Máu: BẬT"
+  },
+  "血量：1000\n花费：25\n冷却：15秒\n补充：被除巨人、蹦极外的僵尸无视。不会被撑杆跳过": {
+    "en": "HP: 1000 | Cost: 25 | CD: 15s\nNote: Ignored by most zombies (except Gargantuar/Bungee); blocks Pole Vaulters",
+    "vi": "Máu: 1000 | Giá: 25 | HC: 15s\nLưu ý: Zombie thường phớt lờ (trừ Khổng Lồ/Đu Dây); chặn được nhảy sào"
+  },
+  "血量：1000\n花费：50\n冷却：7.5": {
+    "en": "HP: 1000\nCost: 50\nCooldown: 7.5s",
+    "vi": "Máu: 1000\nGiá: 50\nHồi chiêu: 7.5s"
+  },
+  "血量：10000\n花费：75\n冷却：21秒\n补充：不会被撑杆跳过.当被攻击时进入无敌状态，每秒恢复150血量；没被攻击时自身每秒会扣除450血量；每8秒会生成一个恶魔僵尸": {
+    "en": "HP: 10000 | Cost: 75 | CD: 21s\nNote: Anti-vault. Invincible & +150 HP/s under attack; -450 HP/s idle; spawns Demon Zombie every 8s",
+    "vi": "Máu: 10000 | Giá: 75 | HC: 21s\nLưu ý: Chống nhảy. Bất tử & hồi 150 máu/s khi bị đánh; mất 450 máu/s khi rảnh; mỗi 8s tạo Zombie Ác Quỷ"
+  },
+  "血量：15\n伤害：20\n射速：0.8秒\n花费：25\n冷却：7.5秒\n补充：每次攻击血量-1": {
+    "en": "HP: 15 | Dmg: 20 | Rate: 0.8s | Cost: 25 | CD: 7.5s\nNote: Loses 1 HP per attack",
+    "vi": "Máu: 15 | ST: 20 | Tốc: 0.8s | Giá: 25 | HC: 7.5s\nLưu ý: Mỗi đòn đánh tự mất 1 máu"
+  },
+  "血量：20000\n花费：250\n冷却：30秒\n补充：不会被撑杆跳过": {
+    "en": "HP: 20000 | Cost: 250 | CD: 30s\nNote: Cannot be vaulted over",
+    "vi": "Máu: 20000 | Giá: 250 | HC: 30s\nLưu ý: Không thể bị nhảy qua"
+  },
+  "血量：20000;单次反伤伤害：300;\n花费：75;冷却：30\n补充：蹦极偷/铲掉也可以触发全屏秒杀。血量>20%时，每3s扣除980血量:血量小于20001/13334/6667时生产1/2/3个阳光；血量<20%时，每秒回复150血量": {
+    "en": "HP: 20000 | Thorn: 300 | Cost: 75 | CD: 30s\nNote: Shovel/Bungee also triggers full-screen wipe! >20% HP: -980/3s & drops 1-3 Sun by HP tier; <20%: +150 HP/s",
+    "vi": "Máu: 20000 | Phản: 300 | Giá: 75 | HC: 30s\nLưu ý: Xẻng/Đu Dây cũng kích hoạt xóa sân! >20% máu: mất 980/3s & rơi 1-3 Mặt trời; <20%: hồi 150 máu/s"
+  },
+  "血量：2900\n伤害：前方约一格半群攻350\n伤害：攻速：2.3秒\n花费：25\n冷却：20秒\n补充：蘑菇，白天阳光增加75": {
+    "en": "HP: 2900 | Dmg: 350 (~1.5 tiles AoE) | Rate: 2.3s\nCost: 25 | CD: 20s\nNote: Mushroom (+75 Sun in Day)",
+    "vi": "Máu: 2900 | ST: 350 (~1.5 ô lan) | Tốc: 2.3s\nGiá: 25 | HC: 20s\nLưu ý: Nấm, ban ngày +75 giá"
+  },
+  "血量：2900\n单次反伤伤害：15\n花费：75\n冷却：30秒": {
+    "en": "HP: 2900 | Thorn Dmg: 15\nCost: 75 | Cooldown: 30s",
+    "vi": "Máu: 2900 | Phản sát thương: 15\nGiá: 75 | Hồi chiêu: 30s"
+  },
+  "血量：300\n花费：75\n冷却：7.5\n伤害：10*（2~4）\n射速：0.65秒": {
+    "en": "HP: 300 | Cost: 75 | CD: 7.5s\nDamage: 10*(2~4) | Rate: 0.65s",
+    "vi": "Máu: 300 | Giá: 75 | HC: 7.5s\nSát thương: 10*(2~4) | Tốc: 0.65s"
+  },
+  "血量：3000\n花费：25\n冷却：9秒\n补充：每只僵尸有1/3的概率无视": {
+    "en": "HP: 3000 | Cost: 25 | CD: 9s\nNote: Each zombie has a 1/3 chance to ignore it",
+    "vi": "Máu: 3000 | Giá: 25 | HC: 9s\nLưu ý: Mỗi zombie có 1/3 tỷ lệ đi xuyên qua"
+  },
+  "血量：4000\n花费：125\n冷却：30": {
+    "en": "HP: 4000\nCost: 125\nCooldown: 30s",
+    "vi": "Máu: 4000\nGiá: 125\nHồi chiêu: 30s"
+  },
+  "血量：4000\n花费：25\n冷却：7.5秒": {
+    "en": "HP: 4000\nCost: 25\nCooldown: 7.5s",
+    "vi": "Máu: 4000\nGiá: 25\nHồi chiêu: 7.5s"
+  },
+  "血量：4000\n花费：50\n冷却：30秒": {
+    "en": "HP: 4000\nCost: 50\nCooldown: 30s",
+    "vi": "Máu: 4000\nGiá: 50\nHồi chiêu: 30s"
+  },
+  "血量：4000\n花费：75\n冷却：30秒\n补充：可以逼出矿工": {
+    "en": "HP: 4000 | Cost: 75 | CD: 30s\nNote: Forces Digger Zombies to surface",
+    "vi": "Máu: 4000 | Giá: 75 | HC: 30s\nLưu ý: Ép Zombie Thợ Mỏ phải trồi lên"
+  },
+  "血量：5000，刚种植1000\n花费：150\n冷却：30\n补充：每秒吸取自身内部的非花盆、飞天植物的85%生命值，并为自身恢复吸取生命值的70%的生命值": {
+    "en": "HP: 5000 (Init: 1000) | Cost: 150 | CD: 30s\nNote: Drains 85% HP/s from inner plant (non-Pot/Flying) to heal 70% of drained amount",
+    "vi": "Máu: 5000 (Đầu: 1000) | Giá: 150 | HC: 30s\nLưu ý: Mỗi giây hút 85% máu cây bên trong (trừ Chậu/Cây bay) để hồi 70% lượng đó cho mình"
+  },
+  "血量：8000\n花费：125\n冷却：30秒\n补充：不会被撑杆跳过": {
+    "en": "HP: 8000 | Cost: 125 | CD: 30s\nNote: Cannot be vaulted over",
+    "vi": "Máu: 8000 | Giá: 125 | HC: 30s\nLưu ý: Không thể bị nhảy qua"
+  },
+  "血量：8000\n花费：150\n冷却：15秒\n补充：啃咬的僵尸寒冷。血量剩余一半以上时，不会被撑杆跳跃": {
+    "en": "HP: 8000 | Cost: 150 | CD: 15s\nNote: Chills biting zombies; anti-vault while HP > 50%",
+    "vi": "Máu: 8000 | Giá: 150 | HC: 15s\nLưu ý: Làm Lạnh Giá zombie cắn; trên 50% máu không thể bị nhảy qua"
+  },
+  "血量：8000\n花费：150\n冷却：30秒\n补充：没有被啃咬时，每秒恢复420血量。不会被撑杆跳过": {
+    "en": "HP: 8000 | Cost: 150 | CD: 30s\nNote: Heals 420 HP/s when not eaten; cannot be vaulted over",
+    "vi": "Máu: 8000 | Giá: 150 | HC: 30s\nLưu ý: Không bị cắn sẽ hồi 420 máu/s. Không thể bị nhảy qua"
+  },
+  "血量：900\n花费：175\n冷却：7.5秒": {
+    "en": "HP: 900\nCost: 175\nCooldown: 7.5s",
+    "vi": "Máu: 900\nGiá: 175\nHồi chiêu: 7.5s"
+  },
+  "血量：本体150\n权重：1": {
+    "en": "HP: Body 150\nWeight: 1",
+    "vi": "Máu: Thân 150\nTrọng số: 1"
+  },
+  "血量：本体1800\n权重：5": {
+    "en": "HP: Body 1800\nWeight: 5",
+    "vi": "Máu: Thân 1800\nTrọng số: 5"
+  },
+  "血量：本体2500+二类370\n权重：8": {
+    "en": "HP: Body 2500 + Tier-2 Armor 370\nWeight: 8",
+    "vi": "Máu: Thân 2500 + Giáp loại 2 370\nTrọng số: 8"
+  },
+  "血量：本体270\n权重：1": {
+    "en": "HP: Body 270\nWeight: 1",
+    "vi": "Máu: Thân 270\nTrọng số: 1"
+  },
+  "血量：本体270+一类1000\n权重：4": {
+    "en": "HP: Body 270 + Tier-1 Armor 1000\nWeight: 4",
+    "vi": "Máu: Thân 270 + Giáp loại 1 1000\nTrọng số: 4"
+  },
+  "血量：本体270+一类1100\n权重：4": {
+    "en": "HP: Body 270 + Tier-1 Armor 1100\nWeight: 4",
+    "vi": "Máu: Thân 270 + Giáp loại 1 1100\nTrọng số: 4"
+  },
+  "血量：本体270+一类1100\n权重：5": {
+    "en": "HP: Body 270 + Tier-1 Armor 1100\nWeight: 5",
+    "vi": "Máu: Thân 270 + Giáp loại 1 1100\nTrọng số: 5"
+  },
+  "血量：本体270+一类1300\n权重：5": {
+    "en": "HP: Body 270 + Tier-1 Armor 1300\nWeight: 5",
+    "vi": "Máu: Thân 270 + Giáp loại 1 1300\nTrọng số: 5"
+  },
+  "血量：本体270+一类3100\n权重：9": {
+    "en": "HP: Body 270 + Tier-1 Armor 3100\nWeight: 9",
+    "vi": "Máu: Thân 270 + Giáp loại 1 3100\nTrọng số: 9"
+  },
+  "血量：本体270+一类370\n权重：2": {
+    "en": "HP: Body 270 + Tier-1 Armor 370\nWeight: 2",
+    "vi": "Máu: Thân 270 + Giáp loại 1 370\nTrọng số: 2"
+  },
+  "血量：本体270+一类370\n权重：4": {
+    "en": "HP: Body 270 + Tier-1 Armor 370\nWeight: 4",
+    "vi": "Máu: Thân 270 + Giáp loại 1 370\nTrọng số: 4"
+  },
+  "血量：本体270+一类370+二类1100\n权重：7": {
+    "en": "HP: Body 270 + T1 370 + T2 1100\nWeight: 7",
+    "vi": "Máu: Thân 270 + Giáp 1: 370 + Giáp 2: 1100\nTrọng số: 7"
+  },
+  "血量：本体270+一类500\n权重：3": {
+    "en": "HP: Body 270 + Tier-1 Armor 500\nWeight: 3",
+    "vi": "Máu: Thân 270 + Giáp loại 1 500\nTrọng số: 3"
+  },
+  "血量：本体270+一类570\n权重：5": {
+    "en": "HP: Body 270 + Tier-1 Armor 570\nWeight: 5",
+    "vi": "Máu: Thân 270 + Giáp loại 1 570\nTrọng số: 5"
+  },
+  "血量：本体270+二类1100\n权重：4": {
+    "en": "HP: Body 270 + Tier-2 Armor 1100\nWeight: 4",
+    "vi": "Máu: Thân 270 + Giáp loại 2 1100\nTrọng số: 4"
+  },
+  "血量：本体2700\n权重：5": {
+    "en": "HP: Body 2700\nWeight: 5",
+    "vi": "Máu: Thân 2700\nTrọng số: 5"
+  },
+  "血量：本体2900+一类570\n权重：8": {
+    "en": "HP: Body 2900 + Tier-1 Armor 570\nWeight: 8",
+    "vi": "Máu: Thân 2900 + Giáp loại 1 570\nTrọng số: 8"
+  },
+  "血量：本体3000\n权重：6": {
+    "en": "HP: Body 3000\nWeight: 6",
+    "vi": "Máu: Thân 3000\nTrọng số: 6"
+  },
+  "血量：本体3600\n权重：9": {
+    "en": "HP: Body 3600\nWeight: 9",
+    "vi": "Máu: Thân 3600\nTrọng số: 9"
+  },
+  "血量：本体370+二类170\n权重：3": {
+    "en": "HP: Body 370 + Tier-2 Armor 170\nWeight: 3",
+    "vi": "Máu: Thân 370 + Giáp loại 2 170\nTrọng số: 3"
+  },
+  "血量：本体390\n权重：2": {
+    "en": "HP: Body 390\nWeight: 2",
+    "vi": "Máu: Thân 390\nTrọng số: 2"
+  },
+  "血量：本体500\n权重：3": {
+    "en": "HP: Body 500\nWeight: 3",
+    "vi": "Máu: Thân 500\nTrọng số: 3"
+  },
+  "血量：本体600\n权重：3": {
+    "en": "HP: Body 600\nWeight: 3",
+    "vi": "Máu: Thân 600\nTrọng số: 3"
+  },
+  "血量：本体7000\n权重：8": {
+    "en": "HP: Body 7000\nWeight: 8",
+    "vi": "Máu: Thân 7000\nTrọng số: 8"
+  },
+  "读报僵尸，他正痴迷于完成他的数独难题。难怪他这么反常。": {
+    "en": "Newspaper Zombie was THIS close to finishing his Sudoku puzzle. No wonder he's freaking out.",
+    "vi": "Zombie Đọc Báo đang giải dở câu đố Sudoku thì bị quấy rầy. Thảo nào hắn nổi điên ghê thế."
+  },
+  "货币投资": {
+    "en": "Coin Investment",
+    "vi": "Đầu Tư Tiền Tệ"
+  },
+  "购买后永久增加25初始阳光。\n当前购买次数：": {
+    "en": "Permanently grants +25 starting Sun.\nPurchases: ",
+    "vi": "Mua xong tăng vĩnh viễn +25 Mặt trời khởi đầu.\nSố lần đã mua: "
+  },
+  "购买后，抽取一张随机劣质卡。\n若没有劣质卡可抽，则什么也不会发生": {
+    "en": "Draws 1 random Junk Card.\nDoes nothing if no Junk Cards remain.",
+    "vi": "Rút ngẫu nhiên 1 Thẻ Kém.\nKhông còn Thẻ Kém sẽ không có gì xảy ra."
+  },
+  "购买后，抽取一张随机史诗卡。\n若没有史诗卡可抽，则什么也不会发生": {
+    "en": "Draws 1 random Epic Card.\nDoes nothing if no Epic Cards remain.",
+    "vi": "Rút ngẫu nhiên 1 Thẻ Sử Thi.\nKhông còn Thẻ Sử Thi sẽ không có gì xảy ra."
+  },
+  "购买后，抽取一张随机普通卡。\n若没有普通卡可抽，则什么也不会发生": {
+    "en": "Draws 1 random Common Card.\nDoes nothing if no Common Cards remain.",
+    "vi": "Rút ngẫu nhiên 1 Thẻ Thường.\nKhông còn Thẻ Thường sẽ không có gì xảy ra."
+  },
+  "购买后，抽取一张随机稀有卡。\n若没有稀有卡可抽，则什么也不会发生": {
+    "en": "Draws 1 random Rare Card.\nDoes nothing if no Rare Cards remain.",
+    "vi": "Rút ngẫu nhiên 1 Thẻ Hiếm.\nKhông còn Thẻ Hiếm sẽ không có gì xảy ra."
+  },
+  "购买后，获取破烂叶子保护伞。": {
+    "en": "Unlocks Tattered Umbrella Leaf.",
+    "vi": "Nhận được Lá Dù Tả Tơi."
+  },
+  "购买成功！": {
+    "en": "Purchase successful!",
+    "vi": "Mua thành công!"
+  },
+  "购买成功！！！！": {
+    "en": "Purchased!!!!",
+    "vi": "Mua thành công!!!!"
+  },
+  "赛博竹子自称是资深的动漫宅，他甚至为了自己喜欢的名字“流星一条”创造出了新的招式——不过他好像不明白这个名字原本对应的什么招式。\n——空白": {
+    "en": "Cyber Bamboo claims to be a hardcore anime otaku, naming his rain-of-shots technique 'One Meteor' without realizing what the original move was.\n— Kongbai",
+    "vi": "Trúc Công Nghệ tự nhận là otaku chính hiệu, tự đặt tên chiêu mưa tên theo bộ anime khoái nhất—dù cậu chẳng biết bản gốc chiêu đó là gì.\n— Kongbai"
+  },
+  "起源樱桃其实很喜欢人多的地方，但是人太多就会耗尽他的“社交能量”了。\n——空白": {
+    "en": "Origin Cherry actually loves crowds, though too many zombies quickly drains his \"social battery.\"\n— Kongbai",
+    "vi": "Bom Anh Đào Khởi Nguyên khá thích chỗ đông người, cơ mà đông quá thì tụt hết \"pin hướng ngoại\" ngay.\n— Kongbai"
+  },
+  "超级机枪僵尸无疑是植物僵尸中最强大的存在。“欲戴皇冠必先承其重。”这句话对植物僵尸同样适用，面对大量子弹的后坐力，不少僵尸在学会发射大量子弹之前就学会了后撤步。\n—拉狗厨师长": {
+    "en": "Super Gatling Zombie tops all zombotany foes. \"Heavy is the head that wears the crown\"—many learned moonwalking from recoil before firing a single burst.\n— Chef Lagou",
+    "vi": "Zombie Súng Máy Siêu Cấp là kẻ mạnh nhất phe zombie lai. Lực giật của cả tràng đạn khiến khối con chưa kịp học bắn đã học ngay tuyệt kỹ đi lùi.\n— Chef Lagou"
+  },
+  "蹦极僵尸最爱冒险。毕竟，如果你不再活着，那再体验次死亡又有何妨呢？": {
+    "en": "Bungee Zombie loves to take risks. After all, what's the point of being dead if you don't live a little?",
+    "vi": "Zombie Đu Dây mê mạo hiểm cực độ. Dù sao cũng chết rồi, thử cảm giác cận tử thêm lần nữa thì có sao đâu?"
+  },
+  "轮 | 僵尸血量": {
+    "en": " Rd | Zom HP ",
+    "vi": " Vòng | Máu Zom "
+  },
+  "过度充盈的月光让月夜大喷菇渴望宣泄自己的火力，如果此时再增加月光会发生什么呢？没有僵尸希望知道这个答案。\n——ねこはしずく": {
+    "en": "Overflowing moonlight makes Moonlit Fume-shroom itch to unleash her firepower—what if she gets even more? No zombie wants to find out.\n— Nekohashizuku",
+    "vi": "Ánh trăng tràn trề khiến Nấm Phun Nguyệt Dạ chỉ muốn xả hết hỏa lực. Lỡ nhận thêm ánh trăng nữa thì sao? Chẳng zombie nào muốn biết đâu.\n— Nekohashizuku"
+  },
+  "这是一个疯狂的夜晚，禁忌的科学技术，让双子向日葵来到了这个世界。电闪雷鸣，狂风怒吼，都在表示着这个世界对他的拒绝。但是一切都无济于事，双子向日葵他却仍然活着！": {
+    "en": "It was a crazy night of forbidden science and technology that brought Twin Sunflower into being. Thunder rolled, winds howled, the very earth cried out in rejection. But to no avail. Twin Sunflower was alive!",
+    "vi": "Đêm giông bão kinh hoàng ấy, khoa học cấm kỵ đã tạo ra Hướng Dương Đôi. Sấm chớp gầm vang như trời đất chối bỏ, nhưng vô ích—Hướng Dương Đôi vẫn sống sờ sờ!"
+  },
+  "这是一个精致的“小大人”，除了他们自己以外，没人知道这里面藏了几只小鬼。你应当祈祷在万圣节才碰上他们，除非你的脑花是甜的。\n——雨行者_阿翔": {
+    "en": "A snazzy \"little big guy\"—nobody knows how many Imps hide inside. Pray you only meet him on Halloween, unless your brains taste sweet.\n— Yuxingzhe_Axiang",
+    "vi": "Một \"ông cụ non\" gói bọc bảnh bao—chỉ tụi nó mới biết bên trong giấu bao nhiêu Zombie Nhí. Cầu mong chỉ gặp vào Halloween, trừ khi não bạn ngọt lịm.\n— Yuxingzhe_Axiang"
+  },
+  "这是僵王博士在研究仿生学器械重要的一大步。那么这家伙有什么用呢？飞起来拉雪橇？这太难了，不过目前可以让小鬼僵尸飞起来。\n——雨行者_阿翔": {
+    "en": "A huge leap in Dr. Zomboss's bionic research. Can it pull a flying sleigh? Too hard—for now, it sends Imps soaring through the air.\n— Yuxingzhe_Axiang",
+    "vi": "Bước tiến lớn của Tiến sĩ Zomboss trong nghiên cứu cơ khí sinh học. Kéo xe trượt tuyết bay à? Khó quá, tạm thời đủ để quăng Zombie Nhí bay vèo vèo.\n— Yuxingzhe_Axiang"
+  },
+  "这是来自天山的猎手，风雪赋予它们力量，但凡被它们的子弹击中，定要被寒霜侵袭上一阵。它们对自己实战能力的评价也很中肯，至少它们能保证被自己击杀的猎物没一个是“热心肠”。\n——雨行者_阿翔": {
+    "en": "Hunters of icy peaks empowered by blizzards—whoever their shots hit gets chilled to the bone. None of their victims stay \"warm-hearted.\"\n— Yuxingzhe_Axiang",
+    "vi": "Những thợ săn từ đỉnh tuyết sơn, mang sức mạnh bão tuyết. Kẻ nào trúng đạn đều lạnh buốt tận xương—chẳng nạn nhân nào còn giữ nổi trái tim ấm nóng.\n— Yuxingzhe_Axiang"
+  },
+  "这是草坪上最受欢迎的植物，每当他开口，大家都会眼前一亮，他也是草坪上最阳光的植物，毕竟他除了阳光，一无所有。\n——雨行者_阿翔": {
+    "en": "The lawn's most popular plant—every time she speaks, things literally brighten up. After all, Sun is everything she has.\n— Yuxingzhe_Axiang",
+    "vi": "Cây được yêu thích nhất sân vườn, hễ mở miệng là cả bãi cỏ sáng bừng—dù sao ngoài Mặt trời ra cô cũng chẳng có gì khác.\n— Yuxingzhe_Axiang"
+  },
+  "这是谁家冬天屯的生菜？很显然忘记了它们并不耐寒。冰冻生菜现在满心怨愤，决心要把经受过的百倍奉还给下一个没脑子敢接近他们的生物。\n——雨行者_阿翔": {
+    "en": "Who left this lettuce out in winter?! Now Iceberg Lettuce is furious and vows to pay it back a hundredfold to any brainless zombie getting close.\n— Yuxingzhe_Axiang",
+    "vi": "Nhà ai tích xà lách ngoài trời đông mà quên mất nó không chịu được lạnh thế?! Giờ Xà Lách Băng tức điên, thề đóng băng trả thù gấp trăm lần kẻ nào dám bén mảng.\n— Yuxingzhe_Axiang"
+  },
+  "这种僵尸令人不寒而栗，不是因为他的冰冷身躯而是因为他的疯狂。": {
+    "en": "This zombie sends chills down your spine—not from his icy body, but from his sheer madness.",
+    "vi": "Con zombie này khiến người ta rùng mình không phải vì cơ thể băng giá, mà vì sự điên cuồng của hắn."
+  },
+  "这种僵尸喜爱脑髓，贪婪而不知足。脑髓，脑髓，脑髓，夜以继日地追求着。老而臭的脑髓？腐烂的脑髓？都没关系。僵尸需要它们。": {
+    "en": "This zombie loves brains. Can't get enough. Brains, brains, brains, day in and night out. Old and stinky brains? Rotten brains? Doesn't matter. Zombie don't care.",
+    "vi": "Zombie cực mê não, tham lam không đáy. Não, não, não, ngày đêm thèm khát. Não cũ bốc mùi? Não thối rữa? Chẳng sao cả, có não là được."
+  },
+  "金钱樱桃炸弹天生两对“势利眼”，两兄弟时常因为分配财产而打得不可开交，直到有人将金币丢到草坪上，他们才懂得一致对外。\n—拉狗厨师长": {
+    "en": "Money Cherry Bomb's twin brothers bicker endlessly over loot—until somebody tosses coins on the lawn, uniting them against zombies.\n— Chef Lagou",
+    "vi": "Hai anh em Bom Anh Đào Tiền Bạc suốt ngày cãi nhau chia chác gia tài, chỉ tới khi có Xu rơi trên cỏ mới đồng lòng quay sang nổ lũ zombie.\n— Chef Lagou"
+  },
+  "鉴于机枪石榴优秀的火力，他被升职成了机枪机枪石榴。作为机枪中的机枪，僵尸顶着火线攻上来时，他总是会喊——“牙没咯！”\n——雨行者_阿翔": {
+    "en": "Promoted for superior firepower to Double Gatling Pomegranate! As the gatling among gatlings, he yells \"My teeth are gone!\" under heavy fire.\n— Yuxingzhe_Axiang",
+    "vi": "Nhờ hỏa lực vượt trội nên được thăng chức thành Lựu Súng Máy Kép. Mỗi khi zombie lao thẳng vào làn đạn, cậu lại hét: \"Rụng hết răng rồi!\"\n— Yuxingzhe_Axiang"
+  },
+  "铁栅门僵尸上次拜访过的房主防守并不专业，在吃掉那房主的脑子后拿走了他家的铁栅门。": {
+    "en": "His last visit was to a less-than-professional homeowner. After eating their brains, Screen Door Zombie took their screen door.",
+    "vi": "Lần trước ghé thăm một gia chủ phòng thủ hơi nghiệp dư, ăn xong não người ta liền tiện tay vác luôn cánh cửa sắt về làm khiên."
+  },
+  "铁桶头僵尸经常戴着水桶，在冷漠的世界里显得独一无二。但事实上，他只是忘记了，那铁桶还在他头上而已。": {
+    "en": "Buckethead Zombie always wears a bucket. Part of it is to assert his uniqueness in an indifferent world. Mostly he just forgot it was there in the first place.",
+    "vi": "Zombie Xô Sắt đội xô phần vì muốn thể hiện cá tính giữa thế giới thờ ơ—nhưng chủ yếu là do hắn quên bẵng cái xô vẫn đang kẹt trên đầu."
+  },
+  "锤僵尸": {
+    "en": "Whack a Zombie",
+    "vi": "Đập Zombie"
+  },
+  "锤僵尸2": {
+    "en": "Whack a Zombie 2",
+    "vi": "Đập Zombie 2"
+  },
+  "锤僵尸3": {
+    "en": "Whack a Zombie 3",
+    "vi": "Đập Zombie 3"
+  },
+  "锤子舞会": {
+    "en": "Hammer Party",
+    "vi": "Dạ Hội Búa Đập"
+  },
+  "长枪龙葵从来没在扭蛋机上扭出来什么好东西，不过他乐此不疲。每次别人问到这件事，他就会回复：“我只是享受抽奖的乐趣。”\n——空白": {
+    "en": "Lance Nightshade never pulls anything good from the gacha machine, yet keeps spinning. \"I just enjoy the thrill of pulling!\" he insists.\n— Kongbai",
+    "vi": "Thương Thủ Long Quỳ chưa bao giờ quay trúng đồ ngon từ máy gacha nhưng vẫn quay miệt mài: \"Tôi chỉ tận hưởng cảm giác nhân phẩm thôi.\"\n— Kongbai"
+  },
+  "阳光花盆是向日葵的歌迷，他的家里摆满了向日葵的各种东西，新专辑、新海报……他甚至在自己身上围了一圈花瓣表明自己歌迷的身份。\n——空白": {
+    "en": "Sun Flower Pot is Sunflower's #1 fan—albums, posters everywhere, even wearing a ring of petals to prove his fandom.\n— Kongbai",
+    "vi": "Chậu Hoa Mặt Trời là fan cứng của Hướng Dương, nhà chất đầy album, poster—cậu còn quấn cả vòng cánh hoa quanh người để chứng tỏ lòng hâm mộ.\n— Kongbai"
+  },
+  "阳光菇讨厌阳光。恨到当它内部产生点阳光时，就尽可能快的吐出来。它就是不能忍受这个。对它来说，阳光令人厌恶。": {
+    "en": "Sun-shroom hates sun. He hates it so much that when it builds up in his system, he spits it out as fast as he can. He just can't abide it. To him, sun is gross.",
+    "vi": "Nấm Mặt Trời ghét ánh nắng cay đắng. Ghét tới nỗi hễ trong người tích được tí nắng là phun phì ra ngoài càng nhanh càng tốt."
+  },
+  "限.": {
+    "en": "Lim.",
+    "vi": "GH."
+  },
+  "限定-无尽轮回 第": {
+    "en": "Limited Endless Lv.",
+    "vi": "Giới Hạn Vô Tận Màn "
+  },
+  "随机劣卡包": {
+    "en": "Random Junk Pack",
+    "vi": "Gói Thẻ Kém Ngẫu Nhiên"
+  },
+  "随机史诗卡包": {
+    "en": "Random Epic Pack",
+    "vi": "Gói Thẻ Sử Thi Ngẫu Nhiên"
+  },
+  "随机普通卡包": {
+    "en": "Random Common Pack",
+    "vi": "Gói Thẻ Thường Ngẫu Nhiên"
+  },
+  "随机植物": {
+    "en": "Random Plants",
+    "vi": "Cây Ngẫu Nhiên"
+  },
+  "随机植物vs随机僵尸": {
+    "en": "Random Plants vs Zombies",
+    "vi": "Cây Ngẫu Nhiên vs Zombie"
+  },
+  "随机稀有卡包": {
+    "en": "Random Rare Pack",
+    "vi": "Gói Thẻ Hiếm Ngẫu Nhiên"
+  },
+  "集百家之短，成一技之长！这是豌豆迫击炮的座右铭，现在他只要不把自己的头发射出去就行了。\n——TAICHILEAF-闪耀繁星": {
+    "en": "\"Combine everyone's quirks into one ultimate skill!\" That's Pea Mortar's motto—as long as he doesn't accidentally fire his own head.\n— TAICHILEAF-Starlight",
+    "vi": "\"Gom sở đoản trăm nhà thành một tuyệt kỹ!\" là châm ngôn của Súng Cối Đậu—miễn là đừng lỡ bắn luôn cái đầu mình đi là được.\n— TAICHILEAF-Starlight"
+  },
+  "雪~": {
+    "en": "Snow~",
+    "vi": "Tuyết~"
+  },
+  "雪人坚果期待僵尸会把他当成雪人无视掉，但是没脑子的僵尸们才不会这么做。": {
+    "en": "Snowman Wall-nut hoped zombies would walk right past thinking he's a snowman—no-brainers never play along.",
+    "vi": "Óc Chó Người Tuyết hy vọng zombie tưởng nhầm mình là người tuyết mà bỏ qua—tiếc là lũ không não chẳng biết nể nang."
+  },
+  "非常好植物，使我坚果旋转。": {
+    "en": "Great plant, makes my Wall-nut spin.",
+    "vi": "Cây quá đỉnh, làm Óc Chó tôi xoay tít."
+  },
+  "靠着不被发现的特性，全息豌豆射手已经当特工很久了。\n只是每当他以为自己天下无敌的时候，就会出现一个爆炸炸掉他的底座。\n——TAICHILEAF-闪耀繁星": {
+    "en": "Thanks to stealth, Holo Peashooter's been a secret agent forever—right until some random blast blows up his base.\n— TAICHILEAF-Starlight",
+    "vi": "Nhờ tàng hình nên Đậu Bắn Toàn Ảnh làm điệp viên lâu lắm rồi—cơ mà cứ tưởng mình vô địch là y như rằng có quả bom nổ bay mất chân đế.\n— TAICHILEAF-Starlight"
+  },
+  "额外效果：中毒，使僵尸减速并每秒造成15伤害，不可叠加\n花费：0\n冷却：30秒": {
+    "en": "Effect: Poison (slows + 15 DPS, no stack)\nCost: 0 | Cooldown: 30s",
+    "vi": "Hiệu ứng: Trúng Độc (làm chậm + 15 ST/s, không cộng dồn)\nGiá: 0 | Hồi chiêu: 30s"
+  },
+  "飓风甘蓝是植物界公认的美丽动人。尤其是面对僵尸的时候，不论是“动人”还是“冻人”，它们都实现了具象化。\n——雨行者_阿翔": {
+    "en": "Hurrikale is hailed as breathtakingly cool—literally freezing and sending zombies flying at once.\n— Yuxingzhe_Axiang",
+    "vi": "Cải Bão Tuyết nổi tiếng vừa cuốn hút vừa lạnh buốt—đối mặt zombie là thổi bay lẫn đóng băng đúng nghĩa đen luôn.\n— Yuxingzhe_Axiang"
+  },
+  "高坚果一族在抵御僵尸时总有着钢铁般的意志，这是他们能够抵御僵尸的关键。那么，现在他们连钢铁都有意志了，希望僵尸的意志里也掺点钢铁。\n——雨行者_阿翔": {
+    "en": "The Tall-nut clan always held iron-willed resolve. Now they've got literal steel resolve—hope zombies like biting metal!\n— Yuxingzhe_Axiang",
+    "vi": "Họ Óc Chó Cao vốn nổi tiếng ý chí sắt đá. Giờ đến thép cũng có ý chí luôn, mong răng zombie chịu nổi vị sắt thép!\n— Yuxingzhe_Axiang"
+  },
+  "高难挑战 ": {
+    "en": "Extreme Challenge ",
+    "vi": "Thử Thách Cực Khó "
+  },
+  "高难挑战   ：": {
+    "en": "Extreme Challenge: ",
+    "vi": "Thử Thách Cực Khó: "
+  },
+  "鬼火射手其实是在雪天被冻感冒的火焰豌豆，这个结论引发了火焰豌豆们的抗议。豌豆怎么会感冒，特别是火焰豌豆呢？\n——豌豆电台": {
+    "en": "Rumors say Wisp Peashooter is just a Fire Pea that caught a winter cold—sparking outrage among Fire Peas everywhere.\n— Pea Radio",
+    "vi": "Đồn rằng Đậu Ma Trơi thực chất là Đậu Lửa bị cảm lạnh ngày tuyết—khiến hội Đậu Lửa phản đối kịch liệt. Đậu lửa thì cảm thế nào được chứ?\n— Pea Radio"
+  },
+  "魅惑菇声称：“僵尸们是我们的朋友，他们被严重误解了，僵尸们在我们的生态环境里扮演着重要角色。我们可以也应当更努力地让他们学会用我们的方式来思考。”": {
+    "en": "\"Zombies are our friends,\" asserts Hypno-shroom. \"They're badly misunderstood creatures who play a vital role in our ecosystem. We can and should do more to bring them round to our way of thinking.\"",
+    "vi": "Nấm Mê Hoặc khẳng định: \"Zombie là bạn chúng ta, chúng bị hiểu nhầm quá nhiều dù đóng vai trò quan trọng trong hệ sinh thái. Ta cần giúp chúng học cách suy nghĩ giống mình.\""
+  },
+  "魔法磁力菇可以消除子弹~~\n请使用手套移动魔法磁力菇，保护你的植物\n手套快捷键为w": {
+    "en": "Magic Magnet-shroom erases enemy shots~~\nUse the Glove to move it and shield your plants!\n(Glove hotkey: W)",
+    "vi": "Nấm Nam Châm Phép giúp xóa đạn địch~~\nHãy dùng Găng Tay di chuyển nấm để bảo vệ cây!\n(Phím tắt Găng Tay: W)"
+  },
+  "黑夜无尽 第": {
+    "en": "Night Endless Lv.",
+    "vi": "Ban Đêm Vô Tận Màn "
+  },
+  "黑夜无尽： \n": {
+    "en": "Night Endless:\n",
+    "vi": "Ban Đêm Vô Tận:\n"
+  },
+  "黑暗蹦极僵尸追寻着真正的黑暗，于是他们从天而降，带来恐惧，以及逃离太阳。——WonderSwitch": {
+    "en": "Dark Bungee Zombies chase true darkness—plummeting from the skies to bring dread and shelter zombies from the Sun.\n— WonderSwitch",
+    "vi": "Zombie Đu Dây Bóng Tối săn tìm màn đêm thuần túy, rơi từ trời xuống gieo rắc kinh hoàng và che nắng cho đồng bọn.\n— WonderSwitch"
+  },
+  "黑橄榄的盔甲原先并不是黑色的，而一切都只是因为他考试时经常忘记带备用的黑色墨水，于是干脆把黑墨水涂在自己经常穿的盔甲上。而他却没有考虑要如何使用盔甲上干涸已久的墨水\n——阿都ai42": {
+    "en": "His armor wasn't always black—he kept forgetting spare ink for exams, so he painted ink onto his gear... without thinking how to write with dried armor ink.\n— Adu_ai42",
+    "vi": "Bộ giáp ban đầu chẳng hề màu đen—do đi thi hay quên mực đen nên hắn quét luôn lên giáp dự phòng, chẳng thèm nghĩ mực khô queo thì viết kiểu gì.\n— Adu_ai42"
+  },
+  "（暂未获得）": {
+    "en": " (Locked)",
+    "vi": " (Chưa sở hữu)"
+  },
+  "，全屏": {
+    "en": ", Fullscreen",
+    "vi": ", Toàn màn"
+  },
+  "，窗口": {
+    "en": ", Windowed",
+    "vi": ", Cửa sổ"
+  },
+  "IF-A模式也是可以获得植物的～": {
+    "en": "You can earn new plants in IF-A Mode too~",
+    "vi": "Chế độ IF-A cũng rút được cây mới đó nha~"
+  },
+  "IFA模式下，每个植物只能种植一个！（也许有突破手段？）": {
+    "en": "In IF-A Mode, only 1 copy of each plant can be placed! (Maybe there's a workaround?)",
+    "vi": "Ở chế độ IF-A, mỗi loại cây chỉ trồng được 1 cây! (Biết đâu có mẹo lách luật?)"
+  },
+  "不是所有的植物都叫不安之树": {
+    "en": "Not every plant deserves the name Tree of Dread.",
+    "vi": "Không phải cái cây nào cũng xứng danh Cây Bất An."
+  },
+  "为什么这么久才更新？魅惑菇占了一半的功劳。": {
+    "en": "Why did the update take so long? Hypno-shroom deserves half the credit.",
+    "vi": "Sao cập nhật lâu thế? Nấm Mê Hoặc góp một nửa công lao đấy."
+  },
+  "会飞不等于不被吃": {
+    "en": "Flying doesn't mean you can't be eaten.",
+    "vi": "Biết bay không đồng nghĩa với việc không bị ăn."
+  },
+  "其实天上没有太阳，那里只有另一个飞天向日葵": {
+    "en": "There's no Sun up in the sky—just another Sky Sunflower.",
+    "vi": "Trên trời thực ra chẳng có Mặt trời đâu, chỉ có một Hướng Dương Bay khác thôi."
+  },
+  "劣卡也有自己的用处，不要小看劣卡": {
+    "en": "Even Junk Cards have their uses—never underestimate them!",
+    "vi": "Thẻ Kém cũng có đất dụng võ riêng, đừng xem thường chúng!"
+  },
+  "咕咕嘎嘎！咕咕嘎嘎！": {
+    "en": "Gugu gaga! Gugu gaga!",
+    "vi": "Gù gù gà gà! Gù gù gà gà!"
+  },
+  "商店的卡包一种只能购买一次": {
+    "en": "Each Shop card pack type can only be bought once.",
+    "vi": "Mỗi loại Gói Thẻ trong Cửa Hàng chỉ mua được 1 lần."
+  },
+  "商店里似乎有一棵萝卜伞可以解燃眉之急": {
+    "en": "Looks like there's an Umbrella Leaf in the Shop for emergencies!",
+    "vi": "Trong Cửa Hàng hình như có cây Lá Dù cứu nguy cực gắt đấy!"
+  },
+  "商店里有着不同种类的好几个卡包，购买之后也可以抽卡~": {
+    "en": "The Shop sells several card pack tiers—buy them to pull more cards~",
+    "vi": "Cửa Hàng có nhiều loại Gói Thẻ khác nhau, mua xong cũng rút thẻ được luôn~"
+  },
+  "商店里的猫粮很神秘？嗯，好像确实很神秘......": {
+    "en": "That Cat Food in the Shop looks mysterious? Yeah, kinda suspicious...",
+    "vi": "Thức Ăn Mèo trong Cửa Hàng trông bí ẩn nhỉ? Ừm, bí ẩn thật đấy..."
+  },
+  "商店里的老板……貌似可以交互？": {
+    "en": "The Shopkeeper... wait, can you actually interact with them?",
+    "vi": "Bà chủ Cửa Hàng... hình như tương tác được đấy?"
+  },
+  "商店里面好像有不少有用的物品！": {
+    "en": "The Shop seems packed with super handy items!",
+    "vi": "Trong Cửa Hàng có khối món đồ cực kỳ hữu dụng!"
+  },
+  "困难模式有啥好处？掉的金币多多": {
+    "en": "What's good about Hard Mode? Way more Coins drop!",
+    "vi": "Chơi chế độ Khó được gì? Rơi cực kỳ nhiều Xu!"
+  },
+  "天上的植物和地上的植物，猜猜僵尸先啃哪一个？": {
+    "en": "Flying plant vs ground plant—guess which one zombies chew first?",
+    "vi": "Cây trên trời và cây dưới đất, đố bạn zombie gặm cây nào trước?"
+  },
+  "如果你想在白天使用蘑菇，你需要额外花75阳光购买唤醒服务": {
+    "en": "Want to use Mushrooms in Daytime? Pay +75 Sun for wake-up service!",
+    "vi": "Muốn dùng Nấm vào ban ngày, bạn phải trả thêm 75 Mặt trời phí đánh thức!"
+  },
+  "如果你的窝瓜有点聪明，搭配上坚果可以让它更加聪明": {
+    "en": "If your Squash seems smart, pair it with a Wall-nut to make it genius.",
+    "vi": "Nếu Bí Đè của bạn hơi khôn, ghép thêm Óc Chó sẽ còn khôn hơn nữa."
+  },
+  "当你对僵尸的魔法感到困扰时，或许可以尝试请求坚果的庇护": {
+    "en": "Struggling with zombie magic? Seek shelter behind a sturdy Nut!",
+    "vi": "Đau đầu vì phép thuật zombie à? Thử núp sau bức tường Óc Chó xem sao!"
+  },
+  "当你感觉打不动了，尝试去冒险IFA获取新植物？": {
+    "en": "Stuck on a tough stage? Try Adventure IF-A to earn new plants!",
+    "vi": "Thấy kẹt màn rồi à? Ghé Phiêu Lưu IF-A kiếm thêm cây mới nhé!"
+  },
+  "当你感觉打不动了，尝试去限定SNOW获取新植物？": {
+    "en": "Stuck on a tough stage? Try Limited SNOW to unlock new plants!",
+    "vi": "Thấy đánh không nổi nữa? Qua Rút Thẻ Giới Hạn SNOW kiếm cây mới thử xem!"
+  },
+  "当你感觉打不动了，尝试去限定抽卡模式获取新植物？": {
+    "en": "Feeling underpowered? Try Limited Gacha Mode to score new plants!",
+    "vi": "Cảm thấy thiếu bài? Thử chế độ Rút Thẻ Giới Hạn kiếm cây mới ngay!"
+  },
+  "恭喜你，被我恭喜到了": {
+    "en": "Congrats—you just got congratulated by me!",
+    "vi": "Chúc mừng bạn đã được tôi chúc mừng!"
+  },
+  "我家门前两棵树，一颗是不安之树，另一颗也是不安之树": {
+    "en": "Two trees stand before my door: one is Tree of Dread, and the other is also Tree of Dread.",
+    "vi": "Trước cổng nhà tôi có hai cái cây: một cây là Cây Bất An, cây kia cũng là Cây Bất An."
+  },
+  "我家门前的两颗傻呆树自己把自己沙了": {
+    "en": "The two Derpy Trees in front of my house somehow offed themselves.",
+    "vi": "Hai Cây Ngố trước cửa nhà tôi tự xử lẫn nhau mất tiêu rồi."
+  },
+  "把三线射手种在边路会有神奇的效果": {
+    "en": "Planting Threepeater on edge lanes triggers a neat surprise.",
+    "vi": "Trồng Đậu Ba Hàng ở hai hàng rìa sẽ có hiệu ứng bất ngờ đấy."
+  },
+  "提前处理爆破僵尸有助于防线安全": {
+    "en": "Take out explosive zombies early to keep your defense safe.",
+    "vi": "Xử lý sớm các zombie phát nổ sẽ giúp hàng thủ an toàn hơn nhiều."
+  },
+  "月夜植物的升级并不意味着变强喵～": {
+    "en": "Upgrading Moonlit plants doesn't always mean strictly stronger, nya~",
+    "vi": "Nâng cấp cây Nguyệt Dạ chưa chắc lúc nào cũng mạnh hơn đâu meo~"
+  },
+  "植物卡的等级不代表一切，即使是劣卡也可以发光发亮": {
+    "en": "Rarity isn't everything—even Junk Cards can shine brightly!",
+    "vi": "Phẩm chất thẻ không nói lên tất cả, ngay cả Thẻ Kém cũng có lúc tỏa sáng!"
+  },
+  "橙梦露炮手与树坚果可以让矿工提前出土，把它们种在前排来阻挡矿工吧": {
+    "en": "Orange Monroe Cannon & Tree-nut force Diggers up early—plant them forward to block!",
+    "vi": "Pháo Thủ Cam Monroe & Óc Chó Cổ Thụ ép Thợ Mỏ trồi lên sớm—trồng lên trước để chặn nhé!"
+  },
+  "游玩困难模式并不能提高获取高级卡的概率": {
+    "en": "Playing Hard Mode does NOT increase rare card drop rates.",
+    "vi": "Chơi chế độ Khó KHÔNG làm tăng tỷ lệ rút ra thẻ hiếm đâu."
+  },
+  "游玩简单模式并不会降低获取高级卡的概率": {
+    "en": "Playing Easy Mode does NOT lower your odds of pulling rare cards.",
+    "vi": "Chơi chế độ Dễ KHÔNG hề làm giảm tỷ lệ rút thẻ xịn đâu nhé."
+  },
+  "灼烧墓碑好像无法灼烧火焰系植物？": {
+    "en": "Scorching Gravestone can't seem to burn Fire-type plants?",
+    "vi": "Bia Mộ Thiêu Đốt hình như không đốt được cây hệ Lửa thì phải?"
+  },
+  "炼狱卡的抽取概率竟然只有0.5%！！！": {
+    "en": "Inferno Cards have an absurdly tiny 0.5% pull rate!!!",
+    "vi": "Tỷ lệ rút ra Thẻ Luyện Ngục chỉ có vỏn vẹn 0.5% thôi đấy!!!"
+  },
+  "猫粮.....真的是猫粮吗？": {
+    "en": "Cat Food... is it REALLY just cat food?",
+    "vi": "Thức Ăn Mèo... có THẬT chỉ là thức ăn cho mèo không vậy?"
+  },
+  "矮坚果虽然不一定能阻挡僵尸，但阻挡子弹的概率是100%哦": {
+    "en": "Short Wall-nut might not stop zombies, yet blocks projectiles 100% of the time!",
+    "vi": "Óc Chó Lùn tuy chưa chắc chặn được zombie, nhưng chặn đạn thì chuẩn 100% nhé!"
+  },
+  "血月升起时，最好给每棵植物套上南瓜壳，总有不速之客会找你的麻烦。": {
+    "en": "When the Blood Moon rises, wrap plants in Pumpkins—uninvited guests love dropping by.",
+    "vi": "Khi Trăng Máu mọc, tốt nhất bọc Vỏ Bí Ngô cho mọi cây—luôn có khách không mời từ trên trời ập xuống."
+  },
+  "血月时的墓碑没有意识，并不会故意顶飞你的植物": {
+    "en": "Blood Moon gravestones aren't sentient—they don't pop up under your plants on purpose.",
+    "vi": "Bia mộ đêm Trăng Máu không có ý thức đâu, chúng không cố tình hất bay cây của bạn đâu."
+  },
+  "这是豌豆投手，这是爆炸巨人僵尸，上吧！": {
+    "en": "This is Pea-pult, and that's Blast Gargantuar. Go get 'em!",
+    "vi": "Đây là Đậu Ném, còn kia là Khổng Lồ Nổ Tung. Lên thôi!"
+  },
+  "这里是一条tips": {
+    "en": "This right here is a tip!",
+    "vi": "Đây là một dòng mẹo vặt!"
+  },
+  "部分重要卡牌会赠送，不用担心": {
+    "en": "Key progression cards are gifted for free—don't worry!",
+    "vi": "Một số thẻ quan trọng sẽ được tặng miễn phí, đừng lo lắng!"
+  },
+  "限定抽卡模式也可以获取新植物哦~": {
+    "en": "You can unlock new plants in Limited Gacha Mode too~",
+    "vi": "Chế độ Rút Thẻ Giới Hạn cũng mở khóa được cây mới đó~"
+  },
+  "限定抽卡模式的层数是可以重置的！！": {
+    "en": "Limited Gacha Mode floors CAN be reset!!",
+    "vi": "Số tầng trong Rút Thẻ Giới Hạn có thể đặt lại được đấy!!"
+  },
+  "除了snow外，剩下三个冒险模式都有无穷关卡可抽卡！": {
+    "en": "All three other Adventure modes (except SNOW) have Endless stages for card draws!",
+    "vi": "Ngoài SNOW ra, 3 chế độ Phiêu Lưu còn lại đều có màn Vô Cực để rút thẻ!"
+  },
+  "魔法子弹会让植物前移…除了防御类植物！": {
+    "en": "Magic bolts pull plants forward... except defensive plants!",
+    "vi": "Đạn phép sẽ kéo cây tiến lên... ngoại trừ cây phòng thủ!"
+  }
+}

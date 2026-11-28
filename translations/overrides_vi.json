@@ -1,0 +1,21 @@
+{
+  "_comment": "QA-verified UI layout & readability overrides for Vietnamese edition",
+  "点击加速": "Tăng Tốc",
+  "音乐": "Nhạc",
+  "音效": "Tiếng",
+  "↓点击切换难度（会重启关卡）": "↓ Đổi độ khó (chơi lại)",
+  "返回游戏": "Tiếp Tục",
+  "选项": "Tùy\nChọn",
+  "名单": "Ghi\nCông",
+  "限定抽卡模式": "Rút Giới Hạn",
+  "冒险IF-A - 1": "Màn IF-A - 1",
+  "冒险IF-A - 2": "Màn IF-A - 2",
+  "冒险IF-A - 3\n": "Màn IF-A - 3\n",
+  "               限定抽卡模式说明：\n                                     该模式仅一关，通关后层数增加。": "               Luật Rút Giới Hạn:\n                                     Chỉ có 1 màn; qua màn tăng tầng.",
+  "每层随机提供可用卡牌。": "Mỗi tầng phát ngẫu nhiên thẻ dùng.",
+  "随机植物": "Cây\nNgẫu Nhiên",
+  "随机植物\nvs随机僵尸": "Cây Ngẫu Nhiên\nvs Zombie",
+  "锤子舞会": "Dạ Hội Búa",
+  "锤僵尸3": "Đập Zombie 3",
+  "种子雨VS\n随机礼盒": "Mưa Hạt Giống\nvs Hộp Quà"
+}

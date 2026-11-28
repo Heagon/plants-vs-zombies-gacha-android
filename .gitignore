@@ -1,0 +1,18 @@
+# Android builds & caches
+*.apk
+*.apks
+*.aab
+*.idsig
+*.keystore
+*.jks
+*.p12
+
+# Local workspace / extracted raw binaries
+source/
+work/
+output/
+tmp/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
