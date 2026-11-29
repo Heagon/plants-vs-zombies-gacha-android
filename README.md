@@ -1,3 +1,7 @@
+# PvZ Gacha Edition Android APK – English & Việt hóa
+
+Unofficial Plants vs. Zombies: Gacha Edition Android APK downloads in English and Vietnamese (Việt hóa).
+
 <div align="center">
 
 <img src="assets/hero-en.svg" alt="Plants vs. Zombies: Gacha Edition — Android Edition" width="100%"/>
@@ -11,8 +15,8 @@
 </p>
 
 <p>
-  <a href="https://github.com/Heagon/pvz-gacha-android/releases/tag/v0.60.0-B.0.1"><img src="https://img.shields.io/badge/Game%20Version-v0.60.0-2ea44f?style=flat-square" alt="v0.60.0"/></a>
-  <a href="https://github.com/Heagon/pvz-gacha-android/releases/tag/v0.60.0-B.0.1"><img src="https://img.shields.io/badge/Release-B.0.1-8957e5?style=flat-square" alt="Release B.0.1"/></a>
+  <a href="https://github.com/Heagon/plants-vs-zombies-gacha-android/releases/tag/v0.60.0-B.0.1"><img src="https://img.shields.io/badge/Game%20Version-v0.60.0-2ea44f?style=flat-square" alt="v0.60.0"/></a>
+  <a href="https://github.com/Heagon/plants-vs-zombies-gacha-android/releases/tag/v0.60.0-B.0.1"><img src="https://img.shields.io/badge/Release-B.0.1-8957e5?style=flat-square" alt="Release B.0.1"/></a>
   <img src="https://img.shields.io/badge/Strings-996%20Localized-d29922?style=flat-square" alt="996 Strings"/>
   <img src="https://img.shields.io/badge/Textures-47%20Rebuilt-1f6feb?style=flat-square" alt="47 Textures"/>
   <img src="https://img.shields.io/badge/Arch-ARM64%20(Unity%202022.3)-6e7681?style=flat-square" alt="ARM64"/>
@@ -28,9 +32,9 @@ All builds preserve package ID `com.MiaoDouzi.PVZ` and share Heagon's unified re
 
 | Edition | App Name | Package File | Size | Download |
 | :--- | :--- | :--- | :---: | :---: |
-| **English** | `PvZ Gacha` | `PvZ-Gacha-0.60.0-EN-B.0.1.apk` | `153.09 MiB` | [<img src="assets/btn-dl-en-stable.svg" height="30" alt="Download EN"/>](https://github.com/Heagon/pvz-gacha-android/releases/download/v0.60.0-B.0.1/PvZ-Gacha-0.60.0-EN-B.0.1.apk) |
-| **Vietnamese** | `PvZ Rút Thẻ` | `PvZ-Gacha-0.60.0-VI-B.1.10.apk` | `155.52 MiB` | [<img src="assets/btn-dl-vi-stable.svg" height="30" alt="Download VI"/>](https://github.com/Heagon/pvz-gacha-android/releases/download/v0.60.0-B.1.10/PvZ-Gacha-0.60.0-VI-B.1.10.apk) |
-| **Chinese Raw** | `抽卡版PVZ` | `PvZ-Gacha-0.60.0-CN-Raw-B.0.1.apk` | `162.96 MiB` | [<img src="assets/btn-dl-cn-stable.svg" height="30" alt="Download CN-Raw"/>](https://github.com/Heagon/pvz-gacha-android/releases/download/v0.60.0-B.0.1/PvZ-Gacha-0.60.0-CN-Raw-B.0.1.apk) |
+| **English** | `PvZ Gacha` | `PvZ-Gacha-0.60.0-EN-B.0.1.apk` | `153.09 MiB` | [<img src="assets/btn-dl-en-stable.svg" height="30" alt="Download EN"/>](https://github.com/Heagon/plants-vs-zombies-gacha-android/releases/download/v0.60.0-B.0.1/PvZ-Gacha-0.60.0-EN-B.0.1.apk) |
+| **Vietnamese** | `PvZ Rút Thẻ` | `PvZ-Gacha-0.60.0-VI-B.1.10.apk` | `155.52 MiB` | [<img src="assets/btn-dl-vi-stable.svg" height="30" alt="Download VI"/>](https://github.com/Heagon/plants-vs-zombies-gacha-android/releases/download/v0.60.0-B.1.10/PvZ-Gacha-0.60.0-VI-B.1.10.apk) |
+| **Chinese Raw** | `抽卡版PVZ` | `PvZ-Gacha-0.60.0-CN-Raw-B.0.1.apk` | `162.96 MiB` | [<img src="assets/btn-dl-cn-stable.svg" height="30" alt="Download CN-Raw"/>](https://github.com/Heagon/plants-vs-zombies-gacha-android/releases/download/v0.60.0-B.0.1/PvZ-Gacha-0.60.0-CN-Raw-B.0.1.apk) |
 
 ### Verify Checksums (`SHA-256`)
 

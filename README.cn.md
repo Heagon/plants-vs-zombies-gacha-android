@@ -11,8 +11,8 @@
 </p>
 
 <p>
-  <a href="https://github.com/Heagon/pvz-gacha-android/releases/tag/v0.60.0-B.0.1"><img src="https://img.shields.io/badge/游戏版本-v0.60.0-2ea44f?style=flat-square" alt="v0.60.0"/></a>
-  <a href="https://github.com/Heagon/pvz-gacha-android/releases/tag/v0.60.0-B.0.1"><img src="https://img.shields.io/badge/构建版本-B.0.1-8957e5?style=flat-square" alt="B.0.1"/></a>
+  <a href="https://github.com/Heagon/plants-vs-zombies-gacha-android/releases/tag/v0.60.0-B.0.1"><img src="https://img.shields.io/badge/游戏版本-v0.60.0-2ea44f?style=flat-square" alt="v0.60.0"/></a>
+  <a href="https://github.com/Heagon/plants-vs-zombies-gacha-android/releases/tag/v0.60.0-B.0.1"><img src="https://img.shields.io/badge/构建版本-B.0.1-8957e5?style=flat-square" alt="B.0.1"/></a>
   <img src="https://img.shields.io/badge/文本本地化-996%20条%20100%25-d29922?style=flat-square" alt="996"/>
   <img src="https://img.shields.io/badge/贴图重绘-47%20张-1f6feb?style=flat-square" alt="47"/>
   <img src="https://img.shields.io/badge/架构-ARM64%20(Unity%202022.3)-6e7681?style=flat-square" alt="ARM64"/>
@@ -28,9 +28,9 @@
 
 | 版本 | 应用名称 | APK 文件名 | 大小 | 下载 |
 | :--- | :--- | :--- | :---: | :---: |
-| **中文原版 (重签)** | `抽卡版PVZ` | `PvZ-Gacha-0.60.0-CN-Raw-B.0.1.apk` | `162.96 MiB` | [<img src="assets/btn-dl-cn-stable.svg" height="30" alt="下载 CN-Raw"/>](https://github.com/Heagon/pvz-gacha-android/releases/download/v0.60.0-B.0.1/PvZ-Gacha-0.60.0-CN-Raw-B.0.1.apk) |
-| **英文版 (EN)** | `PvZ Gacha` | `PvZ-Gacha-0.60.0-EN-B.0.1.apk` | `153.09 MiB` | [<img src="assets/btn-dl-en-stable.svg" height="30" alt="下载 EN"/>](https://github.com/Heagon/pvz-gacha-android/releases/download/v0.60.0-B.0.1/PvZ-Gacha-0.60.0-EN-B.0.1.apk) |
-| **越南语版 (VI)** | `PvZ Rút Thẻ` | `PvZ-Gacha-0.60.0-VI-B.0.1.apk` | `153.11 MiB` | [<img src="assets/btn-dl-vi-stable.svg" height="30" alt="下载 VI"/>](https://github.com/Heagon/pvz-gacha-android/releases/download/v0.60.0-B.0.1/PvZ-Gacha-0.60.0-VI-B.0.1.apk) |
+| **中文原版 (重签)** | `抽卡版PVZ` | `PvZ-Gacha-0.60.0-CN-Raw-B.0.1.apk` | `162.96 MiB` | [<img src="assets/btn-dl-cn-stable.svg" height="30" alt="下载 CN-Raw"/>](https://github.com/Heagon/plants-vs-zombies-gacha-android/releases/download/v0.60.0-B.0.1/PvZ-Gacha-0.60.0-CN-Raw-B.0.1.apk) |
+| **英文版 (EN)** | `PvZ Gacha` | `PvZ-Gacha-0.60.0-EN-B.0.1.apk` | `153.09 MiB` | [<img src="assets/btn-dl-en-stable.svg" height="30" alt="下载 EN"/>](https://github.com/Heagon/plants-vs-zombies-gacha-android/releases/download/v0.60.0-B.0.1/PvZ-Gacha-0.60.0-EN-B.0.1.apk) |
+| **越南语版 (VI)** | `PvZ Rút Thẻ` | `PvZ-Gacha-0.60.0-VI-B.0.1.apk` | `153.11 MiB` | [<img src="assets/btn-dl-vi-stable.svg" height="30" alt="下载 VI"/>](https://github.com/Heagon/plants-vs-zombies-gacha-android/releases/download/v0.60.0-B.0.1/PvZ-Gacha-0.60.0-VI-B.0.1.apk) |
 
 ### SHA-256 校验值
 
