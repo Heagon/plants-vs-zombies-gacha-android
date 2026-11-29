@@ -1,3 +1,5 @@
+[Tải APK](#downloads) · [Hướng dẫn cài đặt](docs/INSTALL.md) · [English](README.md)
+
 <div align="center">
 
 <img src="assets/hero-vi.svg" alt="Plants vs. Zombies: Bản Rút Thẻ — Phiên Bản Android Việt Hóa" width="100%"/>
@@ -22,15 +24,18 @@
 
 ---
 
-## Tải Xuống (`v0.60.0-B.1.11`)
+<a id="downloads"></a>
+## Tải APK
 
-Cả ba bản APK đều giữ nguyên package gốc `com.MiaoDouzi.PVZ` và ký chung một chữ ký phát hành của Heagon, cho phép **cài đè chuyển qua lại (`VI` ⇄ `EN` ⇄ `CN-Raw`) mà vẫn giữ nguyên 100% file save**.
+**Bản tiếng Anh và tiếng Việt dùng build `B.1.11`. Bản Trung gốc CN-Raw dùng build `B.0.1`** từ đợt phát hành trước.
+
+Hãy sao lưu tiến trình trước khi đổi bản và giữ nguyên ứng dụng đang cài. Ba tệp APK dùng cùng tên gói, chữ ký và `versionCode` Android (`1`). Tài liệu ghi nhận ca thử cài đè từ VI sang EN trên thiết bị thật. Xem [hướng dẫn cài đè và giữ save](docs/INSTALL.md#3-updating-in-place-and-keeping-your-save) trước khi chuyển sang CN-Raw.
 
 | Phiên Bản | Tên Ứng Dụng | Tên Tệp APK | Dung Lượng | Tải Về |
 | :--- | :--- | :--- | :---: | :---: |
-| **Tiếng Việt** | `PvZ Rút Thẻ` | `PvZ-Gacha-0.60.0-VI-B.1.11.apk` | `155.52 MiB` | [<img src="assets/btn-dl-vi-stable.svg" height="30" alt="Tải Bản VI"/>](https://github.com/Heagon/plants-vs-zombies-gacha-android/releases/download/v0.60.0-B.1.11/PvZ-Gacha-0.60.0-VI-B.1.11.apk) |
-| **Tiếng Anh** | `PvZ Gacha` | `PvZ-Gacha-0.60.0-EN-B.1.11.apk` | `154.73 MiB` | [<img src="assets/btn-dl-en-stable.svg" height="30" alt="Tải Bản EN"/>](https://github.com/Heagon/plants-vs-zombies-gacha-android/releases/download/v0.60.0-B.1.11/PvZ-Gacha-0.60.0-EN-B.1.11.apk) |
-| **Tiếng Trung Gốc** | `抽卡版PVZ` | `PvZ-Gacha-0.60.0-CN-Raw-B.0.1.apk` | `162.96 MiB` | [<img src="assets/btn-dl-cn-stable.svg" height="30" alt="Tải Bản CN-Raw"/>](https://github.com/Heagon/plants-vs-zombies-gacha-android/releases/download/v0.60.0-B.0.1/PvZ-Gacha-0.60.0-CN-Raw-B.0.1.apk) |
+| **Tiếng Việt** · `B.1.11` | `PvZ Rút Thẻ` | `PvZ-Gacha-0.60.0-VI-B.1.11.apk` | `155.52 MiB` | [<img src="assets/btn-dl-vi-stable.svg" height="30" alt="Tải Bản VI"/>](https://github.com/Heagon/plants-vs-zombies-gacha-android/releases/download/v0.60.0-B.1.11/PvZ-Gacha-0.60.0-VI-B.1.11.apk) |
+| **Tiếng Anh** · `B.1.11` | `PvZ Gacha` | `PvZ-Gacha-0.60.0-EN-B.1.11.apk` | `154.73 MiB` | [<img src="assets/btn-dl-en-stable.svg" height="30" alt="Tải Bản EN"/>](https://github.com/Heagon/plants-vs-zombies-gacha-android/releases/download/v0.60.0-B.1.11/PvZ-Gacha-0.60.0-EN-B.1.11.apk) |
+| **Tiếng Trung Gốc** · `B.0.1` | `抽卡版PVZ` | `PvZ-Gacha-0.60.0-CN-Raw-B.0.1.apk` | `162.96 MiB` | [<img src="assets/btn-dl-cn-stable.svg" height="30" alt="Tải Bản CN-Raw"/>](https://github.com/Heagon/plants-vs-zombies-gacha-android/releases/download/v0.60.0-B.0.1/PvZ-Gacha-0.60.0-CN-Raw-B.0.1.apk) |
 
 ### Kiểm Tra Toàn Vẹn (`SHA-256`)
 
@@ -47,7 +52,7 @@ Cả ba bản APK đều giữ nguyên package gốc `com.MiaoDouzi.PVZ` và ký
 - **Việt Hóa Đầy Đủ 100% (`996 / 996` chuỗi):** Toàn bộ tên cây, tên zombie, chỉ số, cốt truyện Sổ Tay, vật phẩm Tiệm Mèo Đậu, bảng hướng dẫn Rút Thẻ Giới Hạn, mini-game, thông báo và HUD chiến đấu đều được dịch tự nhiên từ cả `global-metadata.dat` (`501` chuỗi UI/lối chơi + giữ an toàn `119` key nội bộ scene/tài nguyên/lịch) lẫn `data.unity3d` (`418` MonoBehaviour / `653` vị trí văn bản).
 - **Font Tiếng Việt Chuẩn Đẹp (`5` font TTF, `17` Dynamic TMP):** Bơm đủ `+304–305` ký tự chuẩn PvZ2 (`PvZ2_VH_Bold.ttf`) vào toàn bộ 5 bộ font gốc (`Unifont`, `scjskft`, `FZKTK`, `FZHTK`, `cezkzdbs`) — hiển thị sắc nét toàn bộ 68 ký tự tiếng Việt có dấu, tuyệt đối không lỗi ô vuông (`□`).
 - **64 ảnh giao diện và hiệu ứng** bao gồm logo, bia mộ menu chính, bảng tỉ lệ thẻ, thanh độ khó, gói hạt giống, Tiệm Mèo Đậu và các hiệu ứng trong trận.
-- **Kiểm Thử Thực Tế Trên Máy Android:** Đã test từng màn hình trên thiết bị thật, chỉnh căn từng nút chặt (`Tăng Tốc`, `Nhạc`, `Tiếng`, `Tiếp Tục`, `Màn IF-A`, 3 bình hoa cuối Menu) và kiểm chứng cài đè đổi ngôn ngữ giữ nguyên save (`Xác thực tệp thành công, dữ liệu nguyên vẹn`).
+- **Kiểm Thử Thực Tế Trên Máy Android:** Đã test từng màn hình trên thiết bị thật, chỉnh căn từng nút chặt (`Tăng Tốc`, `Nhạc`, `Tiếng`, `Tiếp Tục`, `Màn IF-A`, 3 bình hoa cuối Menu) và kiểm chứng cài đè từ VI sang EN giữ nguyên save (`Xác thực tệp thành công, dữ liệu nguyên vẹn`).
 
 ---
 

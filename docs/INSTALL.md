@@ -6,16 +6,13 @@
 
 ## 1. Which APK Should I Download?
 
-| File Name | In-Game Text & Textures | Launcher Label | Package ID | Save Compatibility |
-| :--- | :--- | :--- | :--- | :--- |
-| `PvZ-Gacha-0.60.0-VI-B.1.11.apk` | **Vietnamese (100% Diacritics)** | `PvZ Rút Thẻ` | `com.MiaoDouzi.PVZ` | Shared (Unified Keystore) |
-| `PvZ-Gacha-0.60.0-EN-B.1.11.apk` | **English** | `PvZ Gacha` | `com.MiaoDouzi.PVZ` | Shared (Unified Keystore) |
-| `PvZ-Gacha-0.60.0-CN-Raw-B.0.1.apk` | **Original Simplified Chinese** | `抽卡版PVZ` | `com.MiaoDouzi.PVZ` | Shared (Unified Keystore) |
+| Edition | Build | APK | Launcher label |
+| :--- | :--- | :--- | :--- |
+| Vietnamese (VI) | `B.1.11` | `PvZ-Gacha-0.60.0-VI-B.1.11.apk` | `PvZ Rút Thẻ` |
+| English (EN) | `B.1.11` | `PvZ-Gacha-0.60.0-EN-B.1.11.apk` | `PvZ Gacha` |
+| Original Simplified Chinese (CN-Raw) | `B.0.1` | `PvZ-Gacha-0.60.0-CN-Raw-B.0.1.apk` | `抽卡版PVZ` |
 
-All three APKs share:
-- The exact original package name (`com.MiaoDouzi.PVZ`).
-- The same unified release signing certificate (`pvz-release.keystore` by Heagon).
-- Dynamic per-edition `unity_app_guid` & `boot.config build-guid` derived from each build's `global-metadata.dat` MD5 so Unity always refreshes its extracted IL2CPP metadata cache cleanly on language switch without wiping `/Android/data/com.MiaoDouzi.PVZ/files` save progress.
+Use the [README download table](../README.md#downloads) to get the APK for your language.
 
 ---
 
@@ -28,17 +25,16 @@ All three APKs share:
 
 ---
 
-## 3. Switching Languages Without Losing Save Data
+## 3. Updating In Place and Keeping Your Save
 
-If you already installed one of **Heagon's** releases above (`VI`, `EN`, or `CN-Raw`):
+The three APKs listed above use package ID `com.MiaoDouzi.PVZ`, Heagon's release signing certificate, and Android `versionCode` `1`. The build labels `B.1.11` and `B.0.1` identify releases on GitHub. The previous real-device test recorded a VI → EN switch with the save intact. Back up your save before switching to any build, especially CN-Raw.
 
-1. **Do NOT uninstall** the existing app.
-2. Simply tap the new APK (`EN`, `VI`, or `CN-Raw`) and choose **Update** (or run `adb install -r <file>.apk`).
-3. Android updates the APK in place using the matching signature, refreshes IL2CPP metadata cleanly via the bumped `unity_app_guid`, and **keeps 100% of your progress**.
+1. Close the game and back up `/Android/data/com.MiaoDouzi.PVZ/files/` if your device allows access. Keep the backup until you have reopened the game and checked your progress.
+2. Leave the current app installed. Open the target APK and choose **Update**, or run `adb install -r <file>.apk`.
+3. Start the game, check your progress, then save and reopen it to verify the save still loads.
 
-> [!NOTE]
-> **Coming from MiaoDouzi's original unsigned/different-key CN release?**
-> Android rejects direct updates across different signing keys (`INSTALL_FAILED_UPDATE_INCOMPATIBLE`). Back up `/Android/data/com.MiaoDouzi.PVZ/files/` (via Shizuku / PC USB / MT Manager) if your device permits scoped-storage access, uninstall the old signature APK, install our `CN-Raw` (or `VI`/`EN`) build, and restore your save folder before launching.
+> [!IMPORTANT]
+> If Android rejects the update, keep the current app installed while you check the cause. Android requires a compatible signing certificate and blocks an APK with a lower `versionCode`. An original APK from MiaoDouzi signed with a different key cannot be updated in place with Heagon's builds. For that migration, confirm you have a usable backup before uninstalling the original app, then install the desired APK and restore the save.
 
 ---
 
@@ -47,6 +43,6 @@ If you already installed one of **Heagon's** releases above (`VI`, `EN`, or `CN-
 - **"Game asks for Overlay / Display over Lock Screen permission" on Tecno / Xiaomi / OPPO:**  
   Grant or decline normally — it is standard HiOS/MIUI floating permission prompt on first game launch.
 - **Anti-Cheat warning inside Options (`Deleted save required`):**  
-  Never load a newer save file on an older game version (`< 0.60.0`) or hand-edit binary save stats. All 3 builds (`VI`, `EN`, `CN-Raw`) target exact `v0.60.0` so switching languages safely preserves the exact same `v0.60.0` save format.
+  Never load a newer save file on an older game version (`< 0.60.0`) or hand-edit binary save stats. All three APKs listed here are based on game version `v0.60.0`. Follow the in-place update steps above and verify your save after switching.
 - **Checksums mismatch / Install parse error:**  
   Re-download the `.apk` and verify its SHA-256 matches the checksum table in `README.md` / Release notes.

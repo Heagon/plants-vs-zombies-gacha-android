@@ -1,3 +1,5 @@
+[下载 APK](#downloads) · [安装指南](docs/INSTALL.md) · [Tiếng Việt](README.vi.md) · [English](README.md)
+
 <div align="center">
 
 <img src="assets/hero-cn.svg" alt="植物大战僵尸抽卡版 — 安卓版" width="100%"/>
@@ -22,15 +24,18 @@
 
 ---
 
-## 下载与校验 (`v0.60.0-B.1.11`)
+<a id="downloads"></a>
+## APK 下载
 
-三个版本均保留官方包名 `com.MiaoDouzi.PVZ` 并使用同一签名证书打包，支持 **英文 / 越南语 / 中文原版之间直接覆盖安装切换语言，100% 保留本地存档**。
+**英文版和越南语版使用构建 `B.1.11`。中文原版 CN-Raw 使用较早发布的构建 `B.0.1`。**
+
+切换版本前请备份存档，并保留已安装的应用。三个 APK 的包名、签名证书和 Android `versionCode`（`1`）相同。文档记录了在真机上从越南语版覆盖安装英文版的测试。切换到 CN-Raw 前请查看[覆盖安装和存档指南](docs/INSTALL.md#3-updating-in-place-and-keeping-your-save)。
 
 | 版本 | 应用名称 | APK 文件名 | 大小 | 下载 |
 | :--- | :--- | :--- | :---: | :---: |
-| **中文原版 (重签)** | `抽卡版PVZ` | `PvZ-Gacha-0.60.0-CN-Raw-B.0.1.apk` | `162.96 MiB` | [<img src="assets/btn-dl-cn-stable.svg" height="30" alt="下载 CN-Raw"/>](https://github.com/Heagon/plants-vs-zombies-gacha-android/releases/download/v0.60.0-B.0.1/PvZ-Gacha-0.60.0-CN-Raw-B.0.1.apk) |
-| **英文版 (EN)** | `PvZ Gacha` | `PvZ-Gacha-0.60.0-EN-B.1.11.apk` | `154.73 MiB` | [<img src="assets/btn-dl-en-stable.svg" height="30" alt="下载 EN"/>](https://github.com/Heagon/plants-vs-zombies-gacha-android/releases/download/v0.60.0-B.1.11/PvZ-Gacha-0.60.0-EN-B.1.11.apk) |
-| **越南语版 (VI)** | `PvZ Rút Thẻ` | `PvZ-Gacha-0.60.0-VI-B.1.11.apk` | `155.52 MiB` | [<img src="assets/btn-dl-vi-stable.svg" height="30" alt="下载 VI"/>](https://github.com/Heagon/plants-vs-zombies-gacha-android/releases/download/v0.60.0-B.1.11/PvZ-Gacha-0.60.0-VI-B.1.11.apk) |
+| **中文原版 (重签)** · `B.0.1` | `抽卡版PVZ` | `PvZ-Gacha-0.60.0-CN-Raw-B.0.1.apk` | `162.96 MiB` | [<img src="assets/btn-dl-cn-stable.svg" height="30" alt="下载 CN-Raw"/>](https://github.com/Heagon/plants-vs-zombies-gacha-android/releases/download/v0.60.0-B.0.1/PvZ-Gacha-0.60.0-CN-Raw-B.0.1.apk) |
+| **英文版 (EN)** · `B.1.11` | `PvZ Gacha` | `PvZ-Gacha-0.60.0-EN-B.1.11.apk` | `154.73 MiB` | [<img src="assets/btn-dl-en-stable.svg" height="30" alt="下载 EN"/>](https://github.com/Heagon/plants-vs-zombies-gacha-android/releases/download/v0.60.0-B.1.11/PvZ-Gacha-0.60.0-EN-B.1.11.apk) |
+| **越南语版 (VI)** · `B.1.11` | `PvZ Rút Thẻ` | `PvZ-Gacha-0.60.0-VI-B.1.11.apk` | `155.52 MiB` | [<img src="assets/btn-dl-vi-stable.svg" height="30" alt="下载 VI"/>](https://github.com/Heagon/plants-vs-zombies-gacha-android/releases/download/v0.60.0-B.1.11/PvZ-Gacha-0.60.0-VI-B.1.11.apk) |
 
 ### SHA-256 校验值
 
