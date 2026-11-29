@@ -1,9 +1,9 @@
 """End-to-end APK builder for PvZ Gacha / Card Drawing v0.60.0 (EN, VI, and CN-Raw).
 
 Features:
-- Patches all 5 embedded CJK TTF Font objects inside data.unity3d with PvZ2_VH_Bold.ttf
-  so all 10 Dynamic TMP_FontAsset objects render 100% Vietnamese accents & crisp Latin.
-- Replaces all 47 localized UI/SFX Texture2D assets (EN or VI).
+- Adds Latin and Vietnamese glyphs to five embedded fonts in data.unity3d.
+  Almanac descriptions and shop text use Noto Sans Medium.
+- Replaces all 50 localized UI/SFX Texture2D assets (EN or VI).
 - Translates all CardClick, TMPro.TextMeshProUGUI, TMPro.TextMeshPro, and tips MonoBehaviours
   via length-safe 4-byte-aligned Unity binary splicing.
 - Rebuilds IL2CPP v31 global-metadata.dat stringLiteralData (arbitrary replacement lengths)
@@ -31,13 +31,16 @@ import sys
 import time
 import zipfile
 
+import numpy as np
 import UnityPy
-from PIL import Image
+from PIL import Image, ImageDraw, ImageFont
 from fontTools.misc.transform import Transform
+from fontTools.pens.boundsPen import BoundsPen
 from fontTools.pens.recordingPen import DecomposingRecordingPen
 from fontTools.pens.transformPen import TransformPen
 from fontTools.pens.ttGlyphPen import TTGlyphPen
 from fontTools.ttLib import TTFont
+from scipy.ndimage import distance_transform_edt
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SOURCE = os.path.join(ROOT, "source")
@@ -49,6 +52,10 @@ os.makedirs(OUTPUT, exist_ok=True)
 
 ORIG_APK = os.environ.get("PVZ_ORIG_APK", os.path.join(SOURCE, "PvZ_Gacha_0.60.0_Official.apk"))
 FONT_TTF = os.environ.get("PVZ_FONT_TTF", os.path.join(ROOT, "tools", "PvZ2_VH_Bold.ttf"))
+UI_FONT_DIR = os.path.join(ROOT, "tools", "fonts")
+UI_FONT_TTF = os.path.join(UI_FONT_DIR, "NotoSans-Medium.ttf")
+UI_FONT_LICENSE = os.path.join(UI_FONT_DIR, "NotoSans-OFL.txt")
+UI_FONT_LICENSE_ENTRY = "assets/licenses/NotoSans-OFL.txt"
 JAVA_EXE = os.environ.get("JAVA_EXE", "java")
 UBER_SIGNER = os.environ.get("UBER_SIGNER", os.path.join(ROOT, "tools", "uber-apk-signer.jar"))
 KEYSTORE = os.environ.get("PVZ_KEYSTORE", "")
@@ -76,6 +83,8 @@ TRANSLATABLE_MB_CLASSES = {
 
 # Fonts in data.unity3d to inject full Latin + Vietnamese diacritics into
 TARGET_CJK_FONTS = {"Unifont", "scjskft", "FZKTK", "FZHTK", "cezkzdbs"}
+# scjskft serves Almanac and shop descriptions. cezkzdbs serves names and shop labels.
+READABLE_UI_FONTS = {"scjskft", "cezkzdbs"}
 
 # Internal code/resource/scene/calendar/unicode keys in global-metadata.dat that MUST NEVER be touched
 SKIP_META_EXACT = {
@@ -166,8 +175,12 @@ def load_translations(lang: str) -> dict[str, str]:
     return merged
 
 
+def is_latin_vi_code(code: int) -> bool:
+    return 0x0020 <= code <= 0x024F or 0x1EA0 <= code <= 0x1EFF
+
+
 def inject_latin_vi_into_font(font_bytes: bytes, src_ttf_bytes: bytes) -> tuple[bytes, int]:
-    """Inject crisp Latin + complete Vietnamese diacritic glyphs from PvZ2_VH_Bold.ttf into a CJK TTF."""
+    """Inject Latin and Vietnamese glyphs from a TrueType font into a CJK TTF."""
     f_cn = TTFont(io.BytesIO(font_bytes))
     f_lat = TTFont(io.BytesIO(src_ttf_bytes))
     scale = f_cn["head"].unitsPerEm / f_lat["head"].unitsPerEm
@@ -181,8 +194,7 @@ def inject_latin_vi_into_font(font_bytes: bytes, src_ttf_bytes: bytes) -> tuple[
     extra_punct = {0x2013, 0x2014, 0x2018, 0x2019, 0x201C, 0x201D, 0x2026, 0x00B7, 0x00D7, 0x00F7, 0x00B1, 0x00B0}
     target_codes = [
         code for code in cmap_lat
-        if (0x0020 <= code <= 0x024F)
-        or (0x1EA0 <= code <= 0x1EFF)
+        if is_latin_vi_code(code)
         or (code in extra_punct and code not in cmap_cn)
     ]
 
@@ -217,6 +229,196 @@ def inject_latin_vi_into_font(font_bytes: bytes, src_ttf_bytes: bytes) -> tuple[
     out = io.BytesIO()
     f_cn.save(out)
     return out.getvalue(), injected
+
+
+def render_ui_sdf_glyphs(ui_ttf_bytes: bytes, codes: set[int], point_size: int = 90, padding: int = 9) -> dict[int, tuple]:
+    """Pre-render 8-bit SDF bitmaps and metrics for UI font glyphs at build time."""
+    tt = TTFont(io.BytesIO(ui_ttf_bytes))
+    cmap = tt.getBestCmap()
+    gset = tt.getGlyphSet()
+    hmtx = tt["hmtx"].metrics
+    scale = point_size / tt["head"].unitsPerEm
+    pil_font = ImageFont.truetype(io.BytesIO(ui_ttf_bytes), point_size * 2)
+
+    rendered = {}
+    for code in sorted(codes):
+        gname = cmap.get(code)
+        if not gname:
+            continue
+        adv = hmtx.get(gname, (600, 0))[0] * scale
+        bp = BoundsPen(gset)
+        try:
+            gset[gname].draw(bp)
+        except Exception:
+            bp.bounds = None
+        if not bp.bounds:
+            rendered[code] = (0.0, 0.0, 0.0, 0.0, adv, 0, 0, None)
+            continue
+        x0, y0, x1, y1 = bp.bounds
+        mw = max(1.0, (x1 - x0) * scale)
+        mh = max(1.0, (y1 - y0) * scale)
+        bx = x0 * scale
+        by = y1 * scale
+        rw = int(np.ceil(mw))
+        rh = int(np.ceil(mh))
+
+        # Render 2x supersampled mask with padding border, compute EDT, downsample 2x, flip bottom-up
+        pad2 = padding * 2
+        w2, h2 = rw * 2 + pad2 * 2, rh * 2 + pad2 * 2
+        img = Image.new("L", (w2, h2), 0)
+        draw = ImageDraw.Draw(img)
+        ch = chr(code)
+        bb = pil_font.getbbox(ch, anchor="ls")
+        if bb is None:
+            rendered[code] = (0.0, 0.0, 0.0, 0.0, adv, 0, 0, None)
+            continue
+        draw_x = pad2 - bb[0]
+        draw_y = pad2 - bb[1]
+        draw.text((draw_x, draw_y), ch, fill=255, font=pil_font, anchor="ls")
+        mask = np.array(img) >= 128
+        if not mask.any():
+            rendered[code] = (0.0, 0.0, 0.0, 0.0, adv, 0, 0, None)
+            continue
+        dist = distance_transform_edt(mask) - distance_transform_edt(~mask)
+        sdf2 = np.clip(128.0 + 127.0 * (dist / float(pad2)), 0.0, 255.0).astype(np.uint8)
+        sdf1 = np.array(Image.fromarray(sdf2).resize((rw + padding * 2, rh + padding * 2), Image.BILINEAR))
+        rendered[code] = (mw, mh, bx, by, adv, rw, rh, sdf1[::-1])
+    return rendered
+
+
+def prebake_ui_font_atlas(
+    data: bytes,
+    ui_codes: set[int],
+    rendered_ui: dict[int, tuple],
+    rendered_bold: dict[int, tuple],
+    objs: dict,
+) -> tuple[bytes, int]:
+    """Pre-bake Latin + Vietnamese SDF glyphs into dynamic TMP_FontAsset atlases so runtime never stalls uploading 64MB atlases."""
+    def read_string(offset):
+        length = struct.unpack_from("<I", data, offset)[0]
+        start = offset + 4
+        return data[start:start + length], start + ((length + 3) & ~3)
+
+    name, offset = read_string(28)
+    if name in {b"scjskft SDF", b"scjskft SDF 1", b"fuzhi", b"cezkzdbs SDF"}:
+        rendered_glyphs = rendered_ui
+    elif name in {b"boci", b"guanqianeiwenzi", b"FZKTK SDF"}:
+        rendered_glyphs = rendered_bold
+    else:
+        return data, 0
+
+    version, offset = read_string(offset + 20)
+    _, offset = read_string(offset)
+    mode = struct.unpack_from("<I", data, offset + 12)[0]
+    if version != b"1.1.0" or mode != 1:
+        raise ValueError(f"Unexpected TextMeshPro font layout or atlas mode: {name!r}")
+
+    _, offset = read_string(offset + 20)
+    _, offset = read_string(offset)
+    table_start = offset + 72
+    glyph_count = struct.unpack_from("<I", data, table_start)[0]
+    glyph_start = table_start + 4
+    char_table = glyph_start + glyph_count * 52
+    char_count = struct.unpack_from("<I", data, char_table)[0]
+    char_start = char_table + 4
+    table_end = char_start + char_count * 16
+    if table_end + 4 > len(data):
+        raise ValueError(f"Invalid TextMeshPro font table lengths: {name!r}")
+
+    glyphs = {}
+    max_gid = 0
+    for off in range(glyph_start, char_table, 52):
+        gid = struct.unpack_from("<I", data, off)[0]
+        glyphs[gid] = data[off:off + 52]
+        if gid > max_gid:
+            max_gid = gid
+
+    kept_chars = []
+    used_glyphs = set()
+    retired_glyphs = set()
+    for off in range(char_start, table_end, 16):
+        element, code, gid = struct.unpack_from("<III", data, off)
+        if element != 1 or gid not in glyphs:
+            raise ValueError(f"Invalid TextMeshPro character in {name!r}: U+{code:04X}")
+        if code in ui_codes:
+            retired_glyphs.add(gid)
+        else:
+            used_glyphs.add(gid)
+            kept_chars.append(data[off:off + 16])
+
+    for gid in retired_glyphs - used_glyphs:
+        del glyphs[gid]
+
+    tail = data[table_end:]
+    tex_pid = struct.unpack_from("<I", tail, 8)[0]
+    used_cnt = struct.unpack_from("<I", tail, 28)[0]
+    used_rects = [struct.unpack_from("<4i", tail, 32 + i * 16) for i in range(used_cnt)]
+    free_off = 32 + used_cnt * 16
+    free_cnt = struct.unpack_from("<I", tail, free_off)[0]
+    free_rects = [struct.unpack_from("<4i", tail, free_off + 4 + i * 16) for i in range(free_cnt)]
+    after_free = bytearray(tail[free_off + 4 + free_cnt * 16:])
+
+    tex_obj = objs[("sharedassets1.assets", tex_pid)]
+    tex_d = tex_obj.read()
+    arr = np.frombuffer(tex_d.image_data, dtype=np.uint8).reshape((tex_d.m_Height, tex_d.m_Width)).copy()
+    if name == b"FZKTK SDF" and tex_d.m_Width == 1024 and tex_d.m_Height == 1024:
+        expanded = np.zeros((2048, 2048), dtype=np.uint8)
+        expanded[:1024, :1024] = arr
+        arr = expanded
+        tex_d.m_Width = 2048
+        tex_d.m_Height = 2048
+        tex_d.m_CompleteImageSize = 2048 * 2048
+        for a_off in (96, 100, 188, 192):
+            struct.pack_into("<I", after_free, a_off, 2048)
+        free_rects.append((0, 1024, 2047, 1023))
+
+    # Pick largest free rect in atlas Texture2D
+    best_idx = max(range(len(free_rects)), key=lambda i: free_rects[i][2] * free_rects[i][3])
+    fx, fy, fw, fh = free_rects[best_idx]
+
+    pad = 9
+    gap = pad * 2 + 2
+    cx, cy, row_h = fx + pad + 2, fy + pad + 2, 0
+    baked = 0
+    for code, (mw, mh, bx, by, adv, rw, rh, sdf_patch) in rendered_glyphs.items():
+        gid = max_gid + 1
+        max_gid = gid
+        if sdf_patch is None:
+            glyphs[gid] = struct.pack("<I5f4ifiI", gid, 0.0, 0.0, 0.0, 0.0, adv, 0, 0, 0, 0, 1.0, 0, 0)
+        else:
+            if cx + rw + gap > fx + fw:
+                cx = fx + pad + 2
+                cy += row_h + gap
+                row_h = 0
+            if cy + rh + gap > fy + fh:
+                raise RuntimeError(f"Atlas {name!r} out of free rect space while pre-baking U+{code:04X}")
+            arr[cy - pad : cy + rh + pad, cx - pad : cx + rw + pad] = sdf_patch
+            glyphs[gid] = struct.pack("<I5f4ifiI", gid, mw, mh, bx, by, adv, cx, cy, rw, rh, 1.0, 0, 0)
+            used_rects.append((cx, cy, rw, rh))
+            cx += rw + gap
+            if rh > row_h:
+                row_h = rh
+        kept_chars.append(struct.pack("<IIIf", 1, code, gid, 1.0))
+        baked += 1
+
+    # Shrink used free_rect to remaining top strip
+    next_y = cy + row_h + gap
+    free_rects[best_idx] = (fx, next_y, fw, max(0, fy + fh - next_y))
+
+    tex_d.image_data = arr.tobytes()
+    tex_d.save()
+
+    tables = (
+        struct.pack("<I", len(glyphs)) + b"".join(glyphs.values())
+        + struct.pack("<I", len(kept_chars)) + b"".join(kept_chars)
+    )
+    new_tail = (
+        tail[:28]
+        + struct.pack("<I", len(used_rects)) + b"".join(struct.pack("<4i", *r) for r in used_rects)
+        + struct.pack("<I", len(free_rects)) + b"".join(struct.pack("<4i", *r) for r in free_rects)
+        + bytes(after_free)
+    )
+    return data[:table_start] + tables + new_tail, baked
 
 
 def splice_framed_strings(data: bytes, tr_bytes: dict[bytes, bytes], max_klen: int) -> tuple[bytes, int]:
@@ -320,7 +522,61 @@ def patch_metadata(orig_meta: bytes, tr: dict[str, str], lang: str) -> bytes:
     return bytes(out)
 
 
-def patch_bundle(orig_bundle: bytes, tr: dict[str, str], lang: str) -> bytes:
+# Level 2 challenge-card captions share a 200 x 50 design area in Gacha 0.60.0.
+MINIGAME_CAPTIONS = {5923, 5930, 5932, 5963, 5983, 5984, 5987, 6003, 6006, 6018}
+
+
+def fit_minigame_caption(obj):
+    tree = obj.read_typetree()
+    size = tree["m_SizeDelta"]
+    if size["x"] != 200 or size["y"] != 50:
+        return False
+    # Keep the caption's footprint while giving the translated text more room.
+    factor = 0.72
+    for axis in ("x", "y"):
+        size[axis] /= factor
+        tree["m_LocalScale"][axis] *= factor
+    obj.save_typetree(tree)
+    return True
+
+
+# TMPro 3.x in the 0.60.0 credits, seed chooser and Almanac scenes.
+LONG_TEXT_PANELS = {"level1": {1306}, "level2": {6050, 6056}, "level4": {59, 60},
+                    "level9": {570, 571, 572}, "level10": {329, 330, 331}}
+
+
+# One-line title areas in the 0.60.0 scenes.
+UI_TITLE_MINIMUMS = {
+    ("level1", 1296): 12.0,  # Pause middle difficulty button ('Bình Thường').
+    ("level1", 1308): 14.0,  # Seed selection plant name.
+    ("level9", 573): 14.0,   # Almanac plant name.
+    ("level10", 332): 14.0,  # Almanac zombie name.
+    ("level11", 170): 22.0,  # Selected shop item.
+    **{("level11", path_id): 12.0 for path_id in range(157, 163)},
+}
+
+
+def fit_text_panel(raw: bytes, minimum_size: float, *, single_line: bool = False) -> bytes:
+    text_length = struct.unpack_from("<I", raw, 88)[0]
+    after_text = 92 + ((text_length + 3) & ~3)
+    # Validate the serialized TMP 3.x layout before changing auto-size and wrapping.
+    size, base, weight, auto, minimum, maximum = struct.unpack_from("<ffIIff", raw, after_text + 192)
+    if not (minimum_size <= size == base <= 72 and weight == 400
+            and auto == 0 and minimum == 18 and maximum == 72):
+        raise ValueError("Unexpected TextMeshPro font layout in a localized text panel")
+    fitted = bytearray(raw)
+    struct.pack_into("<Iff", fitted, after_text + 204, 1, minimum_size, size)
+    if single_line:
+        wrapping_offset = after_text + 256
+        if struct.unpack_from("<I", raw, wrapping_offset)[0] != 1:
+            raise ValueError("Unexpected TextMeshPro wrapping mode in a localized title")
+        struct.pack_into("<I", fitted, wrapping_offset, 0)
+    return bytes(fitted)
+
+
+def patch_bundle(
+    orig_bundle: bytes, tr: dict[str, str], lang: str, *, fit_titles: bool = True
+) -> bytes:
     t0 = time.time()
     env = UnityPy.load(io.BytesIO(orig_bundle))
 
@@ -335,12 +591,39 @@ def patch_bundle(orig_bundle: bytes, tr: dict[str, str], lang: str) -> bytes:
             if os.path.exists(png_path):
                 tex_by_key[(info["file"], info["path_id"])] = (slug, png_path)
 
-    src_ttf_bytes = open(FONT_TTF, "rb").read()
+    with open(FONT_TTF, "rb") as src_ttf:
+        src_ttf_bytes = src_ttf.read()
+    with open(UI_FONT_TTF, "rb") as ui_ttf:
+        ui_ttf_bytes = ui_ttf.read()
+    with TTFont(io.BytesIO(ui_ttf_bytes)) as ui_font:
+        ui_cmap = ui_font.getBestCmap()
+        ui_codes = {code for code in ui_cmap if is_latin_vi_code(code)}
+        extra_punct = {0x2013, 0x2014, 0x2018, 0x2019, 0x201C, 0x201D, 0x2026, 0x00B7, 0x00D7, 0x00F7, 0x00B1, 0x00B0, 0x2193}
+        used_chars = {ord(ch) for v in tr.values() for ch in v} | set(range(0x20, 0x7F))
+        bake_codes = {c for c in used_chars if c in ui_cmap and (is_latin_vi_code(c) or c in extra_punct)}
+    rendered_ui = render_ui_sdf_glyphs(ui_ttf_bytes, bake_codes)
+    with TTFont(io.BytesIO(src_ttf_bytes)) as src_font:
+        src_cmap = src_font.getBestCmap()
+        bake_codes_bold = {c for c in used_chars if c in src_cmap and (is_latin_vi_code(c) or c in extra_punct)}
+    rendered_bold = render_ui_sdf_glyphs(src_ttf_bytes, bake_codes_bold)
+    print(f"  [Font atlas] Pre-rendered {len(rendered_ui)} UI + {len(rendered_bold)} Bold Latin/VI SDF glyphs")
     tr_b = {k.encode("utf-8"): v.encode("utf-8") for k, v in tr.items()}
     max_klen = max((len(k) for k in tr_b), default=0)
 
+    # Pre-index MonoScripts & GameObject names in a fast pre-pass so MonoBehaviour matching works for ASCII too
+    objs = {(o.assets_file.name, o.path_id): o for o in env.objects}
+    script_cls_cache = {}
+    for o in env.objects:
+        if o.type.name == "MonoScript":
+            sc = o.read()
+            ns = getattr(sc, "m_Namespace", "") or ""
+            cls = getattr(sc, "m_ClassName", "") or ""
+            script_cls_cache[(o.assets_file.name, o.path_id)] = f"{ns}.{cls}".lstrip(".")
+
     font_n = 0
     tex_n = 0
+    sprite_n = 0
+    rt_n = 0
     mb_objs = 0
     mb_sites = 0
 
@@ -355,7 +638,8 @@ def patch_bundle(orig_bundle: bytes, tr: dict[str, str], lang: str) -> bytes:
                 if font_bytes and len(font_bytes) > 100:
                     idx = raw_data.find(font_bytes[:16])
                     if idx >= 4:
-                        new_font_bytes, cnt = inject_latin_vi_into_font(font_bytes, src_ttf_bytes)
+                        glyph_source = ui_ttf_bytes if name in READABLE_UI_FONTS else src_ttf_bytes
+                        new_font_bytes, cnt = inject_latin_vi_into_font(font_bytes, glyph_source)
                         header = raw_data[: idx - 4]
                         old_pad = (4 - len(font_bytes) % 4) % 4
                         tail = raw_data[idx + len(font_bytes) + old_pad :]
@@ -375,20 +659,126 @@ def patch_bundle(orig_bundle: bytes, tr: dict[str, str], lang: str) -> bytes:
                 d.image = img
                 d.save()
                 tex_n += 1
+        elif tn == "Sprite":
+            tt = o.read_typetree()
+            rd = tt.get("m_RD", {})
+            tex = rd.get("texture", {})
+            fid, pid = tex.get("m_FileID", 0), tex.get("m_PathID", 0)
+            af = o.assets_file.name if fid == 0 else (o.assets_file.externals[fid - 1].name.split("/")[-1] if 0 < fid <= len(o.assets_file.externals) else "")
+            if (af, pid) in tex_by_key:
+                tr_rect = rd.get("textureRect", {})
+                mr = tt["m_Rect"]
+                vd = rd["m_VertexData"]
+                vc = vd.get("m_VertexCount", 0)
+                trimmed = abs(tr_rect.get("width", 0) - mr["width"]) > 0.5 or abs(tr_rect.get("height", 0) - mr["height"]) > 0.5
+                if vc != 4 or trimmed:
+                    ch = [(c["stream"], c["offset"], c["format"], c["dimension"]) for c in vd.get("m_Channels", []) if c["dimension"] > 0]
+                    assert ch == [(0, 0, 0, 3), (1, 0, 0, 2)], f"Unexpected sprite channels on {o.assets_file.name}#{o.path_id}: {ch}"
+                    assert not tt.get("m_SpriteAtlas", {}).get("m_PathID"), f"SpriteAtlas unexpected on {o.assets_file.name}#{o.path_id}"
+                    rw, rh = mr["width"], mr["height"]
+                    px, py = tt["m_Pivot"]["x"], tt["m_Pivot"]["y"]
+                    ppu = tt["m_PixelsToUnits"]
+                    x0 = -rw * px / ppu
+                    x1 = rw * (1.0 - px) / ppu
+                    y0 = -rh * py / ppu
+                    y1 = rh * (1.0 - py) / ppu
+                    vd["m_VertexCount"] = 4
+                    vd["m_DataSize"] = struct.pack("<12f", x0, y1, 0.0, x1, y0, 0.0, x1, y1, 0.0, x0, y0, 0.0) + (b"\x00" * 32)
+                    rd["m_IndexBuffer"] = struct.pack("<6H", 3, 0, 1, 2, 1, 0)
+                    rd["m_SubMeshes"] = [{
+                        "firstByte": 0, "indexCount": 6, "topology": 0, "baseVertex": 0,
+                        "firstVertex": 0, "vertexCount": 4,
+                        "localAABB": {"m_Center": {"x": 0.0, "y": 0.0, "z": 0.0}, "m_Extent": {"x": 0.0, "y": 0.0, "z": 0.0}},
+                    }]
+                    rd["textureRect"] = {"x": mr["x"], "y": mr["y"], "width": rw, "height": rh}
+                    rd["textureRectOffset"] = {"x": 0.0, "y": 0.0}
+                    o.save_typetree(tt)
+                    sprite_n += 1
+        elif (tn == "RectTransform" and o.assets_file.name == "level2"
+              and o.path_id in MINIGAME_CAPTIONS and os.path.isfile(manifest_path)):
+            rt_n += int(fit_minigame_caption(o))
+        elif tn == "RectTransform" and o.assets_file.name == "level0":
+            if o.path_id in (427, 429):
+                tt = o.read_typetree()
+                tt["m_AnchoredPosition"]["x"] = -76.0 if o.path_id == 429 else 202.0
+                o.save_typetree(tt)
+                rt_n += 1
+        elif tn == "RectTransform" and o.assets_file.name == "level1":
+            # Prevent overlaps: bottom-center Difficulty (#1079/#1053) vs version label (#1040),
+            # and Pause Tombstone 'Độ khó hiện tại:' (#1106) vs current difficulty value (#1071).
+            if o.path_id in (1053, 1079, 1071, 1106):
+                tt = o.read_typetree()
+                if o.path_id == 1079:
+                    tt["m_AnchoredPosition"]["x"] = -66.0
+                elif o.path_id == 1053:
+                    tt["m_AnchoredPosition"]["x"] = -42.0
+                elif o.path_id == 1106:
+                    tt["m_AnchoredPosition"]["x"] = -68.0
+                elif o.path_id == 1071:
+                    tt["m_AnchoredPosition"]["x"] = 112.0
+                o.save_typetree(tt)
+                rt_n += 1
+        elif tn == "RectTransform" and o.assets_file.name == "level2":
+            if o.path_id in (5749, 5755, 5765, 5772):
+                tt = o.read_typetree()
+                if o.path_id == 5772:
+                    tt["m_AnchoredPosition"]["x"] = 270.0
+                elif o.path_id == 5765:
+                    tt["m_AnchoredPosition"]["x"] = 135.0
+                    tt["m_AnchoredPosition"]["y"] = -62.0
+                elif o.path_id == 5749:
+                    tt["m_AnchoredPosition"]["x"] = 95.0
+                    tt["m_AnchoredPosition"]["y"] = -152.0
+                elif o.path_id == 5755:
+                    tt["m_AnchoredPosition"]["x"] = 15.0
+                    tt["m_AnchoredPosition"]["y"] = -214.0
+                o.save_typetree(tt)
+                rt_n += 1
+        elif tn == "RectTransform" and o.assets_file.name == "level3" and o.path_id == 48:
+            tt = o.read_typetree()
+            tt["m_AnchoredPosition"]["y"] = -2.62
+            o.save_typetree(tt)
+            rt_n += 1
+        elif tn == "RectTransform" and o.assets_file.name == "level4" and o.path_id in (51, 53, 54):
+            tt = o.read_typetree()
+            if o.path_id == 51:
+                tt["m_SizeDelta"]["x"] = 560.0
+            elif o.path_id == 53:
+                tt["m_SizeDelta"]["x"] = 580.0
+                tt["m_AnchoredPosition"]["y"] = -1.75
+            elif o.path_id == 54:
+                tt["m_AnchoredPosition"]["y"] = -4.70
+            o.save_typetree(tt)
+            rt_n += 1
         elif tn == "MonoBehaviour":
             raw = o.get_raw_data()
-            if not any(b in raw for b in (b"\xe4", b"\xe5", b"\xe6", b"\xe7", b"\xe8", b"\xe9")):
+            if len(raw) < 28:
                 continue
-            cls = script_cls(o)
+            sfid, spid = struct.unpack_from("<iq", raw, 16)
+            saf = o.assets_file.name if sfid == 0 else (o.assets_file.externals[sfid - 1].name.split("/")[-1] if 0 < sfid <= len(o.assets_file.externals) else "")
+            cls = script_cls_cache.get((saf, spid), "")
+            if cls == "TMPro.TMP_FontAsset":
+                new_raw, baked = prebake_ui_font_atlas(raw, ui_codes, rendered_ui, rendered_bold, objs)
+                if baked:
+                    o.set_raw_data(new_raw)
+                    print(f"  [Font atlas] Pre-baked {baked} Latin/VI SDF glyphs into {o.assets_file.name}#{o.path_id}")
+                continue
             if cls not in TRANSLATABLE_MB_CLASSES:
                 continue
             new_raw, hits = splice_framed_strings(raw, tr_b, max_klen)
-            if hits:
+            if (cls == "TMPro.TextMeshProUGUI" and os.path.isfile(manifest_path)
+                    and o.path_id in LONG_TEXT_PANELS.get(o.assets_file.name, ())):
+                new_raw = fit_text_panel(new_raw, 7.0)
+            if fit_titles and cls in ("TMPro.TextMeshProUGUI", "TMPro.TextMeshPro"):
+                minimum = UI_TITLE_MINIMUMS.get((o.assets_file.name, o.path_id))
+                if minimum is not None:
+                    new_raw = fit_text_panel(new_raw, minimum, single_line=True)
+            if hits or new_raw != raw:
                 o.set_raw_data(new_raw)
                 mb_objs += 1
                 mb_sites += hits
 
-    print(f"  [Bundle {lang.upper()}] fonts={font_n}, textures={tex_n}, MB_objs={mb_objs}, MB_sites={mb_sites}")
+    print(f"  [Bundle {lang.upper()}] fonts={font_n}, textures={tex_n}, sprites_unclipped={sprite_n}, hud_rts={rt_n}, MB_objs={mb_objs}, MB_sites={mb_sites}")
     out_bytes = env.file.save(packer="lz4")
     print(f"  [Bundle {lang.upper()}] saved LZ4 bundle ({len(out_bytes):,} bytes) in {time.time() - t0:.1f}s")
     return out_bytes
@@ -398,9 +788,16 @@ def sign_apk(unsigned_apk: str, final_apk: str):
     sign_dir = os.path.join(WORK, "sign_tmp")
     shutil.rmtree(sign_dir, ignore_errors=True)
     os.makedirs(sign_dir, exist_ok=True)
-    cmd = [JAVA_EXE, "-jar", UBER_SIGNER, "-a", unsigned_apk, "--skipZipAlign", "-o", sign_dir]
-    if KEYSTORE:
-        cmd.extend(["--ks", KEYSTORE, "--ksAlias", KS_ALIAS, "--ksPass", KS_PASS, "--ksKeyPass", KS_PASS])
+    cmd = [
+        JAVA_EXE, "-jar", UBER_SIGNER,
+        "-a", unsigned_apk,
+        "--ks", KEYSTORE,
+        "--ksAlias", KS_ALIAS,
+        "--ksPass", KS_PASS,
+        "--ksKeyPass", KS_PASS,
+        "--skipZipAlign",
+        "-o", sign_dir,
+    ]
     res = subprocess.run(cmd, capture_output=True, text=True)
     if res.returncode != 0:
         raise RuntimeError(f"Signing failed:\n{res.stdout}\n{res.stderr}")
@@ -477,7 +874,7 @@ def build_edition(lang: str):
             BOOT_ENTRY: boot,
             APPGUID_ENTRY: app_guid.encode("utf-8"),
         })
-        final_apk = os.path.join(OUTPUT, "PvZ-Gacha-0.60.0-CN-Raw-B.0.1.apk")
+        final_apk = os.path.join(OUTPUT, "PvZ-Gacha-0.60.0-CN-Raw-B.0.2.apk")
         sign_apk(unsigned, final_apk)
         return
 
@@ -494,16 +891,18 @@ def build_edition(lang: str):
     print(f"  [GUID] unity_app_guid: {orig_guid} -> {app_guid} | app_name={app_title!r}")
 
     unsigned = os.path.join(WORK, f"unsigned_{lang}.apk")
+    with open(UI_FONT_LICENSE, "rb") as license_file:
+        licenses = {UI_FONT_LICENSE_ENTRY: license_file.read()}
     replaced = repack_apk(ORIG_APK, unsigned, {
         BUNDLE_ENTRY: patched_bundle,
         META_ENTRY: patched_meta,
         BOOT_ENTRY: boot,
         APPGUID_ENTRY: app_guid.encode("utf-8"),
         "resources.arsc": patched_arsc,
-    })
+    }, additions=licenses)
     print(f"  [Repack] replaced: {replaced}")
     label = "VI" if lang == "vi" else "EN"
-    final_apk = os.path.join(OUTPUT, f"PvZ-Gacha-0.60.0-{label}-B.0.1.apk")
+    final_apk = os.path.join(OUTPUT, f"PvZ-Gacha-0.60.0-{label}-B.1.10.apk")
     sign_apk(unsigned, final_apk)
 
 

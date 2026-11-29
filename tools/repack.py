@@ -17,7 +17,13 @@ def _is_old_sig(name: str) -> bool:
     return base == "MANIFEST.MF" or base.endswith((".SF", ".RSA", ".DSA"))
 
 
-def repack_apk(src_apk: str, out_apk: str, replacements: dict[str, bytes] | None = None) -> list[str]:
+def repack_apk(
+    src_apk: str,
+    out_apk: str,
+    replacements: dict[str, bytes] | None = None,
+    *,
+    additions: dict[str, bytes] | None = None,
+) -> list[str]:
     replacements = replacements or {}
     replaced = []
     with zipfile.ZipFile(src_apk, "r") as zin, zipfile.ZipFile(out_apk, "w") as zout:
@@ -42,4 +48,8 @@ def repack_apk(src_apk: str, out_apk: str, replacements: dict[str, bytes] | None
                 pad = (align - (offset + 30 + nlen) % align) % align
                 zi.extra = b"\x00" * pad
             zout.writestr(zi, data)
+        for name, data in (additions or {}).items():
+            if name in zout.NameToInfo:
+                raise ValueError(f"APK entry already exists: {name}")
+            zout.writestr(name, data, compress_type=zipfile.ZIP_DEFLATED)
     return replaced
