@@ -1,4 +1,4 @@
-"""Generate localized EN and VI UI & Comic SFX Texture2Ds (50 assets each) for PvZ Gacha v0.60.0.
+"""Generate 64 EN and VI UI and SFX texture inputs for PvZ Gacha v0.60.0.
 
 Reads work/orig_ui_textures/<slug>.png + work/ui_texture_manifest.json,
 surgically inpaints/reconstructs baked CJK regions using scipy.ndimage harmonic diffusion
@@ -6,22 +6,29 @@ to preserve stone bevels, woodgrain, cards, skulls, leaves, and sunflower petals
 renders crisp stylized typography with PvZ2_VH_Bold.ttf / Segoe UI Bold,
 and outputs exact-size PNGs to work/localized_textures_{en,vi}/ + visual contact sheets.
 """
+import hashlib
+import io
 import json
 import math
 import os
 import shutil
 import sys
+import zipfile
 from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont
 import numpy as np
 from scipy import ndimage
+import UnityPy
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 WORK = os.path.join(ROOT, "work")
 ORIG_DIR = os.path.join(WORK, "orig_ui_textures")
 MANIFEST_PATH = os.path.join(WORK, "ui_texture_manifest.json")
+REFERENCE_MANIFEST = os.path.join(os.path.dirname(__file__), "ui_texture_manifest.json")
+SOURCE_APK = os.environ.get("PVZ_ORIG_APK", os.path.join(ROOT, "source", "PvZ_Gacha_0.60.0_Official.apk"))
+SOURCE_SHA256 = "f723a4726a3f32a03d85f52bb75d7b1fb08d0508a74e9b86bfeaeb727ffe0f6b"
 PREVIEW_DIR = os.path.join(WORK, "tex_preview")
 
-FONT_PVZ = r"D:\Torotic\PC\PVZ\pvz-hybrid-classic-workspace\tools\PvZ2_VH_Bold.ttf"
+FONT_PVZ = os.environ.get("PVZ_FONT_TTF", os.path.join(ROOT, "tools", "PvZ2_VH_Bold.ttf"))
 FONT_SANS = r"C:\Windows\Fonts\segoeuib.ttf"
 if not os.path.exists(FONT_SANS):
     FONT_SANS = r"C:\Windows\Fonts\arialbd.ttf"
@@ -411,22 +418,26 @@ def gen_seed_packets_and_mats(lang: str):
     for slug in (*card_slugs, "lawn_day_mat", "lawn_night_mat"):
         original = load_orig(slug)
         result = original.copy()
-        if lang == "vi" and slug in card_slugs:
+        if slug in card_slugs:
             # The publisher's name occupies only the narrow strip above the card art.
             strip = original.crop((4, 2, 5, 12)).resize((92, 10))
             result.paste(strip, (4, 2))
             mean_lum = np.asarray(strip.convert("L")).mean()
             fill_col = (255, 236, 230, 255) if mean_lum < 115 else (28, 42, 24, 255)
-            label_txt = "HẠT GIỐNG ZOMBIE" if slug == "card_zombie" else "HẠT GIỐNG CÂY CỎ"
+            if lang == "en":
+                label_txt = "ZOMBIE SEEDS" if slug == "card_zombie" else "PLANT SEEDS"
+            else:
+                label_txt = "HẠT GIỐNG ZOMBIE" if slug == "card_zombie" else "HẠT GIỐNG CÂY CỎ"
             d = ImageDraw.Draw(result)
             font = fit_text(d, label_txt, FONT_SANS, 88, 9, max_size=8, min_size=6)
             d.text((50, 7), label_txt, font=font, anchor="mm", fill=fill_col)
-        elif lang == "vi" and slug.startswith("lawn_"):
+        else:
             # Sample intact mat fibres from the same row to preserve day/night lighting.
             result.paste(original.crop((169, 357, 171, 405)).resize((17, 48)), (152, 357))
             ink = original.getpixel((158, 380))
             label = Image.new("RGBA", (52, 15))
-            ImageDraw.Draw(label).text((26, 7), "MỜI VÀO", font=get_font(FONT_SANS, 10),
+            label_txt = "WELCOME" if lang == "en" else "MỜI VÀO"
+            ImageDraw.Draw(label).text((26, 7), label_txt, font=get_font(FONT_SANS, 10),
                                        anchor="mm", fill=ink)
             result.alpha_composite(label.transpose(Image.Transpose.ROTATE_90), (153, 355))
         save_loc(lang, slug, result, original.size)
@@ -990,8 +1001,36 @@ def generate_for_lang(lang: str, manifest: dict):
     print(f"  [OK] {len(slugs)}/{len(slugs)} textures saved + contact sheets in work/tex_preview/")
 
 
+def prepare_original_textures():
+    manifest_path = MANIFEST_PATH if os.path.isfile(MANIFEST_PATH) else REFERENCE_MANIFEST
+    with open(manifest_path, encoding="utf-8") as source:
+        manifest = json.load(source)
+    missing = {(entry["file"], entry["path_id"]): slug for slug, entry in manifest.items()
+               if not os.path.isfile(os.path.join(ORIG_DIR, f"{slug}.png"))}
+    if missing:
+        digest = hashlib.sha256()
+        with open(SOURCE_APK, "rb") as source:
+            for chunk in iter(lambda: source.read(1024 * 1024), b""):
+                digest.update(chunk)
+        if digest.hexdigest() != SOURCE_SHA256:
+            raise ValueError("The texture manifest requires the official Gacha 0.60.0 APK")
+        with zipfile.ZipFile(SOURCE_APK) as apk:
+            bundle = UnityPy.load(io.BytesIO(apk.read("assets/bin/Data/data.unity3d")))
+        os.makedirs(ORIG_DIR, exist_ok=True)
+        for obj in bundle.objects:
+            key = (obj.assets_file.name, obj.path_id)
+            if obj.type.name == "Texture2D" and key in missing:
+                slug = missing.pop(key)
+                obj.read().image.convert("RGBA").save(os.path.join(ORIG_DIR, f"{slug}.png"))
+        if missing:
+            raise ValueError(f"Missing original textures: {sorted(missing.values())}")
+    if manifest_path != MANIFEST_PATH:
+        shutil.copyfile(manifest_path, MANIFEST_PATH)
+    return manifest
+
+
 def main():
-    manifest = json.load(open(MANIFEST_PATH, encoding="utf-8"))
+    manifest = prepare_original_textures()
     arg = sys.argv[1].lower() if len(sys.argv) > 1 else "all"
     langs = ["vi", "en"] if arg == "all" else [arg]
     for lang in langs:

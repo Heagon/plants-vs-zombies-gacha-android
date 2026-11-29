@@ -1,0 +1,514 @@
+{
+  "splash_notice_orig": {
+    "file": "globalgamemanagers.assets",
+    "path_id": 29,
+    "name": "未标题-2",
+    "w": 2048,
+    "h": 1365,
+    "fmt": "50"
+  },
+  "menu_woodsign_hi": {
+    "file": "sharedassets0.assets",
+    "path_id": 7,
+    "name": "木牌2",
+    "w": 1024,
+    "h": 2048,
+    "fmt": "50"
+  },
+  "menu_woodsign": {
+    "file": "sharedassets0.assets",
+    "path_id": 8,
+    "name": "木牌",
+    "w": 1024,
+    "h": 2048,
+    "fmt": "50"
+  },
+  "menu_adventure_hi": {
+    "file": "sharedassets0.assets",
+    "path_id": 13,
+    "name": "SelectorScreen_StartAdventure_Highlight",
+    "w": 331,
+    "h": 146,
+    "fmt": "50"
+  },
+  "menu_minigames_hi": {
+    "file": "sharedassets0.assets",
+    "path_id": 15,
+    "name": "SelectorScreen_Survival_highlight",
+    "w": 313,
+    "h": 133,
+    "fmt": "50"
+  },
+  "menu_guide_icon_hi": {
+    "file": "sharedassets0.assets",
+    "path_id": 26,
+    "name": "游戏说明图标2",
+    "w": 291,
+    "h": 304,
+    "fmt": "50"
+  },
+  "menu_adventure_ifa_hi": {
+    "file": "sharedassets0.assets",
+    "path_id": 27,
+    "name": "SelectorScreen_StartAdventure_ButtonBpng",
+    "w": 331,
+    "h": 146,
+    "fmt": "50"
+  },
+  "menu_adventure_ifa": {
+    "file": "sharedassets0.assets",
+    "path_id": 29,
+    "name": "SelectorScreen_StartAdventure_ButtonA",
+    "w": 331,
+    "h": 146,
+    "fmt": "50"
+  },
+  "options_menuback": {
+    "file": "sharedassets0.assets",
+    "path_id": 30,
+    "name": "options_menuback",
+    "w": 423,
+    "h": 498,
+    "fmt": "50"
+  },
+  "menu_limited_gacha": {
+    "file": "sharedassets0.assets",
+    "path_id": 32,
+    "name": "限定抽卡1",
+    "w": 313,
+    "h": 133,
+    "fmt": "50"
+  },
+  "menu_almanac_hi": {
+    "file": "sharedassets0.assets",
+    "path_id": 35,
+    "name": "SelectorScreen_AlmanacHighlight",
+    "w": 99,
+    "h": 99,
+    "fmt": "50"
+  },
+  "menu_limited_gacha_hi": {
+    "file": "sharedassets0.assets",
+    "path_id": 36,
+    "name": "限定抽卡2",
+    "w": 313,
+    "h": 133,
+    "fmt": "50"
+  },
+  "menu_guide_icon": {
+    "file": "sharedassets0.assets",
+    "path_id": 41,
+    "name": "游戏说明图标",
+    "w": 291,
+    "h": 304,
+    "fmt": "50"
+  },
+  "menu_adventure": {
+    "file": "sharedassets0.assets",
+    "path_id": 44,
+    "name": "SelectorScreen_StartAdventure_Button1",
+    "w": 331,
+    "h": 146,
+    "fmt": "50"
+  },
+  "menu_delete_save": {
+    "file": "sharedassets0.assets",
+    "path_id": 45,
+    "name": "cundangshan",
+    "w": 198,
+    "h": 204,
+    "fmt": "50"
+  },
+  "menu_almanac": {
+    "file": "sharedassets0.assets",
+    "path_id": 46,
+    "name": "SelectorScreen_Almanac",
+    "w": 99,
+    "h": 99,
+    "fmt": "50"
+  },
+  "menu_logo": {
+    "file": "sharedassets0.assets",
+    "path_id": 49,
+    "name": "Logo",
+    "w": 2048,
+    "h": 979,
+    "fmt": "50"
+  },
+  "menu_bg_right_tombstone": {
+    "file": "sharedassets0.assets",
+    "path_id": 52,
+    "name": "SelectorScreen_BG_Right",
+    "w": 1105,
+    "h": 560,
+    "fmt": "50"
+  },
+  "menu_minigames": {
+    "file": "sharedassets0.assets",
+    "path_id": 58,
+    "name": "SelectorScreen_Survival_button",
+    "w": 313,
+    "h": 133,
+    "fmt": "50"
+  },
+  "battle_cancel_pick": {
+    "file": "sharedassets1.assets",
+    "path_id": 335,
+    "name": "SeedBank 22",
+    "w": 616,
+    "h": 87,
+    "fmt": "50"
+  },
+  "battle_start_ready": {
+    "file": "sharedassets1.assets",
+    "path_id": 405,
+    "name": "StartReady",
+    "w": 300,
+    "h": 133,
+    "fmt": "50"
+  },
+  "battle_start_plant": {
+    "file": "sharedassets1.assets",
+    "path_id": 407,
+    "name": "StartPlant",
+    "w": 300,
+    "h": 133,
+    "fmt": "50"
+  },
+  "battle_zombies_won": {
+    "file": "sharedassets1.assets",
+    "path_id": 475,
+    "name": "ZombiesWon",
+    "w": 564,
+    "h": 468,
+    "fmt": "50"
+  },
+  "battle_final_wave": {
+    "file": "sharedassets1.assets",
+    "path_id": 749,
+    "name": "FinalWave",
+    "w": 341,
+    "h": 80,
+    "fmt": "50"
+  },
+  "battle_start_set": {
+    "file": "sharedassets1.assets",
+    "path_id": 799,
+    "name": "StartSet",
+    "w": 300,
+    "h": 133,
+    "fmt": "50"
+  },
+  "battle_repick_last_hi": {
+    "file": "sharedassets1.assets",
+    "path_id": 872,
+    "name": "xinzeng10 拷贝2",
+    "w": 349,
+    "h": 100,
+    "fmt": "50"
+  },
+  "battle_repick_last": {
+    "file": "sharedassets1.assets",
+    "path_id": 1184,
+    "name": "xinzeng10",
+    "w": 349,
+    "h": 100,
+    "fmt": "50"
+  },
+  "diff_sheet": {
+    "file": "sharedassets2.assets",
+    "path_id": 2,
+    "name": "难度",
+    "w": 2048,
+    "h": 2048,
+    "fmt": "50"
+  },
+  "diff_easy": {
+    "file": "sharedassets2.assets",
+    "path_id": 9,
+    "name": "难度2",
+    "w": 1558,
+    "h": 630,
+    "fmt": "50"
+  },
+  "snow_map_bg": {
+    "file": "sharedassets2.assets",
+    "path_id": 16,
+    "name": "7798655BDB99B8D883794A8FAF0484FE",
+    "w": 1240,
+    "h": 697,
+    "fmt": "50"
+  },
+  "diff_normal": {
+    "file": "sharedassets2.assets",
+    "path_id": 17,
+    "name": "难度1",
+    "w": 1549,
+    "h": 599,
+    "fmt": "50"
+  },
+  "diff_hard": {
+    "file": "sharedassets2.assets",
+    "path_id": 19,
+    "name": "难度3",
+    "w": 1425,
+    "h": 678,
+    "fmt": "50"
+  },
+  "guide_drop_rates": {
+    "file": "sharedassets3.assets",
+    "path_id": 2,
+    "name": "游戏说明",
+    "w": 800,
+    "h": 600,
+    "fmt": "50"
+  },
+  "splash_notice_btn": {
+    "file": "sharedassets5.assets",
+    "path_id": 2,
+    "name": "未标题-32",
+    "w": 2048,
+    "h": 1365,
+    "fmt": "50"
+  },
+  "almanac_view_plants_hi": {
+    "file": "sharedassets8.assets",
+    "path_id": 3,
+    "name": "查看植物2",
+    "w": 156,
+    "h": 42,
+    "fmt": "50"
+  },
+  "almanac_view_plants": {
+    "file": "sharedassets8.assets",
+    "path_id": 4,
+    "name": "查看植物",
+    "w": 156,
+    "h": 42,
+    "fmt": "50"
+  },
+  "almanac_view_zombies": {
+    "file": "sharedassets8.assets",
+    "path_id": 5,
+    "name": "查看僵尸",
+    "w": 156,
+    "h": 42,
+    "fmt": "50"
+  },
+  "almanac_view_zombies_hi": {
+    "file": "sharedassets8.assets",
+    "path_id": 6,
+    "name": "查看僵尸2",
+    "w": 156,
+    "h": 42,
+    "fmt": "50"
+  },
+  "shop_buy_btn": {
+    "file": "sharedassets11.assets",
+    "path_id": 5,
+    "name": "不梭哈还等什么",
+    "w": 242,
+    "h": 171,
+    "fmt": "50"
+  },
+  "shop_banner": {
+    "file": "sharedassets11.assets",
+    "path_id": 6,
+    "name": "喵豆子的小店",
+    "w": 791,
+    "h": 186,
+    "fmt": "50"
+  },
+  "shop_buy_btn_hi": {
+    "file": "sharedassets11.assets",
+    "path_id": 13,
+    "name": "不梭哈还等什么2",
+    "w": 242,
+    "h": 171,
+    "fmt": "50"
+  },
+  "sfx_doom_hong": {
+    "file": "resources.assets",
+    "path_id": 75,
+    "name": "Doom",
+    "w": 190,
+    "h": 190,
+    "fmt": "50"
+  },
+  "sfx_spudow": {
+    "file": "resources.assets",
+    "path_id": 81,
+    "name": "ExplosionSpudow",
+    "w": 200,
+    "h": 200,
+    "fmt": "50"
+  },
+  "sfx_powie": {
+    "file": "resources.assets",
+    "path_id": 85,
+    "name": "ExplosionPowie",
+    "w": 200,
+    "h": 200,
+    "fmt": "50"
+  },
+  "sfx_sproing": {
+    "file": "resources.assets",
+    "path_id": 152,
+    "name": "Sproing",
+    "w": 200,
+    "h": 200,
+    "fmt": "50"
+  },
+  "sfx_pow": {
+    "file": "resources.assets",
+    "path_id": 165,
+    "name": "Pow",
+    "w": 136,
+    "h": 123,
+    "fmt": "50"
+  },
+  "sfx_doom_dong": {
+    "file": "resources.assets",
+    "path_id": 178,
+    "name": "Doom",
+    "w": 200,
+    "h": 200,
+    "fmt": "50"
+  },
+  "menu_snow": {
+    "file": "sharedassets0.assets",
+    "path_id": 34,
+    "name": "冰天雪地",
+    "w": 286,
+    "h": 122,
+    "fmt": "50"
+  },
+  "menu_snow_hi": {
+    "file": "sharedassets0.assets",
+    "path_id": 47,
+    "name": "冰天雪地2",
+    "w": 286,
+    "h": 122,
+    "fmt": "50"
+  },
+  "menu_shop_label": {
+    "file": "sharedassets0.assets",
+    "path_id": 55,
+    "name": "商店图标2",
+    "w": 82,
+    "h": 44,
+    "fmt": "50"
+  },
+  "battle_seed_packet": {
+    "file": "sharedassets1.assets",
+    "path_id": 564,
+    "name": "SeedPacket_Larger",
+    "w": 100,
+    "h": 140,
+    "fmt": "50"
+  },
+  "almanac_seed_packet": {
+    "file": "sharedassets2.assets",
+    "path_id": 15,
+    "name": "SeedPacket_Larger",
+    "w": 100,
+    "h": 140,
+    "fmt": "50"
+  },
+  "lawn_day_mat": {
+    "file": "sharedassets1.assets",
+    "path_id": 1039,
+    "name": "background1",
+    "w": 1400,
+    "h": 600,
+    "fmt": "50"
+  },
+  "lawn_night_mat": {
+    "file": "sharedassets1.assets",
+    "path_id": 898,
+    "name": "background2",
+    "w": 1400,
+    "h": 600,
+    "fmt": "50"
+  },
+  "menu_ifa": {
+    "file": "sharedassets0.assets",
+    "path_id": 14,
+    "name": "ifa",
+    "w": 266,
+    "h": 123,
+    "fmt": "50"
+  },
+  "menu_ifa_hi": {
+    "file": "sharedassets0.assets",
+    "path_id": 24,
+    "name": "ifa2",
+    "w": 266,
+    "h": 123,
+    "fmt": "50"
+  },
+  "card_lianyu": {
+    "file": "sharedassets1.assets",
+    "path_id": 77,
+    "name": "lianyu",
+    "w": 100,
+    "h": 140,
+    "fmt": "50"
+  },
+  "card_liezhika": {
+    "file": "sharedassets1.assets",
+    "path_id": 370,
+    "name": "liezhika",
+    "w": 100,
+    "h": 140,
+    "fmt": "50"
+  },
+  "card_chuanqika": {
+    "file": "sharedassets1.assets",
+    "path_id": 380,
+    "name": "chuanqika",
+    "w": 100,
+    "h": 140,
+    "fmt": "50"
+  },
+  "card_chuanqi2": {
+    "file": "sharedassets1.assets",
+    "path_id": 789,
+    "name": "chuanqi2",
+    "w": 100,
+    "h": 140,
+    "fmt": "50"
+  },
+  "card_shishika": {
+    "file": "sharedassets1.assets",
+    "path_id": 870,
+    "name": "shishika",
+    "w": 100,
+    "h": 140,
+    "fmt": "50"
+  },
+  "card_xiyouka": {
+    "file": "sharedassets1.assets",
+    "path_id": 1035,
+    "name": "xiyouka",
+    "w": 100,
+    "h": 140,
+    "fmt": "50"
+  },
+  "card_shishi2": {
+    "file": "sharedassets1.assets",
+    "path_id": 1049,
+    "name": "shishi2",
+    "w": 100,
+    "h": 140,
+    "fmt": "50"
+  },
+  "card_zombie": {
+    "file": "sharedassets10.assets",
+    "path_id": 2,
+    "name": "僵尸卡",
+    "w": 100,
+    "h": 140,
+    "fmt": "50"
+  }
+}

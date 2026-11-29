@@ -8,8 +8,8 @@
 
 | File Name | In-Game Text & Textures | Launcher Label | Package ID | Save Compatibility |
 | :--- | :--- | :--- | :--- | :--- |
-| `PvZ-Gacha-0.60.0-VI-B.0.1.apk` | **Vietnamese (100% Diacritics)** | `PvZ Rút Thẻ` | `com.MiaoDouzi.PVZ` | Shared (Unified Keystore) |
-| `PvZ-Gacha-0.60.0-EN-B.0.1.apk` | **English** | `PvZ Gacha` | `com.MiaoDouzi.PVZ` | Shared (Unified Keystore) |
+| `PvZ-Gacha-0.60.0-VI-B.1.11.apk` | **Vietnamese (100% Diacritics)** | `PvZ Rút Thẻ` | `com.MiaoDouzi.PVZ` | Shared (Unified Keystore) |
+| `PvZ-Gacha-0.60.0-EN-B.1.11.apk` | **English** | `PvZ Gacha` | `com.MiaoDouzi.PVZ` | Shared (Unified Keystore) |
 | `PvZ-Gacha-0.60.0-CN-Raw-B.0.1.apk` | **Original Simplified Chinese** | `抽卡版PVZ` | `com.MiaoDouzi.PVZ` | Shared (Unified Keystore) |
 
 All three APKs share:

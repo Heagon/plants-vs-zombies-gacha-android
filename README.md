@@ -15,10 +15,10 @@ Unofficial Plants vs. Zombies: Gacha Edition Android APK downloads in English an
 </p>
 
 <p>
-  <a href="https://github.com/Heagon/plants-vs-zombies-gacha-android/releases/tag/v0.60.0-B.0.1"><img src="https://img.shields.io/badge/Game%20Version-v0.60.0-2ea44f?style=flat-square" alt="v0.60.0"/></a>
-  <a href="https://github.com/Heagon/plants-vs-zombies-gacha-android/releases/tag/v0.60.0-B.0.1"><img src="https://img.shields.io/badge/Release-B.0.1-8957e5?style=flat-square" alt="Release B.0.1"/></a>
+  <a href="https://github.com/Heagon/plants-vs-zombies-gacha-android/releases/tag/v0.60.0-B.1.11"><img src="https://img.shields.io/badge/Game%20Version-v0.60.0-2ea44f?style=flat-square" alt="v0.60.0"/></a>
+  <a href="https://github.com/Heagon/plants-vs-zombies-gacha-android/releases/tag/v0.60.0-B.1.11"><img src="https://img.shields.io/badge/Release-B.1.11-8957e5?style=flat-square" alt="Release B.1.11"/></a>
   <img src="https://img.shields.io/badge/Strings-996%20Localized-d29922?style=flat-square" alt="996 Strings"/>
-  <img src="https://img.shields.io/badge/Textures-47%20Rebuilt-1f6feb?style=flat-square" alt="47 Textures"/>
+  <img src="https://img.shields.io/badge/Textures-64%20Rebuilt-1f6feb?style=flat-square" alt="64 Textures"/>
   <img src="https://img.shields.io/badge/Arch-ARM64%20(Unity%202022.3)-6e7681?style=flat-square" alt="ARM64"/>
 </p>
 
@@ -26,22 +26,22 @@ Unofficial Plants vs. Zombies: Gacha Edition Android APK downloads in English an
 
 ---
 
-## Downloads (`v0.60.0-B.0.1`)
+## Downloads (`v0.60.0-B.1.11`)
 
 All builds preserve package ID `com.MiaoDouzi.PVZ` and share Heagon's unified release certificate, so you can **update in place (`VI` ⇄ `EN` ⇄ `CN-Raw`) without losing save data**.
 
 | Edition | App Name | Package File | Size | Download |
 | :--- | :--- | :--- | :---: | :---: |
-| **English** | `PvZ Gacha` | `PvZ-Gacha-0.60.0-EN-B.0.1.apk` | `153.09 MiB` | [<img src="assets/btn-dl-en-stable.svg" height="30" alt="Download EN"/>](https://github.com/Heagon/plants-vs-zombies-gacha-android/releases/download/v0.60.0-B.0.1/PvZ-Gacha-0.60.0-EN-B.0.1.apk) |
-| **Vietnamese** | `PvZ Rút Thẻ` | `PvZ-Gacha-0.60.0-VI-B.1.10.apk` | `155.52 MiB` | [<img src="assets/btn-dl-vi-stable.svg" height="30" alt="Download VI"/>](https://github.com/Heagon/plants-vs-zombies-gacha-android/releases/download/v0.60.0-B.1.10/PvZ-Gacha-0.60.0-VI-B.1.10.apk) |
+| **English** | `PvZ Gacha` | `PvZ-Gacha-0.60.0-EN-B.1.11.apk` | `154.73 MiB` | [<img src="assets/btn-dl-en-stable.svg" height="30" alt="Download EN"/>](https://github.com/Heagon/plants-vs-zombies-gacha-android/releases/download/v0.60.0-B.1.11/PvZ-Gacha-0.60.0-EN-B.1.11.apk) |
+| **Vietnamese** | `PvZ Rút Thẻ` | `PvZ-Gacha-0.60.0-VI-B.1.11.apk` | `155.52 MiB` | [<img src="assets/btn-dl-vi-stable.svg" height="30" alt="Download VI"/>](https://github.com/Heagon/plants-vs-zombies-gacha-android/releases/download/v0.60.0-B.1.11/PvZ-Gacha-0.60.0-VI-B.1.11.apk) |
 | **Chinese Raw** | `抽卡版PVZ` | `PvZ-Gacha-0.60.0-CN-Raw-B.0.1.apk` | `162.96 MiB` | [<img src="assets/btn-dl-cn-stable.svg" height="30" alt="Download CN-Raw"/>](https://github.com/Heagon/plants-vs-zombies-gacha-android/releases/download/v0.60.0-B.0.1/PvZ-Gacha-0.60.0-CN-Raw-B.0.1.apk) |
 
 ### Verify Checksums (`SHA-256`)
 
 | File | Exact Byte Size | SHA-256 Checksum |
 | :--- | :---: | :--- |
-| `PvZ-Gacha-0.60.0-EN-B.0.1.apk` | `160,528,953` | `0f19ac8f6f3313785f9c34da02ae640efe6e18c1c3aa2189d0d46a7b5b8ddfc1` |
-| `PvZ-Gacha-0.60.0-VI-B.1.10.apk` | `163,076,744` | `0d4e538800ab5a278b092878d698d2fa2a9c8fb304712f319fa3a79fa38fa378` |
+| `PvZ-Gacha-0.60.0-EN-B.1.11.apk` | `162,245,256` | `7e96c05d60d254191a634438b05efe614959981c2ffc83baf317d6e18471ed5c` |
+| `PvZ-Gacha-0.60.0-VI-B.1.11.apk` | `163,076,744` | `8b89bfb069406f384ad06603e9ea08ec672ae5ce691e27c820c992b40c48d20e` |
 | `PvZ-Gacha-0.60.0-CN-Raw-B.0.1.apk` | `170,875,451` | `51d83263df2f16c5f688d4b2737ea4403d407c7d5ce4aea12cabe0a5c6c2954b` |
 
 ---
@@ -50,7 +50,7 @@ All builds preserve package ID `com.MiaoDouzi.PVZ` and share Heagon's unified re
 
 - **100% Text Localization (`996 / 996` Strings):** Translated every Plant & Zombie Almanac name, stat line, lore flavor quote, shop item, Limited Gacha rule, mini-game mode, difficulty selector, warning modal, and HUD tooltip across both `global-metadata.dat` (`501` unique literals + `119` protected engine/resource/scene keys) and `data.unity3d` (`418` MonoBehaviours / `653` text slots).
 - **Complete Typography Overhaul (`5` Fonts, `17` Dynamic `TMP_FontAsset`s):** Injected `304–305` crisp cartoon glyphs (`PvZ2_VH_Bold.ttf`) into all five embedded CJK TrueType fonts (`Unifont`, `scjskft`, `FZKTK`, `FZHTK`, `cezkzdbs`) so every English symbol and all **68 Vietnamese precomposed diacritics** render sharply without missing glyph boxes (`□`).
-- **47 Reconstructed UI & Comic SFX Textures:** Cleanly removed baked Chinese lettering using harmonic diffusion and Coons metallic gradient patching, redrawing native-style title logos, gravestone menu buttons, difficulty bars (`EASY` / `NORMAL` / `HARD`), woodsign atlases, drop-rate charts, shop signage, Ready-Set-Plant banners, and comic SFX bursts (`BOOM!!`, `THOOM!`, `POW!!`, `SPUDOW!!`, `SPROING!!`).
+- **64 UI and Comic SFX texture inputs** cover the title logo, menu buttons, difficulty bars, drop-rate charts, shop signs, seed packets, and battle effects. The English edition retains the original English artwork for Snow and Shop.
 - **Real-Device Tested:** Verified on physical `arm64-v8a` Android hardware across splash notice, drop-rate guide, shop, almanac, adventure/IF-A/snow/limited gacha maps, live combat HUD, pause menu, and **in-place save-preserving `VI` → `EN` switch** (`Save verified, integrity intact`).
 
 ---

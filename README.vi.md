@@ -11,10 +11,10 @@
 </p>
 
 <p>
-  <a href="https://github.com/Heagon/plants-vs-zombies-gacha-android/releases/tag/v0.60.0-B.0.1"><img src="https://img.shields.io/badge/Phiên%20Bản%20Game-v0.60.0-2ea44f?style=flat-square" alt="v0.60.0"/></a>
-  <a href="https://github.com/Heagon/plants-vs-zombies-gacha-android/releases/tag/v0.60.0-B.0.1"><img src="https://img.shields.io/badge/Bản%20Phát%20Hành-B.0.1-8957e5?style=flat-square" alt="B.0.1"/></a>
+  <a href="https://github.com/Heagon/plants-vs-zombies-gacha-android/releases/tag/v0.60.0-B.1.11"><img src="https://img.shields.io/badge/Phiên%20Bản%20Game-v0.60.0-2ea44f?style=flat-square" alt="v0.60.0"/></a>
+  <a href="https://github.com/Heagon/plants-vs-zombies-gacha-android/releases/tag/v0.60.0-B.1.11"><img src="https://img.shields.io/badge/Bản%20Phát%20Hành-B.1.11-8957e5?style=flat-square" alt="B.1.11"/></a>
   <img src="https://img.shields.io/badge/Việt%20Hóa-996%20Chuỗi%20100%25-d29922?style=flat-square" alt="996 Chuỗi"/>
-  <img src="https://img.shields.io/badge/Đồ%20Họa-47%20Ảnh%20UI%2FSFX-1f6feb?style=flat-square" alt="47 Ảnh"/>
+  <img src="https://img.shields.io/badge/Đồ%20Họa-64%20Ảnh%20UI%2FSFX-1f6feb?style=flat-square" alt="64 Ảnh"/>
   <img src="https://img.shields.io/badge/Kiến%20Trúc-ARM64%20(Unity%202022.3)-6e7681?style=flat-square" alt="ARM64"/>
 </p>
 
@@ -22,22 +22,22 @@
 
 ---
 
-## Tải Xuống (`v0.60.0-B.0.1`)
+## Tải Xuống (`v0.60.0-B.1.11`)
 
 Cả ba bản APK đều giữ nguyên package gốc `com.MiaoDouzi.PVZ` và ký chung một chữ ký phát hành của Heagon, cho phép **cài đè chuyển qua lại (`VI` ⇄ `EN` ⇄ `CN-Raw`) mà vẫn giữ nguyên 100% file save**.
 
 | Phiên Bản | Tên Ứng Dụng | Tên Tệp APK | Dung Lượng | Tải Về |
 | :--- | :--- | :--- | :---: | :---: |
-| **Tiếng Việt** | `PvZ Rút Thẻ` | `PvZ-Gacha-0.60.0-VI-B.1.10.apk` | `155.52 MiB` | [<img src="assets/btn-dl-vi-stable.svg" height="30" alt="Tải Bản VI"/>](https://github.com/Heagon/plants-vs-zombies-gacha-android/releases/download/v0.60.0-B.1.10/PvZ-Gacha-0.60.0-VI-B.1.10.apk) |
-| **Tiếng Anh** | `PvZ Gacha` | `PvZ-Gacha-0.60.0-EN-B.0.1.apk` | `153.09 MiB` | [<img src="assets/btn-dl-en-stable.svg" height="30" alt="Tải Bản EN"/>](https://github.com/Heagon/plants-vs-zombies-gacha-android/releases/download/v0.60.0-B.0.1/PvZ-Gacha-0.60.0-EN-B.0.1.apk) |
+| **Tiếng Việt** | `PvZ Rút Thẻ` | `PvZ-Gacha-0.60.0-VI-B.1.11.apk` | `155.52 MiB` | [<img src="assets/btn-dl-vi-stable.svg" height="30" alt="Tải Bản VI"/>](https://github.com/Heagon/plants-vs-zombies-gacha-android/releases/download/v0.60.0-B.1.11/PvZ-Gacha-0.60.0-VI-B.1.11.apk) |
+| **Tiếng Anh** | `PvZ Gacha` | `PvZ-Gacha-0.60.0-EN-B.1.11.apk` | `154.73 MiB` | [<img src="assets/btn-dl-en-stable.svg" height="30" alt="Tải Bản EN"/>](https://github.com/Heagon/plants-vs-zombies-gacha-android/releases/download/v0.60.0-B.1.11/PvZ-Gacha-0.60.0-EN-B.1.11.apk) |
 | **Tiếng Trung Gốc** | `抽卡版PVZ` | `PvZ-Gacha-0.60.0-CN-Raw-B.0.1.apk` | `162.96 MiB` | [<img src="assets/btn-dl-cn-stable.svg" height="30" alt="Tải Bản CN-Raw"/>](https://github.com/Heagon/plants-vs-zombies-gacha-android/releases/download/v0.60.0-B.0.1/PvZ-Gacha-0.60.0-CN-Raw-B.0.1.apk) |
 
 ### Kiểm Tra Toàn Vẹn (`SHA-256`)
 
 | Tên Tệp | Kích Thước Chính Xác (Byte) | Mã Kiểm Tra SHA-256 |
 | :--- | :---: | :--- |
-| `PvZ-Gacha-0.60.0-VI-B.1.10.apk` | `163,076,744` | `0d4e538800ab5a278b092878d698d2fa2a9c8fb304712f319fa3a79fa38fa378` |
-| `PvZ-Gacha-0.60.0-EN-B.0.1.apk` | `160,528,953` | `0f19ac8f6f3313785f9c34da02ae640efe6e18c1c3aa2189d0d46a7b5b8ddfc1` |
+| `PvZ-Gacha-0.60.0-VI-B.1.11.apk` | `163,076,744` | `8b89bfb069406f384ad06603e9ea08ec672ae5ce691e27c820c992b40c48d20e` |
+| `PvZ-Gacha-0.60.0-EN-B.1.11.apk` | `162,245,256` | `7e96c05d60d254191a634438b05efe614959981c2ffc83baf317d6e18471ed5c` |
 | `PvZ-Gacha-0.60.0-CN-Raw-B.0.1.apk` | `170,875,451` | `51d83263df2f16c5f688d4b2737ea4403d407c7d5ce4aea12cabe0a5c6c2954b` |
 
 ---
@@ -46,7 +46,7 @@ Cả ba bản APK đều giữ nguyên package gốc `com.MiaoDouzi.PVZ` và ký
 
 - **Việt Hóa Đầy Đủ 100% (`996 / 996` chuỗi):** Toàn bộ tên cây, tên zombie, chỉ số, cốt truyện Sổ Tay, vật phẩm Tiệm Mèo Đậu, bảng hướng dẫn Rút Thẻ Giới Hạn, mini-game, thông báo và HUD chiến đấu đều được dịch tự nhiên từ cả `global-metadata.dat` (`501` chuỗi UI/lối chơi + giữ an toàn `119` key nội bộ scene/tài nguyên/lịch) lẫn `data.unity3d` (`418` MonoBehaviour / `653` vị trí văn bản).
 - **Font Tiếng Việt Chuẩn Đẹp (`5` font TTF, `17` Dynamic TMP):** Bơm đủ `+304–305` ký tự chuẩn PvZ2 (`PvZ2_VH_Bold.ttf`) vào toàn bộ 5 bộ font gốc (`Unifont`, `scjskft`, `FZKTK`, `FZHTK`, `cezkzdbs`) — hiển thị sắc nét toàn bộ 68 ký tự tiếng Việt có dấu, tuyệt đối không lỗi ô vuông (`□`).
-- **Vẽ Lại 47/47 Ảnh UI & Hiệu Ứng Comic SFX:** Xóa sạch chữ Trung chìm trên bia mộ menu chính, logo `BẢN RÚT THẺ`, bảng hướng dẫn tỉ lệ thẻ (`Phế / Tím Gốc / Thường / Hiếm / Sử Thi / Huyền Thoại / Luyện Ngục`), thanh độ khó (`DỄ / BÌNH THƯỜNG / KHÓ`), bảng gỗ `KHU KHÔNG RÚT THẺ`, Tiệm Mèo Đậu (`TẤT TAY NGAY! / MUA`), banner `CHUẨN BỊ... SẴN SÀNG... TRỒNG!` và hiệu ứng nổ `BÙM!!`, `ĐÙNG!`, `BỤP!!`, `BỐP!`, `BOONG!!`.
+- **64 ảnh giao diện và hiệu ứng** bao gồm logo, bia mộ menu chính, bảng tỉ lệ thẻ, thanh độ khó, gói hạt giống, Tiệm Mèo Đậu và các hiệu ứng trong trận.
 - **Kiểm Thử Thực Tế Trên Máy Android:** Đã test từng màn hình trên thiết bị thật, chỉnh căn từng nút chặt (`Tăng Tốc`, `Nhạc`, `Tiếng`, `Tiếp Tục`, `Màn IF-A`, 3 bình hoa cuối Menu) và kiểm chứng cài đè đổi ngôn ngữ giữ nguyên save (`Xác thực tệp thành công, dữ liệu nguyên vẹn`).
 
 ---

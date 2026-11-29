@@ -12,9 +12,10 @@ These scripts reproduce the **VI**, **EN**, and **CN-Raw** Android APKs from Mia
 - **`uber-apk-signer.jar`** (or `UBER_SIGNER` env var)
 - **Official source APK** placed at `source/PvZ_Gacha_0.60.0_Official.apk`  
   (`169,513,885` bytes, MD5: `ce627e0d979fdbc8aa06e66275178cd7`, SHA-256: `f723a4726a3f32a03d85f52bb75d7b1fb08d0508a74e9b86bfeaeb727ffe0f6b`)
-- **Vietnamese/PvZ Bold TrueType Font** (`FONT_TTF`, e.g. `PvZ2_VH_Bold.ttf`)
+- **Vietnamese/PvZ Bold TrueType font** at `tools/PvZ2_VH_Bold.ttf` or set `PVZ_FONT_TTF`.
+- **Segoe UI Bold** or **Arial Bold** at the usual Windows font path for UI texture labels.
 - The bundled [Noto Sans Medium](https://github.com/notofonts/noto-fonts/blob/main/hinted/ttf/NotoSans/NotoSans-Medium.ttf) supplies Latin and Vietnamese letters for Almanac descriptions and shop text. Long plant and shop item names shrink to fit on one line. The localized APKs include the [SIL Open Font License](fonts/NotoSans-OFL.txt).
-- **Signing Keystore** configured via environment variables (or debug signing if omitted):
+- **Signing keystore** configured via environment variables.
   ```bash
   export PVZ_KEYSTORE=/path/to/release.keystore
   export PVZ_KS_ALIAS=your-alias
@@ -24,9 +25,9 @@ These scripts reproduce the **VI**, **EN**, and **CN-Raw** Android APKs from Mia
 ## Usage
 
 ```bash
-# 1. Extract the 47 original UI textures using manifest & generate localized PNGs
+# 1. Extract the 64 texture inputs from the official APK and generate EN/VI PNGs.
 python tools/generate_textures.py all
 
-# 2. Build & sign all three APKs into output/
+# 2. Build and sign APKs into output/.
 python tools/build_gacha.py all
 ```

@@ -554,6 +554,9 @@ UI_TITLE_MINIMUMS = {
     ("level11", 170): 22.0,  # Selected shop item.
     **{("level11", path_id): 12.0 for path_id in range(157, 163)},
 }
+EN_UI_TITLE_MINIMUMS = {
+    ("level2", 6058): 18.0,  # Limited Gacha heading.
+}
 
 
 def fit_text_panel(raw: bytes, minimum_size: float, *, single_line: bool = False) -> bytes:
@@ -770,7 +773,10 @@ def patch_bundle(
                     and o.path_id in LONG_TEXT_PANELS.get(o.assets_file.name, ())):
                 new_raw = fit_text_panel(new_raw, 7.0)
             if fit_titles and cls in ("TMPro.TextMeshProUGUI", "TMPro.TextMeshPro"):
-                minimum = UI_TITLE_MINIMUMS.get((o.assets_file.name, o.path_id))
+                key = (o.assets_file.name, o.path_id)
+                minimum = UI_TITLE_MINIMUMS.get(key)
+                if lang == "en":
+                    minimum = EN_UI_TITLE_MINIMUMS.get(key, minimum)
                 if minimum is not None:
                     new_raw = fit_text_panel(new_raw, minimum, single_line=True)
             if hits or new_raw != raw:
@@ -902,7 +908,7 @@ def build_edition(lang: str):
     }, additions=licenses)
     print(f"  [Repack] replaced: {replaced}")
     label = "VI" if lang == "vi" else "EN"
-    final_apk = os.path.join(OUTPUT, f"PvZ-Gacha-0.60.0-{label}-B.1.10.apk")
+    final_apk = os.path.join(OUTPUT, f"PvZ-Gacha-0.60.0-{label}-B.1.11.apk")
     sign_apk(unsigned, final_apk)
 
 
