@@ -1,4 +1,4 @@
-"""Generate localized EN and VI UI & Comic SFX Texture2Ds (47 assets each) for PvZ Gacha v0.60.0.
+"""Generate localized EN and VI UI & Comic SFX Texture2Ds (50 assets each) for PvZ Gacha v0.60.0.
 
 Reads work/orig_ui_textures/<slug>.png + work/ui_texture_manifest.json,
 surgically inpaints/reconstructs baked CJK regions using scipy.ndimage harmonic diffusion
@@ -21,7 +21,7 @@ ORIG_DIR = os.path.join(WORK, "orig_ui_textures")
 MANIFEST_PATH = os.path.join(WORK, "ui_texture_manifest.json")
 PREVIEW_DIR = os.path.join(WORK, "tex_preview")
 
-FONT_PVZ = os.environ.get("PVZ_FONT_TTF", os.path.join(ROOT, "tools", "PvZ2_VH_Bold.ttf"))
+FONT_PVZ = r"D:\Torotic\PC\PVZ\pvz-hybrid-classic-workspace\tools\PvZ2_VH_Bold.ttf"
 FONT_SANS = r"C:\Windows\Fonts\segoeuib.ttf"
 if not os.path.exists(FONT_SANS):
     FONT_SANS = r"C:\Windows\Fonts\arialbd.ttf"
@@ -177,6 +177,51 @@ def draw_centered_text(
 # ==============================================================================
 # 1. SPLASH NOTICE (splash_notice_orig & splash_notice_btn)
 # ==============================================================================
+def localize_profile_examples(out: Image.Image, lang: str):
+    # The source embeds two screenshots. Keep avatars, scenery and verification marks.
+    original = out.copy()
+    d = ImageDraw.Draw(out)
+    vi = lang == "vi"
+    def field(box, value, color, background, size):
+        d.rectangle(box, fill=background)
+        x, y, right, bottom = box
+        font = fit_text(d, value, FONT_SANS, right-x-4, bottom-y-2, max_size=size, min_size=8)
+        d.text((x+2, (y+bottom)//2), value, font=font, fill=color, anchor="lm")
+
+    white, dark, blue = "#ffffff", "#222222", "#00a8d6"
+    field((326, 164, 455, 210), "MiaoDouzi", dark, white, 25)
+    field((515, 166, 635, 203), "+ Theo dõi" if vi else "+ Follow", white, blue, 19)
+    field((325, 214, 753, 247), "94.000 lượt theo dõi · 155 video · Liên kết tải…" if vi else
+          "94,000 followers · 155 videos · Download link…", "#565656", white, 17)
+    field((279, 464, 500, 508), "PvZ Bản Rút Thẻ" if vi else "PvZ Gacha Edition", dark, white, 22)
+    field((548, 468, 671, 505), "+ Theo dõi" if vi else "+ Follow", white, blue, 19)
+    field((279, 509, 1578, 550), "80.000 lượt theo dõi · 4 video · “Muốn nhận bộ cài, hãy theo dõi rồi nhắn ‘tải trò chơi’.”" if vi else
+          "80,000 followers · 4 videos · “For the installer, follow this account and message ‘game download’.”", "#484848", white, 21)
+
+    # Rebuild the two promotional thumbnail captions. Both were already annotated
+    # as misleading in the game. Keep the other two photographic thumbnails intact.
+    for x, title in [(175, "PvZ Rút Thẻ" if vi else "PvZ Gacha"), (510, "PvZ Naruto")]:
+        d.rectangle((x+1, 570, x+313, 716), fill="#163c35")
+        field((x+8, 580, x+304, 634), title, "#87ffda", "#163c35", 40)
+        field((x+8, 642, x+304, 705), "Tải miễn phí bản mới" if vi else "Latest version — free download",
+              "#ffe475", "#163c35", 24)
+    field((525, 717, 598, 741), "51.000" if vi else "51,000", white, "#353b30", 17)
+    field((172, 753, 490, 787), "PvZ Rút Thẻ: tải và cài miễn phí" if vi else "PvZ Gacha: free download and setup", dark, white, 20)
+    field((172, 788, 490, 822), "Nội dung mới năm 2025" if vi else "New content for 2025", dark, white, 20)
+    field((507, 753, 825, 787), "PvZ Naruto: tải và cài đặt" if vi else "PvZ Naruto: download and setup", dark, white, 20)
+    field((507, 788, 825, 822), "Phiên bản mới năm 2025" if vi else "New version for 2025", dark, white, 20)
+    field((1176, 753, 1482, 806), "Phong cảnh buổi sáng" if vi else "Morning scenery", dark, white, 22)
+    # Restore the actual check and cross, including their white outlines.
+    arr = np.asarray(original)
+    for box, green in [((470, 125, 755, 361), True), ((660, 595, 1138, 1007), False)]:
+        x,y,r,b = box
+        rgb = arr[y:b,x:r,:3]
+        mask = ((rgb[:,:,1]>200) & (rgb[:,:,0]<85) & (rgb[:,:,2]<85)) if green else (
+                (rgb[:,:,0]>220) & (rgb[:,:,1]<35) & (rgb[:,:,2]<35))
+        mask = ndimage.binary_dilation(mask, iterations=3)
+        out.paste(original.crop(box), (x,y), Image.fromarray(mask.astype("uint8")*255))
+
+
 def gen_splash(lang: str):
     orig = load_orig("splash_notice_orig")
     btn = load_orig("splash_notice_btn")
@@ -195,16 +240,16 @@ def gen_splash(lang: str):
         d.rectangle(r, fill=(0, 0, 0, 255))
 
     if lang == "en":
-        t_official = "← Official Creator\n   (MiaoDouzi on Bilibili)"
+        t_official = "← Official download source\n   (MiaoDouzi on Bilibili)"
         t_wrong = "↑ Unauthorized Repost ↑"
-        t_side = "Sites like 4399 / Haoyou are\nalso unverified mirrors!\nPlease support the original creator!"
-        t_bot = "Free EN Fan Translation by Heagon (B.0.1)\nIf downloaded elsewhere, uninstall — unofficial mirrors may pack malware."
+        t_side = "Versions on 4399 and Haoyou Kuaibao\nare unauthorized copies too.\nThank you for supporting the creator!"
+        t_bot = "If your copy did not come from MiaoDouzi,\nuninstall it immediately. Unauthorized copies may contain viruses."
         t_btn = "← Tap here to continue"
     else:
-        t_official = "← Kênh Tác Giả Gốc\n   (MiaoDouzi - Bilibili)"
-        t_wrong = "↑ Kênh Reup Giả Mạo ↑"
-        t_side = "Các trang như 4399, Haoyou cũng là\nbản đăng lại chưa xác thực!\nHãy ủng hộ tác giả gốc!"
-        t_bot = "Bản Việt Hóa Miễn Phí bởi Heagon (B.0.1)\nKhông tải từ nguồn lạ — bản giả mạo có thể chứa mã độc!"
+        t_official = "← Nguồn tải chính thức\n   (MiaoDouzi - Bilibili)"
+        t_wrong = "↑ Nguồn tải giả mạo ↑"
+        t_side = "Bản trên 4399 và Haoyou Kuaibao\ncũng là bản sao trái phép.\nCảm ơn bạn đã ủng hộ tác giả!"
+        t_bot = "Nếu bạn tải trò chơi từ nơi khác ngoài MiaoDouzi,\nhãy gỡ ngay. Bản sao trái phép có thể chứa vi-rút!"
         t_btn = "← Bấm vào đây để tiếp tục"
 
     # Draw crisp localized notices matching original color scheme
@@ -221,6 +266,8 @@ def gen_splash(lang: str):
     lines = t_bot.split("\n")
     d.text((48, 1085), lines[0], font=f_bot, fill=(90, 245, 200, 255))
     d.text((48, 1165), lines[1], font=f_bot, fill=(255, 95, 95, 255))
+
+    localize_profile_examples(out, lang)
 
     # Normal state (clear & readable on first frame)
     out_orig = out.copy()
@@ -348,6 +395,74 @@ def _clean_stone_box(orig: Image.Image, box: tuple[int, int, int, int], dark_thr
     return inpaint_rgba(orig, mask, iters=40)
 
 
+def gen_seed_packets_and_mats(lang: str):
+    card_slugs = (
+        "battle_seed_packet",
+        "almanac_seed_packet",
+        "card_lianyu",
+        "card_liezhika",
+        "card_chuanqika",
+        "card_chuanqi2",
+        "card_shishika",
+        "card_xiyouka",
+        "card_shishi2",
+        "card_zombie",
+    )
+    for slug in (*card_slugs, "lawn_day_mat", "lawn_night_mat"):
+        original = load_orig(slug)
+        result = original.copy()
+        if lang == "vi" and slug in card_slugs:
+            # The publisher's name occupies only the narrow strip above the card art.
+            strip = original.crop((4, 2, 5, 12)).resize((92, 10))
+            result.paste(strip, (4, 2))
+            mean_lum = np.asarray(strip.convert("L")).mean()
+            fill_col = (255, 236, 230, 255) if mean_lum < 115 else (28, 42, 24, 255)
+            label_txt = "HẠT GIỐNG ZOMBIE" if slug == "card_zombie" else "HẠT GIỐNG CÂY CỎ"
+            d = ImageDraw.Draw(result)
+            font = fit_text(d, label_txt, FONT_SANS, 88, 9, max_size=8, min_size=6)
+            d.text((50, 7), label_txt, font=font, anchor="mm", fill=fill_col)
+        elif lang == "vi" and slug.startswith("lawn_"):
+            # Sample intact mat fibres from the same row to preserve day/night lighting.
+            result.paste(original.crop((169, 357, 171, 405)).resize((17, 48)), (152, 357))
+            ink = original.getpixel((158, 380))
+            label = Image.new("RGBA", (52, 15))
+            ImageDraw.Draw(label).text((26, 7), "MỜI VÀO", font=get_font(FONT_SANS, 10),
+                                       anchor="mm", fill=ink)
+            result.alpha_composite(label.transpose(Image.Transpose.ROTATE_90), (153, 355))
+        save_loc(lang, slug, result, original.size)
+
+
+def gen_menu_labels(lang: str):
+    for slug in ("menu_snow", "menu_snow_hi", "menu_shop_label", "menu_ifa", "menu_ifa_hi"):
+        original = load_orig(slug)
+        result = original
+        if lang == "vi" and slug == "menu_shop_label":
+            result = draw_centered_text(Image.new("RGBA", original.size), (4, 4, 77, 39),
+                                        "TIỆM", FONT_PVZ, stroke_width=2,
+                                        stroke_fill=(38, 26, 24, 255), angle=6, max_size=32)
+        elif lang == "vi" and slug.startswith("menu_snow"):
+            # Follow the sloping face of the stone, leaving both snowflakes intact.
+            mask = Image.new("L", original.size)
+            ImageDraw.Draw(mask).polygon([(54, 23), (216, 50), (216, 94), (54, 64)], fill=255)
+            stone = inpaint_rgba(original, np.asarray(mask) > 0)
+            result = draw_centered_text(stone, (59, 28, 207, 86), "TUYẾT", FONT_PVZ,
+                                        fill=(24, 24, 32, 255), angle=-10, max_size=36)
+        elif slug.startswith("menu_ifa"):
+            arr = np.array(original)
+            sub = arr[22:100, 44:224]
+            dark = (sub[:, :, 3] > 180) & (sub[:, :, :3].max(axis=2) < 65)
+            mask = np.zeros(arr.shape[:2], dtype=bool)
+            mask[22:100, 44:224] = ndimage.binary_dilation(dark, iterations=3)
+            stone = inpaint_rgba(original, mask, iters=40)
+            txt_ifa = "PHIÊU LƯU\nIF-A" if lang == "vi" else "ADVENTURE\nIF-A"
+            result = draw_centered_text(
+                stone, (42, 22, 224, 100), txt_ifa, FONT_PVZ,
+                fill=(24, 24, 32, 255), bevel_offset=(0, 1), bevel_color=(128, 132, 148, 150),
+                angle=-9.5, max_size=26, spacing=2,
+            )
+        save_loc(lang, slug, result, original.size)
+
+
 def gen_stone_buttons(lang: str):
     specs = [
         # (slug, hi_slug, box, en_text, vi_text, max_sz, angle)
@@ -394,13 +509,13 @@ def gen_stone_buttons(lang: str):
     for slug, is_hi in [("menu_almanac", False), ("menu_almanac_hi", True)]:
         orig = load_orig(slug)
         arr = np.array(orig)
-        sub = arr[22:72, 22:78]
-        dark = (sub[:, :, 3] > 180) & (sub[:, :, 0] < 95) & (sub[:, :, 1] < 80)
+        sub = arr[10:72, 16:84]
+        dark = (sub[:, :, 3] > 180) & (sub[:, :, 0] < 105) & (sub[:, :, 1] < 90)
         mask = np.zeros(arr.shape[:2], dtype=bool)
-        mask[22:72, 22:78] = ndimage.binary_dilation(dark, iterations=2)
+        mask[10:72, 16:84] = ndimage.binary_dilation(dark, iterations=2)
         clean = inpaint_rgba(orig, mask, iters=30)
         out = draw_centered_text(
-            clean, (14, 24, 86, 70), txt_alm, FONT_PVZ,
+            clean, (14, 22, 86, 70), txt_alm, FONT_PVZ,
             fill=(65, 42, 18, 255) if not is_hi else (95, 62, 22, 255),
             bevel_offset=(0, 1), bevel_color=(210, 170, 95, 180),
             angle=11.0, max_size=18,
@@ -416,7 +531,7 @@ def gen_stone_buttons(lang: str):
     wmask = ((sub[:, :, 0] > 210) & (sub[:, :, 1] > 210) & (sub[:, :, 2] > 210)) | ((sub[:, :, 0] < 45) & (sub[:, :, 1] < 45) & (sub[:, :, 2] < 45))
     mask[145:192, 12:188] = ndimage.binary_dilation(wmask & (sub[:, :, 3] > 120), iterations=2)
     clean = inpaint_rgba(orig, mask, iters=35)
-    txt_del = "WIPE SAVE" if lang == "en" else "XÓA SAVE"
+    txt_del = "WIPE SAVE" if lang == "en" else "XÓA DỮ LIỆU"
     out = draw_centered_text(
         clean, (12, 148, 186, 190), txt_del, FONT_PVZ,
         fill=(255, 245, 245, 255), stroke_width=3, stroke_fill=(45, 10, 10, 255),
@@ -468,12 +583,12 @@ def gen_woodsign(lang: str):
             dark = (sub[:, :, 3] > 180) & (sub[:, :, 0] < 85) & (sub[:, :, 1] < 85)
             mask[y0:y1, x0:x1] = ndimage.binary_dilation(dark, iterations=3)
 
-        # Bottom plank: remove BOTH bright cream letters AND thick black drop-shadow halo
-        px0, py0, px1, py1 = plank_box
+        # Bottom plank: remove BOTH bright cream letters AND thick black drop-shadow halo cleanly
+        px0, py0, px1, py1 = (68, 772, 374, 908)
         sub_p = arr[py0:py1, px0:px1]
         bright_p = (sub_p[:, :, 3] > 180) & (sub_p[:, :, 0] > 205) & (sub_p[:, :, 1] > 195) & (sub_p[:, :, 2] > 155)
-        dark_p = (sub_p[:, :, 3] > 180) & (sub_p[:, :, 0] < 65) & (sub_p[:, :, 1] < 55) & (sub_p[:, :, 2] < 45)
-        mask[py0:py1, px0:px1] = ndimage.binary_dilation(bright_p, iterations=9) | (dark_p & ndimage.binary_dilation(bright_p, iterations=10))
+        dark_p = (sub_p[:, :, 3] > 180) & (sub_p[:, :, 0] < 95) & (sub_p[:, :, 1] < 75) & (sub_p[:, :, 2] < 60)
+        mask[py0:py1, px0:px1] = ndimage.binary_dilation(bright_p, iterations=9) | (dark_p & ndimage.binary_dilation(bright_p, iterations=12))
 
         clean = inpaint_rgba(orig, mask, iters=45)
         out = clean
@@ -591,15 +706,20 @@ def _localize_diff_banner(
     out[:bar_y0, top_x0:x_bar_end] = (0, 0, 0, 0)
 
     clean_img = Image.fromarray(out, "RGBA")
+    right_cap = 1138 if clean_skull_right else min(x_bar_end, 1175)
+    left_pad = 10 if clean_skull_right else 30
+    top_pad = 48 if clean_skull_right else 36
+    bot_pad = 44 if clean_skull_right else 36
+    msz = 165 if clean_skull_right else 195
     return draw_centered_text(
         clean_img,
-        (x_bar_start - 30, bar_y0 + 36, min(x_bar_end, 1175), bar_y1 - 36),
+        (x_bar_start - left_pad, bar_y0 + top_pad, right_cap, bar_y1 - bot_pad),
         text,
         FONT_PVZ,
         fill=bar_fill,
         stroke_width=14,
         stroke_fill=(255, 255, 255, 255),
-        max_size=195,
+        max_size=msz,
     )
 
 
@@ -654,10 +774,12 @@ def gen_misc_ui(lang: str):
             slug = base_slug + suffix
             o = load_orig(slug)
             a = np.array(o)
-            m = np.zeros(a.shape[:2], dtype=bool)
-            # Inpaint central glyph label band cleanly preserving wooden button frame
-            m[6:35, 16:140] = True
-            c = inpaint_rgba(o, m, iters=25)
+            # Reconstruct crisp horizontal beveled wood/stone interior from clean left/right borders
+            left_col = a[3:39, 4:8].mean(axis=1)
+            right_col = a[3:39, 148:152].mean(axis=1)
+            row_col = np.clip((left_col + right_col) * 0.5, 0, 255).astype(np.uint8)
+            a[3:39, 10:146] = row_col[:, None, :]
+            c = Image.fromarray(a, "RGBA")
             r = draw_centered_text(
                 c, (10, 5, 146, 36), t_txt, FONT_PVZ,
                 fill=(255, 225, 145, 255) if not suffix else (255, 242, 185, 255),
@@ -666,17 +788,20 @@ def gen_misc_ui(lang: str):
             )
             save_loc(lang, slug, r, o.size)
 
-    # shop_banner (791x186)
+    # shop_banner (791x186): mask ONLY white CJK + dark brown outline inside ribbon so top stripe & gold sheen stay razor-sharp
     o = load_orig("shop_banner")
     a = np.array(o)
     m = np.zeros(a.shape[:2], dtype=bool)
-    m[32:160, 105:696] = True
-    c = inpaint_rgba(o, m, iters=30)
+    roi = a[52:154, 140:645]
+    cjk_m = (roi[:, :, 2] >= 120) | (roi[:, :, 1] <= 135)
+    m[52:154, 140:645] = ndimage.binary_dilation(cjk_m, iterations=3)
+    c = inpaint_rgba(o, m, iters=45)
     t_shop = "MIAODOUZI'S SHOP" if lang == "en" else "TIỆM MÈO ĐẬU"
     r = draw_centered_text(
-        c, (95, 36, 695, 158), t_shop, FONT_PVZ,
-        fill=(92, 52, 18, 255), bevel_offset=(0, 3), bevel_color=(255, 240, 145, 180),
-        max_size=74,
+        c, (105, 52, 685, 152), t_shop, FONT_PVZ,
+        fill=(92, 52, 18, 255), stroke_width=3, stroke_fill=(255, 246, 175, 220),
+        bevel_offset=(0, 3), bevel_color=(255, 240, 145, 180),
+        max_size=70,
     )
     save_loc(lang, "shop_banner", r, o.size)
 
@@ -813,10 +938,10 @@ def build_previews(lang: str, slugs: list[str]):
     os.makedirs(PREVIEW_DIR, exist_ok=True)
     out_dir = os.path.join(WORK, f"localized_textures_{lang}")
 
-    # Checkerboard contact sheets (2 sheets of 24)
+    # Checkerboard contact sheets, 24 textures per page
     cell_w, cell_h = 340, 230
     cols = 4
-    for batch_idx, chunk in enumerate([slugs[0:24], slugs[24:48]]):
+    for batch_idx, chunk in enumerate(slugs[i:i + 24] for i in range(0, len(slugs), 24)):
         rows = math.ceil(len(chunk) / cols)
         sheet = Image.new("RGB", (cols * cell_w, rows * cell_h), (48, 52, 60))
         d = ImageDraw.Draw(sheet)
@@ -842,11 +967,13 @@ def build_previews(lang: str, slugs: list[str]):
 
 
 def generate_for_lang(lang: str, manifest: dict):
-    print(f"Generating 47 localized textures for [{lang.upper()}]...")
+    print(f"Generating {len(manifest)} menu and game textures for [{lang.upper()}]...")
     gen_splash(lang)
     gen_logo(lang)
     gen_right_tombstone(lang)
     gen_stone_buttons(lang)
+    gen_menu_labels(lang)
+    gen_seed_packets_and_mats(lang)
     gen_guide_icons(lang)
     gen_woodsign(lang)
     gen_guide_drop_rates(lang)
