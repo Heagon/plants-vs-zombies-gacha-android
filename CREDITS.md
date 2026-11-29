@@ -1,5 +1,28 @@
 # Credits & Copyright Notice / Ghi Công Tác Giả & Bản Quyền
 
+---
+
+<a id="original-sources"></a>
+## Nguồn chính chủ / Original sources / 原作者与来源
+
+- [喵喵喵豆子 (MiaoDouzi) · PvZ Gacha Edition](https://space.bilibili.com/167141989)
+- [PvZ Gacha 0.60 · bài đăng của tác giả / Creator’s 0.60 announcement](https://www.bilibili.com/video/BV1KRoGBWECh/)
+- [喵喵喵豆子 & 时空go蛙 · bài đăng chung / Joint creator credit](https://www.bilibili.com/video/BV1FxfUY4EUb/)
+- [Plants vs. Zombies · EA / PopCap](https://www.ea.com/games/plants-vs-zombies)
+- [Heagon · bản dịch và đóng gói Android / Android localization and packaging](https://github.com/Heagon)
+
+**Nguồn font / Font provenance.** The original game credits and named contributors are listed below. The source and redistribution terms for the specific community font `PvZ2_VH_Bold.ttf` have yet to be verified. Nguồn và quyền phân phối lại của tệp font cộng đồng này chưa được xác minh.
+
+### Quyền sử dụng / Rights and permissions / 权利与许可
+
+Đây là bản Việt hóa và Anh hóa Android do cộng đồng thực hiện. Quyền đối với thương hiệu, tài nguyên trò chơi, nội dung do nhóm làm game bổ sung và các thành phần bên thứ ba thuộc các chủ thể tương ứng. Dẫn nguồn và phát hành miễn phí không thay thế quyền phân phối lại tệp APK hoặc tài nguyên. Nếu cần đính chính ghi công hoặc báo vấn đề về quyền, vui lòng [liên hệ qua GitHub Issues](https://github.com/Heagon/plants-vs-zombies-gacha-android/issues).
+
+This is an unofficial Android fan localization. Game assets, trademarks and third-party materials remain with their respective rights holders. Attribution and free distribution do not grant a redistribution license. Review the upstream permissions and the [EA policy for Plants vs. Zombies mods](https://help.ea.com/en/articles/plants-vs-zombies/mod-policy/) before redistributing game files.
+
+本项目是非官方 Android 本地化。商标、游戏素材及第三方内容的权利归各自权利人。署名和免费发布并不等于获得再分发许可。
+
+---
+
 ## 1. Original Fan-Game Creators (Tác Giả Gốc)
 
 This repository distributes **unofficial free English & Vietnamese Android localization builds** (plus a unified-signature `CN-Raw` edition) of **Plants vs. Zombies: Gacha Edition** (`植物大战僵尸抽卡版` / `Bản Rút Thẻ`, v0.60.0).
@@ -8,10 +31,7 @@ All original gameplay mechanics, gacha/card progression systems, art, UI, balanc
 
 - **喵喵喵豆子 (MiaoDouzi)** — Lead Creator & Developer of `植物大战僵尸抽卡版` (Android / PC)  
   - Official Bilibili Space: <https://space.bilibili.com/167141989>
-  - Official Bilibili Search: <https://search.bilibili.com/all?keyword=%E5%96%B5%E5%96%B5%E5%96%B5%E8%B1%86%E5%AD%90>
-  - Verified Mobile Distribution Listing (`233leyuan`): `gameId=2448053` (<https://www.233leyuan.com/>)
-- **时空go蛙 (Shikong Go Wa)** — Co-Creator & Collaborator  
-  - Bilibili Creator Search: <https://search.bilibili.com/all?keyword=%E6%97%B6%E7%A9%BAgo%E8%9B%99>
+- **时空go蛙 (Shikong Go Wa)** — Collaborator credited in the creator’s joint announcement.
 
 ### In-Game Contributors & Beta Testers (from Official `v0.60.0` Credits / Almanac)
 - **Artwork Contributions:** `mega阳光菇`, `无忆清为`
@@ -27,7 +47,7 @@ All original gameplay mechanics, gacha/card progression systems, art, UI, balanc
   - 100% EN & VI translation across `998` deduplicated entries (`global-metadata.dat` + `data.unity3d`).
   - Full Vietnamese glyph injection into all 5 embedded CJK TrueType fonts (`PvZ2_VH_Bold.ttf` & `NotoSans-Medium.ttf`) plus `190` pre-baked 8-bit SDF glyphs across all 7 dynamic `TMP_FontAsset` atlases.
   - Complete reconstruction & localization of all `64` UI & Comic SFX textures (including all 10 `100x140` seed packet frames & `PHIÊU LƯU IF-A` slab).
-  - Unified signing certificate (`pvz-release.keystore`) with dynamic `unity_app_guid` metadata cache refresh for save-preserving in-place switching (`VI` ⇄ `EN` ⇄ `CN-Raw`).
+  - Unified signing certificate and per-edition Unity metadata cache refresh. See the [in-place update guide](docs/INSTALL.md#3-updating-in-place-and-keeping-your-save) for save compatibility.
 
 ---
 

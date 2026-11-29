@@ -1,4 +1,4 @@
-[下载 APK](#downloads) · [安装指南](docs/INSTALL.md) · [Tiếng Việt](README.vi.md) · [English](README.md)
+[下载 APK](#downloads) · [安装指南](docs/INSTALL.md) · [Tiếng Việt](README.vi.md) · [English](README.md) · [制作名单与原作者来源](CREDITS.md#original-sources)
 
 <div align="center">
 
