@@ -28,7 +28,7 @@ Cả ba bản APK đều giữ nguyên package gốc `com.MiaoDouzi.PVZ` và ký
 
 | Phiên Bản | Tên Ứng Dụng | Tên Tệp APK | Dung Lượng | Tải Về |
 | :--- | :--- | :--- | :---: | :---: |
-| **Tiếng Việt** | `PvZ Rút Thẻ` | `PvZ-Gacha-0.60.0-VI-B.0.1.apk` | `153.11 MiB` | [<img src="assets/btn-dl-vi-stable.svg" height="30" alt="Tải Bản VI"/>](https://github.com/Heagon/pvz-gacha-android/releases/download/v0.60.0-B.0.1/PvZ-Gacha-0.60.0-VI-B.0.1.apk) |
+| **Tiếng Việt** | `PvZ Rút Thẻ` | `PvZ-Gacha-0.60.0-VI-B.1.10.apk` | `155.52 MiB` | [<img src="assets/btn-dl-vi-stable.svg" height="30" alt="Tải Bản VI"/>](https://github.com/Heagon/pvz-gacha-android/releases/download/v0.60.0-B.1.10/PvZ-Gacha-0.60.0-VI-B.1.10.apk) |
 | **Tiếng Anh** | `PvZ Gacha` | `PvZ-Gacha-0.60.0-EN-B.0.1.apk` | `153.09 MiB` | [<img src="assets/btn-dl-en-stable.svg" height="30" alt="Tải Bản EN"/>](https://github.com/Heagon/pvz-gacha-android/releases/download/v0.60.0-B.0.1/PvZ-Gacha-0.60.0-EN-B.0.1.apk) |
 | **Tiếng Trung Gốc** | `抽卡版PVZ` | `PvZ-Gacha-0.60.0-CN-Raw-B.0.1.apk` | `162.96 MiB` | [<img src="assets/btn-dl-cn-stable.svg" height="30" alt="Tải Bản CN-Raw"/>](https://github.com/Heagon/pvz-gacha-android/releases/download/v0.60.0-B.0.1/PvZ-Gacha-0.60.0-CN-Raw-B.0.1.apk) |
 
@@ -36,7 +36,7 @@ Cả ba bản APK đều giữ nguyên package gốc `com.MiaoDouzi.PVZ` và ký
 
 | Tên Tệp | Kích Thước Chính Xác (Byte) | Mã Kiểm Tra SHA-256 |
 | :--- | :---: | :--- |
-| `PvZ-Gacha-0.60.0-VI-B.0.1.apk` | `160,545,337` | `d05d352f197fe0c37d92dc9b7c1a815ad1a6e330caa9a92138ed28920e3dfb9b` |
+| `PvZ-Gacha-0.60.0-VI-B.1.10.apk` | `163,076,744` | `0d4e538800ab5a278b092878d698d2fa2a9c8fb304712f319fa3a79fa38fa378` |
 | `PvZ-Gacha-0.60.0-EN-B.0.1.apk` | `160,528,953` | `0f19ac8f6f3313785f9c34da02ae640efe6e18c1c3aa2189d0d46a7b5b8ddfc1` |
 | `PvZ-Gacha-0.60.0-CN-Raw-B.0.1.apk` | `170,875,451` | `51d83263df2f16c5f688d4b2737ea4403d407c7d5ce4aea12cabe0a5c6c2954b` |
 

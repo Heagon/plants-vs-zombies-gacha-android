@@ -24,9 +24,9 @@ All original gameplay mechanics, gacha/card progression systems, art, UI, balanc
 
 - **Localization, Typography, Texture Reconstruction & Release Packaging:** **Heagon** (<https://github.com/Heagon>)
 - Scope:
-  - 100% EN & VI translation across `996` deduplicated strings (`global-metadata.dat` + `data.unity3d`).
-  - Full Vietnamese glyph injection into all 5 embedded CJK TrueType fonts using `PvZ2_VH_Bold.ttf`.
-  - Complete reconstruction & localization of all `47` UI & Comic SFX textures.
+  - 100% EN & VI translation across `998` deduplicated entries (`global-metadata.dat` + `data.unity3d`).
+  - Full Vietnamese glyph injection into all 5 embedded CJK TrueType fonts (`PvZ2_VH_Bold.ttf` & `NotoSans-Medium.ttf`) plus `190` pre-baked 8-bit SDF glyphs across all 7 dynamic `TMP_FontAsset` atlases.
+  - Complete reconstruction & localization of all `64` UI & Comic SFX textures (including all 10 `100x140` seed packet frames & `PHIÊU LƯU IF-A` slab).
   - Unified signing certificate (`pvz-release.keystore`) with dynamic `unity_app_guid` metadata cache refresh for save-preserving in-place switching (`VI` ⇄ `EN` ⇄ `CN-Raw`).
 
 ---
