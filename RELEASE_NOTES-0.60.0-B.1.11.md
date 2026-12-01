@@ -18,8 +18,9 @@ This release brings the English and Vietnamese editions of MiaoDouzi's v0.60.0 t
 | --- | --- | ---: | --- |
 | English | `PvZ-Gacha-0.60.0-EN-B.1.11.apk` | 162,245,256 | `7e96c05d60d254191a634438b05efe614959981c2ffc83baf317d6e18471ed5c` |
 | Vietnamese | `PvZ-Gacha-0.60.0-VI-B.1.11.apk` | 163,076,744 | `8b89bfb069406f384ad06603e9ea08ec672ae5ce691e27c820c992b40c48d20e` |
+| Chinese Raw | [`PvZ-Gacha-0.60.0-CN-Raw-B.1.11.apk`](https://github.com/Heagon/plants-vs-zombies-gacha-android/releases/download/v0.60.0-B.1.11/PvZ-Gacha-0.60.0-CN-Raw-B.1.11.apk) | 170,875,451 | `51d83263df2f16c5f688d4b2737ea4403d407c7d5ce4aea12cabe0a5c6c2954b` |
 
-The signed Chinese original is available in the earlier release. [CN-Raw B.0.1](https://github.com/Heagon/plants-vs-zombies-gacha-android/releases/tag/v0.60.0-B.0.1)
+The signed CN-Raw APK is byte-for-byte identical to the file first published in B.0.1.
 
 ## Credits
 

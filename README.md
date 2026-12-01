@@ -2,7 +2,7 @@
 
 Unofficial Plants vs. Zombies: Gacha Edition Android APK downloads in English and Vietnamese (Việt hóa).
 
-[Download APK](#downloads) · [Install guide](docs/INSTALL.md) · [Tiếng Việt](README.vi.md) · [Credits & original sources](CREDITS.md#original-sources)
+[Download APK](#downloads) · [Install guide](docs/INSTALL.md) · [Tiếng Việt](README.vi.md) · [Credits & original sources](CREDITS.md#original-sources) · [Build history](CHANGELOG.md) · [All four PvZ games](https://heagon.github.io/plants-vs-zombies-fusion-android/?lang=en)
 
 <div align="center">
 
@@ -31,7 +31,7 @@ Unofficial Plants vs. Zombies: Gacha Edition Android APK downloads in English an
 <a id="downloads"></a>
 ## APK Downloads
 
-**English and Vietnamese use build `B.1.11`. CN-Raw uses build `B.0.1`** from the earlier release.
+The B.1.11 release contains all three APKs. The CN-Raw file is the same signed APK first published with B.0.1.
 
 Back up your save before switching builds, and keep the current app installed. The three APKs share the same package ID, signing certificate, and Android `versionCode` (`1`). The documented device test covers a VI → EN switch. See the [in-place update guide](docs/INSTALL.md#3-updating-in-place-and-keeping-your-save) before switching to CN-Raw.
 
@@ -39,7 +39,7 @@ Back up your save before switching builds, and keep the current app installed. T
 | :--- | :--- | :--- | :---: | :---: |
 | **English** · `B.1.11` | `PvZ Gacha` | `PvZ-Gacha-0.60.0-EN-B.1.11.apk` | `154.73 MiB` | [<img src="assets/btn-dl-en-stable.svg" height="30" alt="Download EN"/>](https://github.com/Heagon/plants-vs-zombies-gacha-android/releases/download/v0.60.0-B.1.11/PvZ-Gacha-0.60.0-EN-B.1.11.apk) |
 | **Vietnamese** · `B.1.11` | `PvZ Rút Thẻ` | `PvZ-Gacha-0.60.0-VI-B.1.11.apk` | `155.52 MiB` | [<img src="assets/btn-dl-vi-stable.svg" height="30" alt="Download VI"/>](https://github.com/Heagon/plants-vs-zombies-gacha-android/releases/download/v0.60.0-B.1.11/PvZ-Gacha-0.60.0-VI-B.1.11.apk) |
-| **Chinese Raw** · `B.0.1` | `抽卡版PVZ` | `PvZ-Gacha-0.60.0-CN-Raw-B.0.1.apk` | `162.96 MiB` | [<img src="assets/btn-dl-cn-stable.svg" height="30" alt="Download CN-Raw"/>](https://github.com/Heagon/plants-vs-zombies-gacha-android/releases/download/v0.60.0-B.0.1/PvZ-Gacha-0.60.0-CN-Raw-B.0.1.apk) |
+| **Chinese Raw** · `B.1.11` | `抽卡版PVZ` | `PvZ-Gacha-0.60.0-CN-Raw-B.1.11.apk` | `162.96 MiB` | [<img src="assets/btn-dl-cn-stable.svg" height="30" alt="Download CN-Raw"/>](https://github.com/Heagon/plants-vs-zombies-gacha-android/releases/download/v0.60.0-B.1.11/PvZ-Gacha-0.60.0-CN-Raw-B.1.11.apk) |
 
 ### Verify Checksums (`SHA-256`)
 
@@ -47,7 +47,7 @@ Back up your save before switching builds, and keep the current app installed. T
 | :--- | :---: | :--- |
 | `PvZ-Gacha-0.60.0-EN-B.1.11.apk` | `162,245,256` | `7e96c05d60d254191a634438b05efe614959981c2ffc83baf317d6e18471ed5c` |
 | `PvZ-Gacha-0.60.0-VI-B.1.11.apk` | `163,076,744` | `8b89bfb069406f384ad06603e9ea08ec672ae5ce691e27c820c992b40c48d20e` |
-| `PvZ-Gacha-0.60.0-CN-Raw-B.0.1.apk` | `170,875,451` | `51d83263df2f16c5f688d4b2737ea4403d407c7d5ce4aea12cabe0a5c6c2954b` |
+| `PvZ-Gacha-0.60.0-CN-Raw-B.1.11.apk` | `170,875,451` | `51d83263df2f16c5f688d4b2737ea4403d407c7d5ce4aea12cabe0a5c6c2954b` |
 
 ---
 
