@@ -61,6 +61,7 @@ UBER_SIGNER = os.environ.get("UBER_SIGNER", os.path.join(ROOT, "tools", "uber-ap
 KEYSTORE = os.environ.get("PVZ_KEYSTORE", "")
 KS_ALIAS = os.environ.get("PVZ_KS_ALIAS", "")
 KS_PASS = os.environ.get("PVZ_KS_PASS", "")
+BUILD_ID = os.environ.get("PVZ_BUILD_ID", "B.1.13")
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from repack import repack_apk
@@ -286,35 +287,24 @@ def render_ui_sdf_glyphs(ui_ttf_bytes: bytes, codes: set[int], point_size: int =
     return rendered
 
 
-def prebake_ui_font_atlas(
-    data: bytes,
-    ui_codes: set[int],
-    rendered_ui: dict[int, tuple],
-    rendered_bold: dict[int, tuple],
-    objs: dict,
-) -> tuple[bytes, int]:
-    """Pre-bake Latin + Vietnamese SDF glyphs into dynamic TMP_FontAsset atlases so runtime never stalls uploading 64MB atlases."""
-    def read_string(offset):
-        length = struct.unpack_from("<I", data, offset)[0]
-        start = offset + 4
-        return data[start:start + length], start + ((length + 3) & ~3)
+def _read_tmp_string(data: bytes, offset: int) -> tuple[bytes, int]:
+    length = struct.unpack_from("<I", data, offset)[0]
+    start = offset + 4
+    return data[start:start + length], start + ((length + 3) & ~3)
 
-    name, offset = read_string(28)
-    if name in {b"scjskft SDF", b"scjskft SDF 1", b"fuzhi", b"cezkzdbs SDF"}:
-        rendered_glyphs = rendered_ui
-    elif name in {b"boci", b"guanqianeiwenzi", b"FZKTK SDF"}:
-        rendered_glyphs = rendered_bold
-    else:
-        return data, 0
 
-    version, offset = read_string(offset + 20)
-    _, offset = read_string(offset)
+def _parse_tmp_font_asset(data: bytes, allowed_names: set[bytes]):
+    name, offset = _read_tmp_string(data, 28)
+    if name not in allowed_names:
+        return None
+    version, offset = _read_tmp_string(data, offset + 20)
+    _, offset = _read_tmp_string(data, offset)
     mode = struct.unpack_from("<I", data, offset + 12)[0]
     if version != b"1.1.0" or mode != 1:
         raise ValueError(f"Unexpected TextMeshPro font layout or atlas mode: {name!r}")
 
-    _, offset = read_string(offset + 20)
-    _, offset = read_string(offset)
+    _, offset = _read_tmp_string(data, offset + 20)
+    _, offset = _read_tmp_string(data, offset)
     table_start = offset + 72
     glyph_count = struct.unpack_from("<I", data, table_start)[0]
     glyph_start = table_start + 4
@@ -324,6 +314,68 @@ def prebake_ui_font_atlas(
     table_end = char_start + char_count * 16
     if table_end + 4 > len(data):
         raise ValueError(f"Invalid TextMeshPro font table lengths: {name!r}")
+    return name, table_start, glyph_start, char_table, char_start, table_end
+
+
+def _expand_fzktk_atlas(tex_d, after_free: bytearray, free_rects: list, arr: np.ndarray | None = None, target: int = 4096):
+    if arr is None:
+        arr = np.frombuffer(tex_d.image_data, dtype=np.uint8).reshape((tex_d.m_Height, tex_d.m_Width)).copy()
+    expanded = np.zeros((target, target), dtype=np.uint8)
+    expanded[:1024, :1024] = arr
+    tex_d.m_Width = target
+    tex_d.m_Height = target
+    tex_d.m_CompleteImageSize = target * target
+    for a_off in (96, 100, 188, 192):
+        struct.pack_into("<I", after_free, a_off, target)
+    free_rects.append((0, 1024, target - 1, target - 1025))
+    free_rects.append((1024, 0, target - 1025, 1023))
+    return expanded
+
+
+def expand_fzktk_sdf_asset(data: bytes, objs: dict, target: int = 4096) -> tuple[bytes, bool]:
+    """Expand Official's 1024x1024 FZKTK SDF atlas so dynamic CJK text (e.g. SNOW-1) never exhausts space."""
+    parsed = _parse_tmp_font_asset(data, {b"FZKTK SDF"})
+    if parsed is None:
+        return data, False
+    _, _, _, _, _, table_end = parsed
+    tail = data[table_end:]
+    tex_pid = struct.unpack_from("<I", tail, 8)[0]
+    used_cnt = struct.unpack_from("<I", tail, 28)[0]
+    free_off = 32 + used_cnt * 16
+    free_cnt = struct.unpack_from("<I", tail, free_off)[0]
+    free_rects = [struct.unpack_from("<4i", tail, free_off + 4 + i * 16) for i in range(free_cnt)]
+    after_free = bytearray(tail[free_off + 4 + free_cnt * 16:])
+
+    tex_d = objs[("sharedassets1.assets", tex_pid)].read()
+    if tex_d.m_Width != 1024 or tex_d.m_Height != 1024:
+        return data, False
+    expanded = _expand_fzktk_atlas(tex_d, after_free, free_rects, target=target)
+    tex_d.image_data = expanded.tobytes()
+    tex_d.save()
+
+    new_tail = (
+        tail[:free_off]
+        + struct.pack("<I", len(free_rects)) + b"".join(struct.pack("<4i", *r) for r in free_rects)
+        + bytes(after_free)
+    )
+    return data[:table_end] + new_tail, True
+
+
+def prebake_ui_font_atlas(
+    data: bytes,
+    ui_codes: set[int],
+    rendered_ui: dict[int, tuple],
+    rendered_bold: dict[int, tuple],
+    objs: dict,
+) -> tuple[bytes, int]:
+    """Pre-bake Latin + Vietnamese SDF glyphs into dynamic TMP_FontAsset atlases so runtime never stalls uploading 64MB atlases."""
+    ui_names = {b"scjskft SDF", b"scjskft SDF 1", b"fuzhi", b"cezkzdbs SDF"}
+    bold_names = {b"boci", b"guanqianeiwenzi", b"FZKTK SDF"}
+    parsed = _parse_tmp_font_asset(data, ui_names | bold_names)
+    if parsed is None:
+        return data, 0
+    name, table_start, glyph_start, char_table, char_start, table_end = parsed
+    rendered_glyphs = rendered_ui if name in ui_names else rendered_bold
 
     glyphs = {}
     max_gid = 0
@@ -362,15 +414,7 @@ def prebake_ui_font_atlas(
     tex_d = tex_obj.read()
     arr = np.frombuffer(tex_d.image_data, dtype=np.uint8).reshape((tex_d.m_Height, tex_d.m_Width)).copy()
     if name == b"FZKTK SDF" and tex_d.m_Width == 1024 and tex_d.m_Height == 1024:
-        expanded = np.zeros((2048, 2048), dtype=np.uint8)
-        expanded[:1024, :1024] = arr
-        arr = expanded
-        tex_d.m_Width = 2048
-        tex_d.m_Height = 2048
-        tex_d.m_CompleteImageSize = 2048 * 2048
-        for a_off in (96, 100, 188, 192):
-            struct.pack_into("<I", after_free, a_off, 2048)
-        free_rects.append((0, 1024, 2047, 1023))
+        arr = _expand_fzktk_atlas(tex_d, after_free, free_rects, arr=arr, target=4096)
 
     # Pick largest free rect in atlas Texture2D
     best_idx = max(range(len(free_rects)), key=lambda i: free_rects[i][2] * free_rects[i][3])
@@ -531,24 +575,28 @@ def fit_minigame_caption(obj):
     size = tree["m_SizeDelta"]
     if size["x"] != 200 or size["y"] != 50:
         return False
-    # Keep the caption's footprint while giving the translated text more room.
-    factor = 0.72
+    # Give translated captions 47% more layout box while keeping ~4.5% inner side/bottom padding.
+    factor = 0.68
+    pad_scale = 0.91
     for axis in ("x", "y"):
         size[axis] /= factor
-        tree["m_LocalScale"][axis] *= factor
+        tree["m_LocalScale"][axis] *= factor * pad_scale
     obj.save_typetree(tree)
     return True
 
 
 # TMPro 3.x in the 0.60.0 credits, seed chooser and Almanac scenes.
 LONG_TEXT_PANELS = {"level1": {1306}, "level2": {6050, 6056}, "level4": {59, 60},
-                    "level9": {570, 571, 572}, "level10": {329, 330, 331}}
+                    "level9": {570, 571, 572}, "level10": {329, 330, 331},
+                    "level11": {169}}
+MINIGAME_CAPTION_TMPS = {6085, 6114, 6122, 6126, 6145, 6159, 6163, 6178, 6179, 6182}
 
 
 # One-line title areas in the 0.60.0 scenes.
 UI_TITLE_MINIMUMS = {
     ("level1", 1296): 12.0,  # Pause middle difficulty button ('Bình Thường').
     ("level1", 1308): 14.0,  # Seed selection plant name.
+    ("level1", 1311): 14.0,  # Pause difficulty label ('Difficulty:' / 'Độ khó:').
     ("level9", 573): 14.0,   # Almanac plant name.
     ("level10", 332): 14.0,  # Almanac zombie name.
     ("level11", 170): 22.0,  # Selected shop item.
@@ -557,6 +605,21 @@ UI_TITLE_MINIMUMS = {
 EN_UI_TITLE_MINIMUMS = {
     ("level2", 6058): 18.0,  # Limited Gacha heading.
 }
+
+
+def set_tmp_right_margin(raw: bytes, right_margin: float) -> bytes:
+    """Update TMPro m_margin.z on serialized TMP 3.x MonoBehaviours so text wraps within parchment borders."""
+    text_length = struct.unpack_from("<I", raw, 88)[0]
+    after_text = 92 + ((text_length + 3) & ~3)
+    size, base, weight = struct.unpack_from("<ffI", raw, after_text + 192)
+    align_v = struct.unpack_from("<I", raw, after_text + 224)[0]
+    margins = struct.unpack_from("<4f", raw, after_text + 352)
+    if not (1 <= size == base <= 72 and weight == 400 and align_v in (256, 512, 1024)
+            and all(-500.0 <= m <= 500.0 for m in margins)):
+        raise ValueError("Unexpected TextMeshPro margin layout")
+    updated = bytearray(raw)
+    struct.pack_into("<f", updated, after_text + 360, right_margin)
+    return bytes(updated)
 
 
 def fit_text_panel(raw: bytes, minimum_size: float, *, single_line: bool = False) -> bytes:
@@ -721,20 +784,26 @@ def patch_bundle(
                     tt["m_AnchoredPosition"]["x"] = 112.0
                 o.save_typetree(tt)
                 rt_n += 1
-        elif tn == "RectTransform" and o.assets_file.name == "level2":
+        elif tn == "RectTransform" and o.assets_file.name == "level2" and os.path.isfile(manifest_path):
             if o.path_id in (5749, 5755, 5765, 5772):
                 tt = o.read_typetree()
                 if o.path_id == 5772:
-                    tt["m_AnchoredPosition"]["x"] = 270.0
+                    tt["m_AnchoredPosition"]["x"] = 315.0
                 elif o.path_id == 5765:
-                    tt["m_AnchoredPosition"]["x"] = 135.0
-                    tt["m_AnchoredPosition"]["y"] = -62.0
+                    tt["m_AnchoredPosition"]["x"] = 160.0
+                    tt["m_AnchoredPosition"]["y"] = -70.0
+                    tt["m_LocalScale"]["x"] = 1.90
+                    tt["m_LocalScale"]["y"] = 1.90
                 elif o.path_id == 5749:
-                    tt["m_AnchoredPosition"]["x"] = 95.0
-                    tt["m_AnchoredPosition"]["y"] = -152.0
+                    tt["m_AnchoredPosition"]["x"] = 0.0
+                    tt["m_AnchoredPosition"]["y"] = -184.0
+                    tt["m_LocalScale"]["x"] = 1.90
+                    tt["m_LocalScale"]["y"] = 1.90
                 elif o.path_id == 5755:
-                    tt["m_AnchoredPosition"]["x"] = 15.0
-                    tt["m_AnchoredPosition"]["y"] = -214.0
+                    tt["m_AnchoredPosition"]["x"] = 0.0
+                    tt["m_AnchoredPosition"]["y"] = -225.0
+                    tt["m_LocalScale"]["x"] = 1.68
+                    tt["m_LocalScale"]["y"] = 1.68
                 o.save_typetree(tt)
                 rt_n += 1
         elif tn == "RectTransform" and o.assets_file.name == "level3" and o.path_id == 48:
@@ -742,15 +811,14 @@ def patch_bundle(
             tt["m_AnchoredPosition"]["y"] = -2.62
             o.save_typetree(tt)
             rt_n += 1
-        elif tn == "RectTransform" and o.assets_file.name == "level4" and o.path_id in (51, 53, 54):
+        elif tn == "RectTransform" and o.assets_file.name == "level4" and o.path_id in (51, 53, 54) and os.path.isfile(manifest_path):
             tt = o.read_typetree()
-            if o.path_id == 51:
-                tt["m_SizeDelta"]["x"] = 560.0
-            elif o.path_id == 53:
-                tt["m_SizeDelta"]["x"] = 580.0
-                tt["m_AnchoredPosition"]["y"] = -1.75
+            # Preserve Original width (482.69) and align left edge beneath 'Creator:' instead of widening left off-panel.
+            tt["m_AnchoredPosition"]["x"] = -1.68
+            if o.path_id == 53:
+                tt["m_AnchoredPosition"]["y"] = -1.65
             elif o.path_id == 54:
-                tt["m_AnchoredPosition"]["y"] = -4.70
+                tt["m_AnchoredPosition"]["y"] = -5.05
             o.save_typetree(tt)
             rt_n += 1
         elif tn == "MonoBehaviour":
@@ -769,9 +837,13 @@ def patch_bundle(
             if cls not in TRANSLATABLE_MB_CLASSES:
                 continue
             new_raw, hits = splice_framed_strings(raw, tr_b, max_klen)
-            if (cls == "TMPro.TextMeshProUGUI" and os.path.isfile(manifest_path)
-                    and o.path_id in LONG_TEXT_PANELS.get(o.assets_file.name, ())):
-                new_raw = fit_text_panel(new_raw, 7.0)
+            if (cls == "TMPro.TextMeshProUGUI" and os.path.isfile(manifest_path)):
+                if o.assets_file.name == "level4" and o.path_id in (59, 60, 61):
+                    new_raw = set_tmp_right_margin(new_raw, -225.0)
+                if o.path_id in LONG_TEXT_PANELS.get(o.assets_file.name, ()):
+                    new_raw = fit_text_panel(new_raw, 7.0)
+                elif o.assets_file.name == "level2" and o.path_id in MINIGAME_CAPTION_TMPS:
+                    new_raw = fit_text_panel(new_raw, 14.0)
             if fit_titles and cls in ("TMPro.TextMeshProUGUI", "TMPro.TextMeshPro"):
                 key = (o.assets_file.name, o.path_id)
                 minimum = UI_TITLE_MINIMUMS.get(key)
@@ -787,6 +859,38 @@ def patch_bundle(
     print(f"  [Bundle {lang.upper()}] fonts={font_n}, textures={tex_n}, sprites_unclipped={sprite_n}, hud_rts={rt_n}, MB_objs={mb_objs}, MB_sites={mb_sites}")
     out_bytes = env.file.save(packer="lz4")
     print(f"  [Bundle {lang.upper()}] saved LZ4 bundle ({len(out_bytes):,} bytes) in {time.time() - t0:.1f}s")
+    return out_bytes
+
+
+def patch_cn_bundle(orig_bundle: bytes) -> bytes:
+    """Fix the Official 1024x1024 FZKTK SDF atlas exhaustion without altering CN text, textures, or layout."""
+    t0 = time.time()
+    env = UnityPy.load(io.BytesIO(orig_bundle))
+    objs = {(o.assets_file.name, o.path_id): o for o in env.objects}
+    script_cls_cache = {}
+    for o in env.objects:
+        if o.type.name == "MonoScript":
+            sc = o.read()
+            ns = getattr(sc, "m_Namespace", "") or ""
+            cls = getattr(sc, "m_ClassName", "") or ""
+            script_cls_cache[(o.assets_file.name, o.path_id)] = f"{ns}.{cls}".lstrip(".")
+    expanded = 0
+    for o in env.objects:
+        if o.assets_file.name != "sharedassets1.assets" or o.type.name != "MonoBehaviour":
+            continue
+        raw = o.get_raw_data()
+        if len(raw) < 28:
+            continue
+        sfid, spid = struct.unpack_from("<iq", raw, 16)
+        saf = o.assets_file.name if sfid == 0 else (o.assets_file.externals[sfid - 1].name.split("/")[-1] if 0 < sfid <= len(o.assets_file.externals) else "")
+        if script_cls_cache.get((saf, spid)) == "TMPro.TMP_FontAsset":
+            new_raw, did_expand = expand_fzktk_sdf_asset(raw, objs)
+            if did_expand:
+                o.set_raw_data(new_raw)
+                expanded += 1
+                print(f"  [Font atlas] Expanded CN {o.assets_file.name}#{o.path_id} FZKTK SDF 1024 -> 4096")
+    out_bytes = env.file.save(packer="lz4")
+    print(f"  [Bundle CN] expanded={expanded}, saved LZ4 bundle ({len(out_bytes):,} bytes) in {time.time() - t0:.1f}s")
     return out_bytes
 
 
@@ -871,16 +975,18 @@ def build_edition(lang: str):
         orig_arsc = z.read("resources.arsc")
 
     if lang == "cn":
-        # Re-sign official CN Raw with unified keystore + dynamic guid from original metadata
+        # Re-sign official CN Raw with unified keystore + dynamic guid from original metadata + FZKTK SDF atlas fix
+        patched_bundle = patch_cn_bundle(orig_bundle)
         meta_hash = hashlib.md5(orig_meta).hexdigest()
         app_guid = md5_to_uuid(meta_hash)
         boot = bump_build_guid(orig_boot, meta_hash)
         unsigned = os.path.join(WORK, "unsigned_cn.apk")
         repack_apk(ORIG_APK, unsigned, {
+            BUNDLE_ENTRY: patched_bundle,
             BOOT_ENTRY: boot,
             APPGUID_ENTRY: app_guid.encode("utf-8"),
         })
-        final_apk = os.path.join(OUTPUT, "PvZ-Gacha-0.60.0-CN-Raw-B.0.2.apk")
+        final_apk = os.path.join(OUTPUT, f"PvZ-Gacha-0.60.0-CN-Raw-{BUILD_ID}.apk")
         sign_apk(unsigned, final_apk)
         return
 
@@ -908,7 +1014,7 @@ def build_edition(lang: str):
     }, additions=licenses)
     print(f"  [Repack] replaced: {replaced}")
     label = "VI" if lang == "vi" else "EN"
-    final_apk = os.path.join(OUTPUT, f"PvZ-Gacha-0.60.0-{label}-B.1.11.apk")
+    final_apk = os.path.join(OUTPUT, f"PvZ-Gacha-0.60.0-{label}-{BUILD_ID}.apk")
     sign_apk(unsigned, final_apk)
 
 
