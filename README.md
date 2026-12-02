@@ -2,7 +2,7 @@
 
 Unofficial Plants vs. Zombies: Gacha Edition Android APK downloads in English and Vietnamese (Việt hóa).
 
-[Download APK](#downloads) · [Install guide](docs/INSTALL.md) · [Tiếng Việt](README.vi.md) · [Credits & original sources](CREDITS.md#original-sources) · [Build history](CHANGELOG.md) · [All four PvZ games](https://heagon.github.io/plants-vs-zombies-fusion-android/?lang=en)
+[Download APK](#downloads) · [Install guide](docs/INSTALL.md) · [Tiếng Việt](README.vi.md) · [Credits & original sources](CREDITS.md#original-sources) · [Build history](CHANGELOG.md) · [All five PvZ games](https://heagon.github.io/plants-vs-zombies-fusion-android/?lang=en)
 
 <div align="center">
 
