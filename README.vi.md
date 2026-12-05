@@ -13,8 +13,8 @@
 </p>
 
 <p>
-  <a href="https://github.com/Heagon/plants-vs-zombies-gacha-android/releases/tag/v0.60.0-B.1.13"><img src="https://img.shields.io/badge/Phiên%20Bản%20Game-v0.60.0-2ea44f?style=flat-square" alt="v0.60.0"/></a>
-  <a href="https://github.com/Heagon/plants-vs-zombies-gacha-android/releases/tag/v0.60.0-B.1.13"><img src="https://img.shields.io/badge/Bản%20Phát%20Hành-B.1.13-8957e5?style=flat-square" alt="B.1.13"/></a>
+  <a href="https://github.com/Heagon/plants-vs-zombies-gacha-android/releases/tag/v0.60.0-B.1.18"><img src="https://img.shields.io/badge/Phiên%20Bản%20Game-v0.60.0-2ea44f?style=flat-square" alt="v0.60.0"/></a>
+  <a href="https://github.com/Heagon/plants-vs-zombies-gacha-android/releases/tag/v0.60.0-B.1.18"><img src="https://img.shields.io/badge/Bản%20Phát%20Hành-B.1.13-8957e5?style=flat-square" alt="B.1.18"/></a>
   <img src="https://img.shields.io/badge/Việt%20Hóa-996%20Chuỗi%20100%25-d29922?style=flat-square" alt="996 Chuỗi"/>
   <img src="https://img.shields.io/badge/Đồ%20Họa-64%20Ảnh%20UI%2FSFX-1f6feb?style=flat-square" alt="64 Ảnh"/>
   <img src="https://img.shields.io/badge/Kiến%20Trúc-ARM64%20(Unity%202022.3)-6e7681?style=flat-square" alt="ARM64"/>
@@ -25,26 +25,21 @@
 ---
 
 <a id="downloads"></a>
-## Tải APK
+## Tải APK (`v0.60.0-B.1.18` · All-in-One `CN · EN · VI`)
 
-Release B.1.13 có đủ ba APK (`VI`, `EN`, `CN-Raw`). Tệp `CN-Raw` giữ nguyên toàn bộ văn bản, texture và `global-metadata.dat` gốc tiếng Trung, chỉ mở rộng atlas `FZKTK SDF` (`1024x1024` → `4096x4096`) để sửa lỗi ô vuông `□` khi hộp quà rơi ở `SNOW-1`.
-
-Hãy sao lưu tiến trình trước khi đổi bản và giữ nguyên ứng dụng đang cài. Ba tệp APK dùng cùng tên gói, chữ ký và `versionCode` Android (`1`). Đã kiểm chứng cài đè giữ nguyên `save.json` trên máy thật qua đủ chuỗi `CN-Raw` → `EN` → `VI` → `CN-Raw`. Xem [hướng dẫn cài đè và giữ save](docs/INSTALL.md#3-updating-in-place-and-keeping-your-save).
+Chỉ **1 tệp APK `194.76 MiB` (`204.2 MB`)** tích hợp cả **Tiếng Việt**, **English** và **简体中文**. Vào **Tùy Chọn (Options)** trong game -> bấm nút ngôn ngữ để đổi ngôn ngữ qua **popup 2 bước (Chọn -> Xác nhận / Hủy)**, không còn nút nổi vướng màn hình, tự khởi động lại giữ nguyên save `save.json`.
 
 | Phiên Bản | Tên Ứng Dụng | Tên Tệp APK | Dung Lượng | Tải Về |
 | :--- | :--- | :--- | :---: | :---: |
-| **Tiếng Việt** · `B.1.13` | `PvZ Rút Thẻ` | `PvZ-Gacha-0.60.0-VI-B.1.13.apk` | `155.60 MiB` | [<img src="assets/btn-dl-vi-stable.svg" height="30" alt="Tải Bản VI"/>](https://github.com/Heagon/plants-vs-zombies-gacha-android/releases/download/v0.60.0-B.1.13/PvZ-Gacha-0.60.0-VI-B.1.13.apk) |
-| **Tiếng Anh** · `B.1.13` | `PvZ Gacha` | `PvZ-Gacha-0.60.0-EN-B.1.13.apk` | `154.82 MiB` | [<img src="assets/btn-dl-en-stable.svg" height="30" alt="Tải Bản EN"/>](https://github.com/Heagon/plants-vs-zombies-gacha-android/releases/download/v0.60.0-B.1.13/PvZ-Gacha-0.60.0-EN-B.1.13.apk) |
-| **Tiếng Trung Gốc** · `B.1.13` | `抽卡版PVZ` | `PvZ-Gacha-0.60.0-CN-Raw-B.1.13.apk` | `150.87 MiB` | [<img src="assets/btn-dl-cn-stable.svg" height="30" alt="Tải Bản CN-Raw"/>](https://github.com/Heagon/plants-vs-zombies-gacha-android/releases/download/v0.60.0-B.1.13/PvZ-Gacha-0.60.0-CN-Raw-B.1.13.apk) |
+| **All-in-One (`CN · EN · VI`)** · `B.1.18` | `PvZ Rút Thẻ` / `Gacha` | `PvZ-Gacha-0.60.0-CN-EN-VI-B.1.18.apk` | `194.76 MiB` (`204.2 MB`) | [<img src="assets/btn-dl-vi-stable.svg" height="30" alt="Tải APK All-in-One"/>](https://github.com/Heagon/plants-vs-zombies-gacha-android/releases/download/v0.60.0-B.1.18/PvZ-Gacha-0.60.0-CN-EN-VI-B.1.18.apk) |
 
 ### Kiểm Tra Toàn Vẹn (`SHA-256`)
 
 | Tên Tệp | Kích Thước Chính Xác (Byte) | Mã Kiểm Tra SHA-256 |
 | :--- | :---: | :--- |
-| `PvZ-Gacha-0.60.0-VI-B.1.13.apk` | `163,154,565` | `7f84fc2a2f44591fe6f174e0a64d863cb3c8238c418969b2fa910294c83c94a1` |
-| `PvZ-Gacha-0.60.0-EN-B.1.13.apk` | `162,335,368` | `f668dbd130b3fdc0f12df0773e6e07d1f80d8b823881c11095641e2a9aa99754` |
-| `PvZ-Gacha-0.60.0-CN-Raw-B.1.13.apk` | `158,198,331` | `08fccfc72eed35b46bedb4e768b6887689296ce328af8361ead2dc597046c3e0` |
+| `PvZ-Gacha-0.60.0-CN-EN-VI-B.1.18.apk` | `204,219,765` | `81414bc8c08112bb72a9c8c377e0a7b99c251628965a490e41863ac908a13e22` |
 
+- **Chữ ký số phát hành (Cert SHA-256):** `0240760843400889e49e0030ea741eace8e6e97d64b47c560d609438943339f2`
 ---
 
 ## Tính Năng & Độ Phủ Việt Hóa

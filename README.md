@@ -17,8 +17,8 @@ Unofficial Plants vs. Zombies: Gacha Edition Android APK downloads in English an
 </p>
 
 <p>
-  <a href="https://github.com/Heagon/plants-vs-zombies-gacha-android/releases/tag/v0.60.0-B.1.13"><img src="https://img.shields.io/badge/Game%20Version-v0.60.0-2ea44f?style=flat-square" alt="v0.60.0"/></a>
-  <a href="https://github.com/Heagon/plants-vs-zombies-gacha-android/releases/tag/v0.60.0-B.1.13"><img src="https://img.shields.io/badge/Release-B.1.13-8957e5?style=flat-square" alt="Release B.1.13"/></a>
+  <a href="https://github.com/Heagon/plants-vs-zombies-gacha-android/releases/tag/v0.60.0-B.1.18"><img src="https://img.shields.io/badge/Game%20Version-v0.60.0-2ea44f?style=flat-square" alt="v0.60.0"/></a>
+  <a href="https://github.com/Heagon/plants-vs-zombies-gacha-android/releases/tag/v0.60.0-B.1.18"><img src="https://img.shields.io/badge/Release-B.1.18-8957e5?style=flat-square" alt="Release B.1.18"/></a>
   <img src="https://img.shields.io/badge/Strings-996%20Localized-d29922?style=flat-square" alt="996 Strings"/>
   <img src="https://img.shields.io/badge/Textures-64%20Rebuilt-1f6feb?style=flat-square" alt="64 Textures"/>
   <img src="https://img.shields.io/badge/Arch-ARM64%20(Unity%202022.3)-6e7681?style=flat-square" alt="ARM64"/>
@@ -29,26 +29,21 @@ Unofficial Plants vs. Zombies: Gacha Edition Android APK downloads in English an
 ---
 
 <a id="downloads"></a>
-## APK Downloads
+## APK Downloads (`v0.60.0-B.1.18` · All-in-One `CN · EN · VI`)
 
-The B.1.13 release contains all three APKs (`EN`, `VI`, and `CN-Raw`). The `CN-Raw` build keeps all original Chinese text, textures, and `global-metadata.dat` untouched while expanding the `FZKTK SDF` dynamic font atlas (`1024x1024` → `4096x4096`) to fix missing glyph boxes (`□`) in `SNOW-1`.
-
-Back up your save before switching builds, and keep the current app installed. The three APKs share the same package ID, signing certificate, and Android `versionCode` (`1`). Real-device overwrite testing verified `save.json` preservation across `CN-Raw` → `EN` → `VI` → `CN-Raw`. See the [in-place update guide](docs/INSTALL.md#3-updating-in-place-and-keeping-your-save).
+One unified **`194.76 MiB` (`204.2 MB`)** APK combining **简体中文**, **English**, and **Tiếng Việt** (`4096x4096` `FZKTK SDF` atlas fix, `996` strings, `64` UI textures). Open **Options** (`选项` / `Setup` / `Tùy Chọn`) inside the game and tap the active-language button to pick a language with a **2-step Confirm / Cancel popup** (zero floating pills, clean `:relaunch`, save-safe over `B.1.13`/`B.1.14`).
 
 | Edition | App Name | Package File | Size | Download |
 | :--- | :--- | :--- | :---: | :---: |
-| **English** · `B.1.13` | `PvZ Gacha` | `PvZ-Gacha-0.60.0-EN-B.1.13.apk` | `154.82 MiB` | [<img src="assets/btn-dl-en-stable.svg" height="30" alt="Download EN"/>](https://github.com/Heagon/plants-vs-zombies-gacha-android/releases/download/v0.60.0-B.1.13/PvZ-Gacha-0.60.0-EN-B.1.13.apk) |
-| **Vietnamese** · `B.1.13` | `PvZ Rút Thẻ` | `PvZ-Gacha-0.60.0-VI-B.1.13.apk` | `155.60 MiB` | [<img src="assets/btn-dl-vi-stable.svg" height="30" alt="Download VI"/>](https://github.com/Heagon/plants-vs-zombies-gacha-android/releases/download/v0.60.0-B.1.13/PvZ-Gacha-0.60.0-VI-B.1.13.apk) |
-| **Chinese Raw** · `B.1.13` | `抽卡版PVZ` | `PvZ-Gacha-0.60.0-CN-Raw-B.1.13.apk` | `150.87 MiB` | [<img src="assets/btn-dl-cn-stable.svg" height="30" alt="Download CN-Raw"/>](https://github.com/Heagon/plants-vs-zombies-gacha-android/releases/download/v0.60.0-B.1.13/PvZ-Gacha-0.60.0-CN-Raw-B.1.13.apk) |
+| **All-in-One (`CN · EN · VI`)** · `B.1.18` | `PvZ Gacha` / `Rút Thẻ` / `抽卡版` | `PvZ-Gacha-0.60.0-CN-EN-VI-B.1.18.apk` | `194.76 MiB` (`204.2 MB`) | [<img src="assets/btn-dl-en-stable.svg" height="30" alt="Download All-in-One"/>](https://github.com/Heagon/plants-vs-zombies-gacha-android/releases/download/v0.60.0-B.1.18/PvZ-Gacha-0.60.0-CN-EN-VI-B.1.18.apk) |
 
 ### Verify Checksums (`SHA-256`)
 
 | File | Exact Byte Size | SHA-256 Checksum |
 | :--- | :---: | :--- |
-| `PvZ-Gacha-0.60.0-EN-B.1.13.apk` | `162,335,368` | `f668dbd130b3fdc0f12df0773e6e07d1f80d8b823881c11095641e2a9aa99754` |
-| `PvZ-Gacha-0.60.0-VI-B.1.13.apk` | `163,154,565` | `7f84fc2a2f44591fe6f174e0a64d863cb3c8238c418969b2fa910294c83c94a1` |
-| `PvZ-Gacha-0.60.0-CN-Raw-B.1.13.apk` | `158,198,331` | `08fccfc72eed35b46bedb4e768b6887689296ce328af8361ead2dc597046c3e0` |
+| `PvZ-Gacha-0.60.0-CN-EN-VI-B.1.18.apk` | `204,219,765` | `81414bc8c08112bb72a9c8c377e0a7b99c251628965a490e41863ac908a13e22` |
 
+- **Signing Certificate SHA-256:** `0240760843400889e49e0030ea741eace8e6e97d64b47c560d609438943339f2`
 ---
 
 ## Highlights & Engineering Coverage
